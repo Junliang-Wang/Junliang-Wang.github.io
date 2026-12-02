@@ -61,3 +61,13 @@ show_excerpts: true
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - CLAUDE.local.md
+  - Gemfile
+  - Gemfile.lock
+  - bin/
+  - scripts/
+  - vendor/
