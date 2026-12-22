@@ -9,7 +9,7 @@ That's why, I felt extremely lucky every time I find one that radically changes 
 Therefore, I want to share with you my 6 favorite eye-opening books (not in a particular order).
 "
 image: "/assets/images/thumbs/2023-07-18-6-books-that-opened-my-mind.jpg"
-topic: books
+topic: others
 cover: "/assets/images/posts/2023-07-18-books/books_cover.webp"
 ---
 

@@ -7,7 +7,7 @@ Today I want to recommend you one of my favorite book which combines detective m
 Let me first ask you: have you ever heard about the first genetically modified twins?
 "
 image: "/assets/images/thumbs/2022-12-12-the-code-breaker.jpg"
-topic: books
+topic: others
 heading: "The Code Breaker"
 subtitle: "Mimicking the nature to edit our genes"
 ---

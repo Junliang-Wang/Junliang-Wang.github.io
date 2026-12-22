@@ -39,7 +39,7 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 
 ## Layout
 
-- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (adventures, ideas, science, books or random), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
+- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (ideas, adventures, science or others; everything else, including books, is others), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
 - Pinned stories: `pinned: 1` is the large one on the landing page, 2 and 3 sit beside it. Keep it at three.
 - New photos: put them in `assets/images/`, run `bin/images` (WebP, max 1600 px, removes all metadata), then `bin/images thumb SOURCE POST-SLUG` for the feed picture.
 - `index.markdown`: headline and highlights. All stories are on this page; there is no separate stories page. Profile links are in `_config.yml`.

@@ -9,6 +9,7 @@ layout: default
   </div>
   <p class="links">
     {%- if site.scholar_url %}<a href="{{ site.scholar_url | escape }}">{% include icon.html name="scholar" %}Scholar</a>{% endif %}
+    {%- if site.orcid_url %}<a href="{{ site.orcid_url }}">{% include icon.html name="orcid" %}ORCID</a>{% endif %}
     {%- if site.github_url %}<a href="{{ site.github_url }}">{% include icon.html name="github" %}GitHub</a>{% endif %}
     {%- if site.instagram_url %}<a href="{{ site.instagram_url }}">{% include icon.html name="instagram" %}Instagram</a>{% endif %}
   </p>

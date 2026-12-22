@@ -8,7 +8,7 @@ I bet you have heard about The Martian: the surviving chronicle of a lost human 
 If not, you are doubly lucky because two amazing interstellar journeys are waiting for you.
 "
 image: "/assets/images/thumbs/2022-11-22-project-hail-mary.jpg"
-topic: books
+topic: others
 heading: "Project Hail Mary"
 subtitle: "An electrifying interstellar journey"
 ---

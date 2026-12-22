@@ -7,7 +7,7 @@ I am a big fan of riddles, especially those which are extremely simple to explai
 So, here it is one of my favorites! 
 "
 image: "/assets/images/thumbs/2022-11-26-chess-riddle.jpg"
-topic: random
+topic: others
 ---
 
 I am a big fan of riddles, especially those which are extremely simple to explain while having an elegant solution.

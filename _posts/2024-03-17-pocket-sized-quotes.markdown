@@ -8,7 +8,7 @@ How powerful is that?
 To me, quotes are simply pocket-sized life lessons! 
 And the best ones do not even need context!"
 image: "/assets/images/thumbs/2024-03-17-pocket-sized-quotes.jpg"
-topic: books
+topic: others
 cover: "/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.webp"
 ---
 
