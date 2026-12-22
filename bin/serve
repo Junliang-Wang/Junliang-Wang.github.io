@@ -7,6 +7,8 @@ export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
 export PATH="$(ruby -e 'print Gem.user_dir')/bin:$PATH"
 bundle _2.5.20_ config set --local path vendor/bundle >/dev/null
 bundle _2.5.20_ check >/dev/null || bundle _2.5.20_ install
+# Turn on the photo check before every commit and push (see bin/images).
+[ -n "$(git config core.hooksPath)" ] || git config core.hooksPath bin/hooks
 cmd="${1:-serve}"
 if [ "$cmd" = build ]; then
   exec bundle _2.5.20_ exec jekyll build
