@@ -5,6 +5,7 @@ image: /assets/images/thumbs/profile.jpg
 title: CV
 permalink: /cv/
 nav: true
+search_title: "CV: quantum scientist in Sydney | Junliang Wang"
 ---
 [Publications](#publications)
 [Work experience](#work-experience)
