@@ -1,9 +1,7 @@
 ---
 layout: page
 title: Nanofab gallery
-nav_title: Nanofab
 permalink: /nanofab/
-nav: true
 ---
 
 During my PhD, I spent countless hours in the clean room for fabricating my nanoelectronic devices.

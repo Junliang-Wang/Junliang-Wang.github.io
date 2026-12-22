@@ -1,8 +1,8 @@
 # Redesign plan
 
-Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 and 3 are built on that branch and not published.
+Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 to 4 are built on that branch and not published.
 
-**Next step:** the owner tries the built site at http://127.0.0.1:4102 (`bin/serve`). Then step 4, CV and papers.
+**Next step:** the owner confirms the decisions and says yes to publishing (step 6).
 
 ## Decisions
 
@@ -23,9 +23,9 @@ Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 and 3 are
 ## Steps
 
 1. **Foundation (built):** own layouts, `assets/css/site.css`, small scripts in `assets/js/`, `bin/images` for photos.
-2. **Tracking:** GoatCounter (`junliangwang.goatcounter.com`) has been live on `main` since 2026-12-22 and is tested. It is in `_includes/head.html`, production builds only; keep it when the templates are replaced. Still to do: verify the site in Search Console and add a sitemap.
+2. **Tracking:** GoatCounter (`junliangwang.goatcounter.com`) has been live on `main` since 2026-12-22 and is tested. It is in `_includes/head.html`, production builds only; keep it when the templates are replaced. `sitemap.xml` is generated. Still to do after release: verify the site in Search Console.
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
-4. **CV and papers:** `_data/cv.yml` and `_data/publications.yml` feed the pages. A monthly check proposes new papers; the owner approves them. Two 2025 *Nature Communications* papers in ORCID are missing from the CV: confirm before adding.
+4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
 5. **Photos and extras:** gallery, then small standalone HTML games.
 6. **Release:** owner reviews locally, confirm the GitHub Pages build, merge to `main` only on the owner's yes, then turn on "Enforce HTTPS".
 

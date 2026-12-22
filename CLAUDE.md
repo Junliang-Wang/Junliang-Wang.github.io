@@ -43,7 +43,9 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 - New photos: put them in `assets/images/`, run `bin/images` (WebP, max 1600 px, removes all metadata), then `bin/images thumb SOURCE POST-SLUG` for the feed picture.
 - `index.markdown`: headline and highlights. `stories.html`: all stories. Profile links are in `_config.yml`.
 - Menu tabs: a page with `nav: true` appears in the menu (`nav_title` for a shorter name).
-- `a2_cv.markdown`: CV. `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
+- `a0_research.markdown` and `a2_cv.markdown`: research and CV, fed by `_data/publications.yml` and `_data/cv.yml`. `bin/papers` lists new papers from ORCID.
+- Never use `first`, `last` or `size` as a data field name: Liquid treats them as built-ins.
+- `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
 - `_layouts/`, `_includes/`, `assets/css/site.css`, `assets/js/`: own theme. The minima theme is still named in `_config.yml` only because GitHub Pages would otherwise add its default one.
 - `_mockups/`: design mockups, gitignored.
 - `bin/`: local tooling, excluded from the published site.

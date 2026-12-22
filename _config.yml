@@ -31,6 +31,7 @@ github_username:  Junliang-Wang
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 
 show_excerpts: true
 # excerpt_separator: <!--more-->
@@ -81,3 +82,8 @@ timezone: UTC
 scholar_url: https://scholar.google.com/citations?user=jVnCq5AAAAAJ&hl=en
 github_url: https://github.com/Junliang-Wang
 instagram_url:
+
+# Picture shown when a page without its own picture is shared.
+defaults:
+  - scope: {path: ""}
+    values: {image: /assets/images/thumbs/2026-04-28-backyard-ultra.jpg}

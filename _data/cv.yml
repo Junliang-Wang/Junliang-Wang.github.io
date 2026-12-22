@@ -1,0 +1,63 @@
+# Work and education on /cv/. Papers live in publications.yml.
+work:
+  - title: "Research scientist"
+    when: May 2023 to present
+    place: "[Silicon Quantum Computing (Sydney, Australia)](https://sqc.com.au/)"
+    points: |
+      - Automate the characterization workflow of **multi-donor quantum devices**
+      - Explore **novel qubit architectures** for a scalable quantum computer
+      - **Identify bottlenecks** and provide **first-hand feedback** to software, hardware and cleanroom experts
+  - title: "Researcher in Condensed Matter Physics"
+    when: Nov 2017 to May 2023
+    place: "[Institut Néel CNRS (Grenoble, France)](https://neel.cnrs.fr/)"
+    points: |
+      - Demonstrated [**two-electron quantum interference**](https://doi.org/10.1038/s41565-023-01368-5) at a single-particle level: an essential building block for **electron flying qubits**
+      - Developed the first [**pulse compression**](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.12.031035) technique for **acoustic phonons** (GHz range)
+      - Increased **nanofabrication** yield above 90% of **semiconductor GaAs nanodevices** (30 nm patterns) in clean room facilities
+      - Integrated **Arbitrary Waveform Generators** (20 GHz bandwidth) to a **real-time acquisition** setup (FPGA, DAC, ADC) with **picosecond synchronization**
+      - Developed **Python-based drivers** for AWGs (Tektronix and Keysight), sourcemeters (Keithley) and real-time/sampling oscilloscopes (LeCroy)
+      - Upgraded a **cryogenic dilution refrigerator** (20 mK) for highly reliable electrical stability during thermal cycling
+      - **CAD** nanocircuit **design automation** (GDSII + Python)
+      - **Organized monthly scientific seminars** for a broad audience
+  - title: "Visiting researcher"
+    when: Oct 2020 to Dec 2020
+    place: "[nextnano GmbH (Munich, Germany)](https://www.nextnano.de/)"
+    points: |
+      - Created the project [**nextnanopy**](https://github.com/nextnanopy/nextnanopy): an open-source and user-friendly Python package to interface the company’s simulation software
+      - Developed a quantitative [**3D electrostatic model**](https://doi.org/10.48550/arXiv.2205.00846) for GaAs heterostructure
+      - **Benchmarked** the model with 110 nanodevices
+  - title: "Research intern"
+    when: Jun 2017 to Sep 2017
+    place: "[IMDEA Materiales (Madrid, Spain)](https://materials.imdea.org/)"
+    points: |
+      - Internship report: [“GPU-accelerated conjugate gradient for variational approach in computational homogenization”](https://1drv.ms/b/s!AhCoXOs9bWF3o81c-6wpMGVRzSwoGg?e=PtK3qz)
+      - **Awarded** with [“Research initiation fellowship”](https://1drv.ms/b/s!AhCoXOs9bWF3o84G_1sQRh8Xodqqtg?e=yx3Llo) grant
+      - **GPU programming with Python** (PyCUDA), resulting in a 3x faster conjugate gradient algorithm
+  - title: "Research intern"
+    when: May 2016 to Jul 2016
+    place: "[Universität zu Köln](https://www.uni-koeln.de/), COPT (Cologne, Germany)"
+    points: |
+      - Internship report: [“Investigations on the influence of NIR laser treatment on P3HT:PCBM films”](https://1drv.ms/b/s!AhCoXOs9bWF3o81d0hUegrOzEULhbg?e=ydSBNK)
+      - Investigation of **organic solar cell** surface treatments with high-power laser
+      - **Fabrication** in a glovebox environment
+      - **Characterization** with AFM, UV-VIS spectrometer and X-ray diffraction
+education:
+  - title: "PhD in Condensed Matter Physics"
+    when: Sep 2018 to Jul 2022
+    place: "Université Grenoble Alpes (France)"
+    points: |
+      - PhD thesis: [“Surface acoustic waves as testbed for electron flying qubits”](https://1drv.ms/b/s!AhCoXOs9bWF3pJt7UC0MgzT9_0SfQg?e=C2SeFi) — [Best thesis award](https://doctorat.univ-grenoble-alpes.fr/doctoral-college/phd-news/2023-thesis-prize-10-young-phd-graduates-honored-by-the-universite-grenoble-alpes-1247880.kjsp?RH=1611136996047)
+      - European excellence grant: _Marie Skłodowska-Curie Fellowship (No. 754303)_
+      - Published 6 scientific papers, including two first-authors in [*Nature Nanotechnology*](https://doi.org/10.1038/s41565-023-01368-5) and [*Physical Review X*](https://doi.org/10.1103/PhysRevX.12.031035).
+  - title: "MSc in Materials Engineering"
+    when: Sep 2016 to Sep 2018
+    place: "Universidad Politécnica de Madrid (Spain)"
+    points: |
+      - Master thesis: [“Surface acoustic wave engineering for single-electron transport”](https://1drv.ms/b/s!AhCoXOs9bWF3o81exprCQYG7kIEhjg?e=UtpYNu)
+      - Graduated with honours — Rank 1 / 11 graduates — GPA 9.37 / 10
+  - title: "BSc in Nanoscience and Nanotechnology"
+    when: Sep 2012 to Sep 2016
+    place: "Universitat Autònoma de Barcelona (Spain)"
+    points: |
+      - Bachelor thesis: [“Synthesis and characterization of TiO2 nano fluids as electroactive materials for energy storage in flow cells”](https://1drv.ms/b/s!AhCoXOs9bWF3o81f3SXa3msiVq0XVA?e=E2KGn6)
+      - Graduated with honours — Rank 2 / 61 graduates — GPA 8.80 / 10

@@ -1,12 +1,8 @@
-# Junliang-Wang.github.io
-My personal website
+# junliangwang.com
 
-Build and preview in real time:
-```
-bundle exec jekyll serve --livereload --drafts
-```
+My personal website, built with Jekyll on GitHub Pages.
 
-To reset the build:
-```
-bundle exec jekyll clean
-```
+- Preview: `bin/serve`, then open http://127.0.0.1:4102
+- Build only: `bin/serve build`
+- Clean new photos: `bin/images`
+- Look for new papers: `bin/papers`

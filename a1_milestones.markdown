@@ -52,4 +52,4 @@ I’ve listed below some of **my personal achievements** that I feel genuinely p
 
 ## Others
 - Winner of [_Terrible Ideas Hackathon_](https://terriblehack.com/projects/opening-or-flouring) with our [pitch-controlled door](https://www.linkedin.com/posts/junliang-wang_we-won-a-hackathon-a-terrible-ideas-hackathon-activity-7233965182694080512-rxix?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABaKE70BND9iussxDQ4ht6du_aUxW9kwa7E)! (Sydney, 2024)
-- Second place in a startup competion during my bachelor's with a bluetooth-controlled LED! (Barcelona, 2014)
+- Second place in a startup competition during my bachelor's with a bluetooth-controlled LED! (Barcelona, 2014)

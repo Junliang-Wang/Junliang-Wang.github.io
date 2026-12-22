@@ -1,0 +1,64 @@
+# Papers, newest first. Shown on /research/ and /cv/. `bin/papers` lists new ones found in ORCID.
+# first_author: true = first author or equal first author. plain: one sentence for non-specialists; papers with it are highlighted on /research/.
+- title: An 11-qubit atom processor in silicon
+  journal: Nature
+  year: 2025
+  doi: 10.1038/s41586-025-09827-w
+  first_author: true
+  plain: We linked two groups of atoms in a silicon chip and made them work together as one small quantum processor.
+  highlight: {name: Nature Research Briefing, url: "https://www.nature.com/articles/d41586-025-04044-x"}
+- title: Eigenstate control of plasmon wavepackets with electron-channel blockade
+  journal: Nature Communications
+  year: 2025
+  doi: 10.1038/s41467-025-64876-z
+- title: Evidence of Coulomb liquid phase in few-electron droplets
+  journal: Nature
+  year: 2025
+  doi: 10.1038/s41586-025-09139-z
+  plain: We made a handful of flying electrons collide and saw signs that they move together, like a tiny drop of liquid.
+  highlight: {name: Nature News & Views, url: "https://www.nature.com/articles/d41586-025-01713-9"}
+- title: Electronic interferometry with ultrashort plasmonic pulses
+  journal: Nature Communications
+  year: 2025
+  doi: 10.1038/s41467-025-58939-4
+- title: "Electron qubits surfing on acoustic waves: review of recent progress"
+  journal: "Journal of Physics D: Applied Physics"
+  year: 2024
+  doi: 10.1088/1361-6463/ad6c5a
+  first_author: true
+- title: On-demand single-electron source via single-cycle acoustic pulses
+  journal: Physical Review Applied
+  year: 2024
+  doi: 10.1103/PhysRevApplied.21.024034
+- title: Coulomb-mediated antibunching of an electron pair surfing on sound
+  journal: Nature Nanotechnology
+  year: 2023
+  doi: 10.1038/s41565-023-01368-5
+  first_author: true
+  plain: We sent two single electrons towards each other on a sound wave and saw them push each other apart.
+  highlight: {name: Nature News & Views, url: "https://www.nature.com/articles/s41565-023-01389-0"}
+- title: "Generation of a single-cycle acoustic pulse: A scalable solution for transport in single-electron circuits"
+  journal: Physical Review X
+  year: 2022
+  doi: 10.1103/PhysRevX.12.031035
+  first_author: true
+  plain: We squeezed a long sound wave into one short pulse that carries a single electron across a chip.
+  highlight: {name: Physics, url: "https://physics.aps.org/articles/v15/132"}
+- title: "Semiconductor-based electron flying qubits: Review on recent progress accelerated by numerical modelling"
+  journal: EPJ Quantum Technology
+  year: 2022
+  doi: 10.1140/epjqt/s40507-022-00139-w
+- title: "Unveiling the charge distribution of a GaAs-based nanoelectronic device: A large experimental data-set approach"
+  journal: Physical Review Research
+  year: 2022
+  doi: 10.1103/PhysRevResearch.4.043163
+  first_author: true
+- title: In-flight distribution of an electron within a surface acoustic wave
+  journal: Applied Physics Letters
+  year: 2021
+  doi: 10.1063/5.0062491
+  note: Editor’s pick
+- title: Sound-driven single-electron transfer in a circuit of coupled quantum rails
+  journal: Nature Communications
+  year: 2019
+  doi: 10.1038/s41467-019-12514-w

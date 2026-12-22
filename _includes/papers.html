@@ -1,0 +1,10 @@
+<ul class="papers">
+  {%- for p in site.data.publications %}
+  <li>
+    <span class="year">{{ p.year }}</span>
+    <div><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% if p.first_author %}*{% endif %}
+    <p class="meta"><i>{{ p.journal }}</i>{% if p.highlight %}, featured in <a href="{{ p.highlight.url }}">{{ p.highlight.name | escape }}</a>{% endif %}{% if p.note %}, {{ p.note }}{% endif %}</p></div>
+  </li>
+  {%- endfor %}
+</ul>
+<p class="meta">* First author or equal first author</p>
