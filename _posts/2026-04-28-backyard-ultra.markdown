@@ -50,7 +50,7 @@ A few hours later, when the demon appeared, it came with a question: *who are yo
 
 My parents? They don't support me running long distances.
 My friends? I know they love me as I am.
-Myself? I'm already proud of who I've became.
+Myself? I'm already proud of who I've become.
 
 **Then why am I pushing so hard?**
 
