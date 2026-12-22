@@ -2,7 +2,7 @@
 
 Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work on a branch for new changes.
 
-**Next step:** Search Console, then the photo gallery.
+**Next step:** finish and publish the photo tool on the owner's Mac (see "Handover: photo tool"). Then Search Console and the photo gallery.
 
 ## Decisions
 
@@ -38,10 +38,32 @@ Later: "Start here" chosen from the most-finished posts after about three months
 ## Waiting on the owner
 
 - Say yes to publishing the photo tool and phone versions.
-- On the Mac, once: `python3 -m pip install pillow pillow-heif`, then `bin/images setup FOLDER`.
 - Say which fabrication yield is right: "above 90%" (CV), "almost 100%" (PhD story) or "100% for almost all" (`/nanofab/`).
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
 - Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
+
+## Handover: photo tool
+
+Status 2026-12-22: built and tested in a cloud session, on branch `claude/great-cori-sqobux`. Not on `main`, so not live. `main` was at `c4567a5`. Remove this section once everything below is done.
+
+**Tested in the cloud:** all 27 pages at two phone and two desktop sizes, against the version before; a story folder with JPEG, iPhone (HEIC) and PNG test photos; 12 bad files, all stopped at commit; a photo with GPS added and then deleted, stopped at push.
+
+**Not tested:** macOS, the owner's real photo folder, and the live site with these changes.
+
+**On the Mac, in this order:**
+
+1. `git status` first. If there is unsaved work, stop and ask the owner. Then `git fetch origin` and `git switch claude/great-cori-sqobux`.
+2. `python3 -m pip install pillow pillow-heif`. If Python refuses ("externally managed"), ask the owner before choosing another way; `bin/images` and the hooks use whichever `python3` comes first.
+3. `bin/images setup FOLDER` with the private originals folder (its path is in the private context file, never here). This also turns on the photo check: `git config core.hooksPath` must answer `bin/hooks`.
+4. `bin/images check` must end with "all clean".
+5. Try one real story folder that has iPhone photos: `bin/images add STORY zz-test`. Expect upright photos with normal colours in `assets/images/posts/zz-test/`, and unchanged originals. If a photo cannot be read, OneDrive may not have downloaded it yet. Then delete `assets/images/posts/zz-test/` and run `bin/images`, which removes its phone versions; `git status` must be clean.
+6. Try the lock: `git add` a copy of an original and commit. It must be refused. Unstage and delete the copy.
+7. `bin/serve`: show the owner the landing page and one story at phone and desktop width.
+8. Ask the owner for a yes to publish. Then `git fetch origin`, merge the branch into `main` and push.
+9. When GitHub Pages has finished, check on the live site: landing page, `/corsica/`, `/gpt100/`, `/cv/`, `/nanofab/`, and that phones load pictures from `/assets/images/phone/`.
+10. Update this file: mark step 5 as published and remove this section.
+
+**If the live site looks wrong:** `git revert` the merge on `main` and push. This restores the earlier pages without rewriting history.
 
 ## Visitor counts
 
