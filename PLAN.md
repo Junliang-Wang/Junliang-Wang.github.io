@@ -40,6 +40,7 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 ## Visitor counts
 
 - **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` on `main` and `redesign`, in production builds only, so local previews are never counted.
+- **Read the counts:** `bin/visits` for the last 7 days, `bin/visits 30` for 30. It uses an API key that can read but not change anything, kept in the owner's macOS Keychain, never in this repo.
 - **New pages:** counted automatically, because every page uses the same head file.
 - **One name per page:** the tag sends Jekyll's `page.url`, so `/cv/` and `/cv/index.html` count as one page. The 404 page sends the address that was tried, which reveals broken links.
 - **Repeat visits:** the same visitor reloading a page is counted once within GoatCounter's session window.

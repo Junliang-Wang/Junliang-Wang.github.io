@@ -48,4 +48,5 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 - `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
 - `_layouts/`, `_includes/`, `assets/css/site.css`, `assets/js/`: own theme. The minima theme is still named in `_config.yml` only because GitHub Pages would otherwise add its default one.
 - `_mockups/`: design mockups, gitignored.
+- `bin/visits [DAYS]`: visitor counts per page. Never print the API key or put it in a file.
 - `bin/`: local tooling, excluded from the published site.
