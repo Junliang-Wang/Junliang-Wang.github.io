@@ -37,9 +37,8 @@ Later: "Start here" chosen from the most-finished posts after about three months
 
 ## Waiting on the owner
 
-- Say which fabrication yield is right: "above 90%" (CV), "almost 100%" (PhD story) or "100% for almost all" (`/nanofab/`).
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
-- Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
+- Nothing needed for Instagram now: the owner left it out (2026-12-22). The link stays hidden while `instagram_url` in `_config.yml` is empty.
 
 ## Visitor counts
 
