@@ -85,3 +85,6 @@ instagram_url:
 defaults:
   - scope: {path: ""}
     values: {image: /assets/images/thumbs/2026-04-28-backyard-ultra.jpg}
+  # Google Search Console checks this file to confirm who owns the site. Keep it; it is not a page to list.
+  - scope: {path: "googled73e813c1cad7784.html"}
+    values: {sitemap: false}
