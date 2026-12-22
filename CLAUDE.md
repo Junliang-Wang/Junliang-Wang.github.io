@@ -26,6 +26,7 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 - One accent, on about 2-5% of the screen: links, the selected state, focus. No large coloured areas.
 - Soft but readable: no pure black on white; text contrast at least 4.5:1.
 - Every post has an image. Keep the introduction on the landing page short.
+- Stories, CV and other text pages keep the owner's original style (`.prose` in `site.css`): title and subtitle on the cover picture, centred chapter titles, italic quotes, 15px corners, tight lists, lines between sections, rounded CV buttons. Do not restyle it unless asked; it is exempt from the size list below.
 - At most two font families. Sizes 12/14/16/20/24/32, nothing important below 14px. Spacing 4/8/12/16/24/32/48/64.
 - Behaviour stays conventional: no pop-ups, no decorative animation. Touch targets at least 44px on phones.
 - Check every page at desktop and phone width before showing it.
@@ -38,14 +39,14 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 
 ## Layout
 
-- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (adventures, ideas, science or books), `image` (feed and share picture), and optionally `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
+- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (adventures, ideas, science, books or random), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
 - Pinned stories: `pinned: 1` is the large one on the landing page, 2 and 3 sit beside it. Keep it at three.
 - New photos: put them in `assets/images/`, run `bin/images` (WebP, max 1600 px, removes all metadata), then `bin/images thumb SOURCE POST-SLUG` for the feed picture.
-- `index.markdown`: headline and highlights. `stories.html`: all stories. Profile links are in `_config.yml`.
+- `index.markdown`: headline and highlights. All stories are on this page; there is no separate stories page. Profile links are in `_config.yml`.
 - Menu tabs: a page with `nav: true` appears in the menu (`nav_title` for a shorter name).
 - `a0_research.markdown` and `a2_cv.markdown`: research and CV, fed by `_data/publications.yml` and `_data/cv.yml`. `bin/papers` lists new papers from ORCID.
 - Never use `first`, `last` or `size` as a data field name: Liquid treats them as built-ins.
-- `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
+- `a3_books.markdown` + `_data/*_readings.csv`: reading lists. Three-star books appear under "My favorites" by themselves; for a new year, add it to `years` in the page.
 - `_layouts/`, `_includes/`, `assets/css/site.css`, `assets/js/`: own theme. The minima theme is still named in `_config.yml` only because GitHub Pages would otherwise add its default one.
 - `_mockups/`: design mockups, gitignored.
 - `bin/visits [DAYS]`: visitor counts per page. Never print the API key or put it in a file.

@@ -12,36 +12,25 @@ Who knows, you may find here **a book that will change your mind!**
 I am always hunting for great books (any topic!).
 So, don't hesitate to **recommend me your favorites!**
 
-Note that:
-- Some books appear multiple times because I re-read favorites (their ratings may vary over time)
-- Ratings are *highly* subjective; don’t treat them as absolute.
+---
 
-<span class="star">★★★</span> Amazing book, mindblowing, all-time favorite.
+## My favorites
 
-<span class="star">★★</span><span class="star empty">☆</span> Highly recommendable, a nice read, I enjoyed a lot.
+{% assign years = "2025,2024,2023,2022,2021" | split: "," %}
+{% include top_books.html years=years %}
 
-<span class="star">★</span><span class="star empty">☆☆</span> Neutral, but still recommendable.
+---
 
-<span class="star empty">☆☆☆</span> I got bored, I didn't enjoyed.
+## Everything I read
 
-## 2025
+Three stars is an all-time favorite, no star means I got bored.
+Some books appear in several years because I re-read them.
 
-{% include table.html csv_file="2025_readings" %}
-
-## 2024
-
-{% include table.html csv_file="2024_readings" %}
-
-## 2023
-
-{% include table.html csv_file="2023_readings" %}
-
-## 2022
-
-{% include table.html csv_file="2022_readings" %}
-
-## 2021
-
-{% include table.html csv_file="2021_readings" %}
+{% for year in years %}{% assign list = year | append: "_readings" %}
+<details>
+<summary>{{ year }} <span class="meta">{{ site.data[list] | size }} books</span></summary>
+{% include table.html csv_file=list %}
+</details>
+{% endfor %}
 
 <script src="/assets/js/tables.js"></script>

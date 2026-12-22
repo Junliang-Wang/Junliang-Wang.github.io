@@ -1,0 +1,16 @@
+{%- comment -%} Three-star books from every year, newest first. A re-read book is listed once. {%- endcomment -%}
+{%- assign seen = "|" -%}
+<ul class="top-books">
+{%- for year in include.years %}
+  {%- assign list = year | append: "_readings" %}
+  {%- for row in site.data[list] %}
+    {%- assign rating = row.Rating | plus: 0 %}
+    {%- assign title = row.Book | split: ":" | first | strip %}
+    {%- assign key = title | downcase | prepend: "|" | append: "|" %}
+    {%- if rating == 3 %}{% unless seen contains key %}
+      {%- assign seen = seen | append: key %}
+  <li><b>{{ title }}</b><span>{{ row.Author }}</span></li>
+    {%- endunless %}{% endif %}
+  {%- endfor %}
+{%- endfor %}
+</ul>

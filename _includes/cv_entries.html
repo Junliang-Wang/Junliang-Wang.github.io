@@ -1,10 +1,7 @@
 {%- for e in include.entries %}
 <section class="entry">
-  <p class="year">{{ e.when }}</p>
-  <div>
-    <h3>{{ e.title }}</h3>
-    <p class="place">{{ e.place | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
-    {{ e.points | markdownify }}
-  </div>
+  <h3>{{ e.title }}</h3>
+  <p>{{ e.when }} | <i>{{ e.place | markdownify | remove: '<p>' | remove: '</p>' | strip }}</i></p>
+  {{ e.points | markdownify }}
 </section>
 {%- endfor %}

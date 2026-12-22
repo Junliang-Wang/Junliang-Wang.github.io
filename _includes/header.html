@@ -1,7 +1,6 @@
 <header class="top-bar wrap">
   <a class="name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
   <nav aria-label="Main">
-    <a href="{{ '/stories/' | relative_url }}"{% if page.url == '/stories/' %} aria-current="page"{% endif %}>Stories</a>
     {%- assign tabs = site.pages | where: "nav", true | sort: "path" -%}
     {%- for tab in tabs %}
     <a href="{{ tab.url | relative_url }}"{% if page.url == tab.url %} aria-current="page"{% endif %}>{{ tab.nav_title | default: tab.title | escape }}</a>

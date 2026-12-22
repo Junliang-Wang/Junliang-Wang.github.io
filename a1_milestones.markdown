@@ -16,6 +16,8 @@ We must **celebrate them all**!
 
 I’ve listed below some of **my personal achievements** that I feel genuinely proud of.
 
+---
+
 ## Running
 
 **Trail running journey**
@@ -33,6 +35,8 @@ I’ve listed below some of **my personal achievements** that I feel genuinely p
   - [Half marathon](https://www.multisportaustralia.com.au/races/runaway-sydney-half-marathon-2023/events/1/results/individuals/20866/): 1:26:49 (4:06/km) (2023)
   - [Marathon](https://www.multisportaustralia.com.au/races/sydney-marathon-2024/events/1/results/individuals/13191): 3:32:08 (5:02/km) (2024)
 
+---
+
 ## Challenging adventures
 
 **Cycling Sydney to Melbourne (2025)**
@@ -49,6 +53,8 @@ I’ve listed below some of **my personal achievements** that I feel genuinely p
   - Solo hike for 10 days with a tent
   - 180k +11,000m (from North to South via GR20)
   - Checkout the [blog post](/corsica/)!
+
+---
 
 ## Others
 - Winner of [_Terrible Ideas Hackathon_](https://terriblehack.com/projects/opening-or-flouring) with our [pitch-controlled door](https://www.linkedin.com/posts/junliang-wang_we-won-a-hackathon-a-terrible-ideas-hackathon-activity-7233965182694080512-rxix?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABaKE70BND9iussxDQ4ht6du_aUxW9kwa7E)! (Sydney, 2024)

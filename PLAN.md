@@ -13,7 +13,9 @@ Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 to 4 are 
 | Landing page | Short snapshot of who the owner is with key links, then a feed where every post has an image | New visitors understand quickly; images draw attention |
 | Look | Calm neutrals, one accent, photos bring the colour. The first image-feed mockup was turned down: its large blue header was disliked | Owner's taste |
 | Landing page direction | Mockup 1 (Gallery): clean header, icon plus text links, category filters, chosen (pinned) stories on top, the first one large | Owner's choice |
-| Older stories | Swipe row on the landing page, newest first, plus a full grid at `/stories/` | Owner chose swiping; the grid keeps old posts findable. Revisit if the row gets too long |
+| Older stories | Swipe row on the landing page, newest first, with category filters. No separate stories page | Owner found the Stories tab redundant. Revisit if the row gets too long |
+| Text style | Stories, CV and Milestones keep the original look: title on the cover picture, fonts, quotes, rounded corners, lines, CV buttons | Owner's choice: they styled every post and like it |
+| Books | Three-star favorites first, then each year folded | The star explanations and long tables felt clunky |
 | Visitor tracking | GoatCounter, free plan | No cookies, so no consent pop-up expected |
 | Google searches | Google Search Console | Free, nothing added to pages |
 | Comments | None for now, and no paid service | The free option found, giscus, requires a GitHub account |
@@ -47,7 +49,7 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 - **Own visits:** open `https://www.junliangwang.com/#toggle-goatcounter` once in each browser to stop counting it; open it again to undo.
 - **Limits:** visitors who block trackers or JavaScript are not counted. New visits can take a minute or so to appear.
 - **Tested 2026-12-22 on the live site:** all 25 pages and one missing page, each shown once in the dashboard. Those 26 visits are tests.
-- **After release, test again:** visit `/stories/` and `/research/` (new pages), then check that they appear.
+- **After release, test again:** visit `/research/` (new page), then check that it appears.
 
 ## Keep it portable
 

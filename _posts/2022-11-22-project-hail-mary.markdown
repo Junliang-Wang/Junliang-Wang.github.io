@@ -9,6 +9,7 @@ If not, you are doubly lucky because two amazing interstellar journeys are waiti
 "
 image: "/assets/images/thumbs/2022-11-22-project-hail-mary.jpg"
 topic: books
+heading: "Project Hail Mary"
 subtitle: "An electrifying interstellar journey"
 ---
 

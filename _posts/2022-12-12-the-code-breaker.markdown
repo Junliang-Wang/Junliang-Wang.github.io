@@ -8,6 +8,7 @@ Let me first ask you: have you ever heard about the first genetically modified t
 "
 image: "/assets/images/thumbs/2022-12-12-the-code-breaker.jpg"
 topic: books
+heading: "The Code Breaker"
 subtitle: "Mimicking the nature to edit our genes"
 ---
 

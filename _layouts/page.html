@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article class="prose">
+<article class="prose {{ page.text_style | default: 'page' }}">
   <h1>{{ page.title | escape }}</h1>
 {{ content }}
 </article>

@@ -4,20 +4,14 @@ title: CV
 permalink: /cv/
 nav: true
 ---
+[Publications](#publications)
 [Work experience](#work-experience)
 [Education](#education)
-[Publications](#publications)
 [Coding](#coding)
 [Languages](#languages)
 {: .jump}
 
-## Work experience
-
-{% include cv_entries.html entries=site.data.cv.work %}
-
-## Education
-
-{% include cv_entries.html entries=site.data.cv.education %}
+---
 
 ## Publications
 
@@ -25,12 +19,28 @@ nav: true
 
 {% include papers.html %}
 
+---
+
+## Work experience
+
+{% include cv_entries.html entries=site.data.cv.work %}
+
+---
+
+## Education
+
+{% include cv_entries.html entries=site.data.cv.education %}
+
+---
+
 ## Coding
 
 - [nextnanopy](https://github.com/nextnanopy/nextnanopy) — a Python package to interface the [nextnano](https://www.nextnano.com/) software
 - [idtpy](https://github.com/Junliang-Wang/idtpy) — a Python package for the design of interdigital transducers for SAW devices
 - [pystruments](https://github.com/Junliang-Wang/pystruments) — a Python package for instrument drivers
 - [qube](https://github.com/Junliang-Wang/qube) — a Python package built on top of [QCoDeS](https://qcodes.github.io/) with additional user-friendly features
+
+---
 
 ## Languages
 

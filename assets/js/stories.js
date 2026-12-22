@@ -1,7 +1,7 @@
-// Category filter for both story pages, plus the swipe row on the landing page.
+// Landing page: category filter and the swipe row.
 (() => {
   const $ = (s) => document.querySelector(s);
-  const pins = $('#pins'), row = $('#row'), grid = $('#grid'), prev = $('#prev'), next = $('#next');
+  const pins = $('#pins'), row = $('#row'), prev = $('#prev'), next = $('#next');
   const posts = [...document.querySelectorAll('.post')];
   const byDate = (a, b) => b.dataset.date - a.dataset.date;
   const byPin = (a, b) => (a.dataset.pin || 99) - (b.dataset.pin || 99) || byDate(a, b);
@@ -14,10 +14,6 @@
 
   // "All" shows the pinned stories on top. A category shows its own best one: pinned first, else latest.
   function show(topic) {
-    if (grid) {
-      posts.forEach((p) => { p.hidden = topic !== 'all' && p.dataset.topic !== topic; });
-      return;
-    }
     const match = posts.filter((p) => topic === 'all' || p.dataset.topic === topic).sort(byPin);
     const top = topic === 'all' ? match.filter((p) => p.dataset.pin) : match.slice(0, 1);
     pins.replaceChildren(...top);
