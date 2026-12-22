@@ -45,7 +45,7 @@ I find it quite artistic! This design has two quantum dots (dashed circles) on b
 The idea is to have an **injection path as smooth as possible**, while keeping full control of our single dot. 
 As you can see, the metallic gates are densely packed and nanoscopic, which makes the **nanofab quite challenging**. 
 Tests after tests, I finally ended up with a full basket of tricks which enhances its success rate. 
-Let me emphasize that these tricks allowed me to have 100% yield for almost all my posterior fabs.
+Let me emphasize that these tricks allowed me to have a yield above 90% in my posterior fabs.
 
 From the physics point of view, however, we realized that having a smooth injection actually is detrimental for our synchronization technique. 
 To be specific, in order to send an electron with precise timing, we need to prepare it in a metastable position where it stays in the dot when the SAW passes. 

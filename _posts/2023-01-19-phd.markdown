@@ -121,7 +121,7 @@ Nanofabrication taught me two important lessons: **be patient and care about the
 For example, I realized how important was to take many detailed pictures of the devices after each step, even though it was time consuming. 
 Thanks to this habit, every time I spotted a problem, I could narrow down between which stages the damaged occurred. 
 Therefore, it allowed me to come up with custom solutions. 
-By caring about every single detail in the process, I managed to achieve an **almost 100% fabrication yield**.
+By caring about every single detail in the process, I managed to achieve a **fabrication yield above 90%**.
 
 Let me show you **my most beloved sample** (see below). 
 Leaving the science for another day, the colored patterns are equivalent to nanoscopic "highways" for electrons! 
