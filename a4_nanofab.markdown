@@ -1,5 +1,7 @@
 ---
 layout: page
+description: "Microscope images of the nanoelectronic devices I made during my PhD, and what each one does."
+image: /assets/images/thumbs/hbt9.jpg
 title: Nanofab gallery
 permalink: /nanofab/
 text_style: story
@@ -17,7 +19,7 @@ For those non-technical readers, just appreciate the size of the features (see t
   <img src="/assets/images/nanofab/hbt9.webp" alt="A.k.a. HBT9. This name corresponds to the well-know optical interferometer Hanbury-Brown-Twiss setup (generation 9). Although, a most suitab">
   <div class="image-caption">
   A.k.a. HBT9. This name corresponds to the well-know optical interferometer Hanbury-Brown-Twiss setup (generation 9). 
-Although, a most suitable one should have been HOM, for Hou-Ou-Mandel interferometer.
+Although, a most suitable one should have been HOM, for Hong-Ou-Mandel interferometer.
   </div>
 </div>
 

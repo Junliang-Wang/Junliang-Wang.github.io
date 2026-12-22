@@ -1,5 +1,7 @@
 ---
 layout: page
+description: "CV of Junliang Wang, quantum scientist in Sydney: papers, work experience and education."
+image: /assets/images/thumbs/profile.jpg
 title: CV
 permalink: /cv/
 nav: true

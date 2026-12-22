@@ -1,5 +1,7 @@
 ---
 layout: page
+description: "Books I have read since 2021, with ratings and my all-time favorites."
+image: /assets/images/thumbs/2023-07-18-6-books-that-opened-my-mind.jpg
 title: Books
 permalink: /books/
 nav: true
@@ -10,7 +12,7 @@ The rating reflects my personal favorites.
 Who knows, you may find here **a book that will change your mind!**
 
 I am always hunting for great books (any topic!).
-So, don't hesitate to **recommend me your favorites!**
+So, don't hesitate to **[recommend me your favorites!](mailto:{{ site.data.author.email }}?subject=A%20book%20for%20you)**
 
 ---
 

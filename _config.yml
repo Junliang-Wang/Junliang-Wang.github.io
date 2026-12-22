@@ -19,13 +19,11 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Junliang Wang
-# email: junliang.wang.blog@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   A little bit of goodness inside my head
 baseurl: "" # the subpath of your site, e.g. /blog
 url: https://www.junliangwang.com # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
-github_username:  Junliang-Wang
 
 # Build settings
 theme: minima
@@ -33,7 +31,6 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
-show_excerpts: true
 # excerpt_separator: <!--more-->
 # header_pages:
 #   - /1_blog.md

@@ -125,8 +125,13 @@ figcaption, .image-caption { margin-top: 8px; font-size: 14.4px; color: #666; te
 .quote-author { text-align: right; }
 .book { text-align: center; font-size: 32px; font-weight: 700; }
 .book-author { text-align: center; font-size: 19.2px; font-style: italic; }
+.author { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; border-top: 1px solid var(--line); padding-top: 24px; }
+.prose > .author { margin: 48px 0 0; }
+.prose .author img { width: 64px; height: 64px; margin: 0; border-radius: 50%; object-fit: cover; }
+.prose .author p { flex: 1 1 200px; margin: 0; font-size: 16px; line-height: 1.4; text-align: left; }
+.author a { display: inline-flex; align-items: center; min-height: 44px; }
 .more { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); padding-top: 24px; }
-.prose > .more { margin: 48px 0 0; }
+.prose > .more { margin: 24px 0 0; }
 .more a { flex: 0 1 45%; line-height: 1.4; text-decoration: none; }
 .more a:hover { text-decoration: underline; }
 .more a:last-child:not(:first-child) { text-align: right; }

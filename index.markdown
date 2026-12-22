@@ -1,5 +1,7 @@
 ---
 layout: home
+description: "Quantum scientist in Sydney and ultra runner. Essays on ideas, adventures and science."
+image: /assets/images/thumbs/profile.jpg
 headline: Quantum scientist by day, ultra&nbsp;runner by choice.
 bio: I build processors from single atoms in Sydney, and write about what I learn along the way.
 highlights:

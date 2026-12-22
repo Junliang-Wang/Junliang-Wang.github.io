@@ -1,5 +1,7 @@
 ---
 layout: page
+description: "Personal achievements I feel proud of: trail runs up to 100 miles, long cycling and hiking trips, and more."
+image: /assets/images/thumbs/2025-11-15-gpt100.jpg
 title: Milestones
 permalink: /milestones/
 nav: true
@@ -26,8 +28,9 @@ I’ve listed below some of **my personal achievements** that I feel genuinely p
   - First 50k: 50.1k +2126m (2024)
   - First 100k - [UTA100](https://live.utmb.world/uta/2024/runners/1549): 100.4k +4252m 15h40min (2024)
   - Second 100k - [Kosci100](https://www.multisportaustralia.com.au/races/ultra-trail-kosciuszko-2024/events/3/results/individuals/1386): 106.5k +3030m 16h45min (2024)
-  - First 100 Miler - [GPT100](https://events.barefootsport.co.nz/event/1402/results/551908): 162k +7700m 33h9min (2025)
+  - First 100 Miler - [GPT100](https://events.barefootsport.co.nz/event/1402/results/551908): 162k +7700m 33h9min (2025). Read [the story](/gpt100/)!
   - Third 100k - [Buffalo Stampede 100k](https://www.multisportaustralia.com.au/races/buffalo-stampede-festival-2026/events/1/results/individuals/1430/): 100.4k +4800m 19h45min (2026)
+  - Backyard Ultra: 17 hours, one 6.7k loop every hour (2026). Read [the story]({% post_url 2026-04-28-backyard-ultra %})!
 
 **Road running PBs**
   - [5k](https://www.strava.com/activities/8742796919/overview): 19:10 (3:50/km) (2023)

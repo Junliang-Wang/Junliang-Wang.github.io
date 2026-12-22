@@ -18,7 +18,7 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 | Books | Three-star favorites first, then each year folded | The star explanations and long tables felt clunky |
 | Visitor tracking | GoatCounter, free plan | No cookies, so no consent pop-up expected |
 | Google searches | Google Search Console | Free, nothing added to pages |
-| Comments | None for now, and no paid service | The free option found, giscus, requires a GitHub account |
+| Comments | None for now, and no paid service. Readers reply by email instead (address in `_data/author.yml`) | The free option found, giscus, requires a GitHub account |
 | Instagram | Later | Tracking comes first |
 | Papers | Link to Google Scholar; take data from ORCID and OpenAlex | Scholar has no official API |
 
@@ -31,10 +31,12 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 5. **Photos and extras:** gallery, then small standalone HTML games.
 6. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on.
 
-Later: "Start here" chosen from the most-read posts after about three months of data; Instagram sharing; PDF version of the CV.
+Later: "Start here" chosen from the most-finished posts after about three months of data; Instagram sharing; PDF version of the CV.
 
 ## Waiting on the owner
 
+- Approve publishing the changes of 2026-12-22: author line with "Reply by email" under every story, finished-story counts, page descriptions and share pictures, story links on Milestones, corrected CV and nanofab text, old files removed.
+- Say which fabrication yield is right: "above 90%" (CV), "almost 100%" (PhD story) or "100% for almost all" (`/nanofab/`).
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
 - Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
 
@@ -42,6 +44,7 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 
 - **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` in production builds only, so local previews are never counted.
 - **Read the counts:** `bin/visits` for the last 7 days, `bin/visits 30` for 30. It uses an API key that can read but not change anything, kept in the owner's macOS Keychain, never in this repo.
+- **Finished stories:** when the end of a story appears on screen, at least 10 seconds after opening, `assets/js/finished.js` sends `finished/<address>` as an event. `bin/visits` shows it in its own column and leaves it out of the visit total. Use it for "Start here": opens show interest in the title, finishes show interest in the story.
 - **New pages:** counted automatically, because every page uses the same head file.
 - **One name per page:** the tag sends Jekyll's `page.url`, so `/cv/` and `/cv/index.html` count as one page. The 404 page sends the address that was tried, which reveals broken links.
 - **Repeat visits:** the same visitor reloading a page is counted once within GoatCounter's session window.

@@ -1,5 +1,7 @@
 ---
 layout: page
+description: "I build quantum processors from single atoms in silicon. My research in plain words, and all my papers."
+image: /assets/images/thumbs/hbt9.jpg
 title: Research
 permalink: /research/
 nav: true

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Show visitor counts per page from GoatCounter. Reads only; changes nothing.
+"""Show visits per page, and how many readers finished each story, from GoatCounter.
+
+Reads only; changes nothing.
 
 Usage: bin/visits [DAYS]     (default: 7)
 
@@ -53,16 +55,21 @@ def main():
     period = {"start": (end - timedelta(days=int(arg))).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "end": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
     key = read_key()
-    total = get(key, "stats/total", period)["total"]
+    totals = get(key, "stats/total", period)
+    total = totals["total"] - totals.get("total_events", 0)
     hits, more = [], True
     while more:
         reply = get(key, "stats/hits",
                     {**period, "limit": 100, "exclude_paths": [h["path_id"] for h in hits]})
         hits += reply["hits"]
         more = reply["more"] and reply["hits"]
-    print(f"Last {arg} days: {total} visits, {len(hits)} pages\n")
-    for hit in sorted(hits, key=lambda h: (-h["count"], h["path"])):
-        print(f"{hit['count']:6}  {hit['path']}  ({hit['title'].split(' | ')[0]})")
+    # Stories also send "finished/address" when a reader reaches the end (assets/js/finished.js).
+    finished = {h["path"].removeprefix("finished"): h["count"] for h in hits if h.get("event")}
+    pages = [h for h in hits if not h.get("event")]
+    print(f"Last {arg} days: {total} visits, {len(pages)} pages\n")
+    print("visits  finished")
+    for hit in sorted(pages, key=lambda h: (-h["count"], h["path"])):
+        print(f"{hit['count']:6}  {finished.get(hit['path'], ''):>8}  {hit['path']}  ({hit['title'].split(' | ')[0]})")
 
 
 main()

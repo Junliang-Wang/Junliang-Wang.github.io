@@ -22,8 +22,16 @@ layout: default
   </header>
   {%- endif %}
 {{ content }}
+  <aside class="author" aria-label="About the author">
+    <img src="{{ '/assets/images/profile-small.webp' | relative_url }}" alt="" width="64" height="64" loading="lazy">
+    <p><b>{{ site.title | escape }}</b><br>{{ site.data.author.about }}</p>
+    <a href="mailto:{{ site.data.author.email }}?subject={{ page.title | url_encode | replace: '+', '%20' }}">Reply by email</a>
+  </aside>
   <nav class="more" aria-label="More stories">
     {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Older story</span>{{ page.previous.title | escape }}</a>{% endif %}
     {%- if page.next %}<a href="{{ page.next.url | relative_url }}"><span>Newer story</span>{{ page.next.title | escape }}</a>{% endif %}
   </nav>
 </article>
+{%- if jekyll.environment == 'production' %}
+<script src="{{ '/assets/js/finished.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-path="finished{{ page.url | escape }}"></script>
+{%- endif %}
