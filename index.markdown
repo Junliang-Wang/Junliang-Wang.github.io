@@ -1,9 +1,9 @@
 ---
 layout: home
-description: "Quantum scientist in Sydney and ultra runner. Essays on ideas, adventures and science."
+description: "From building quantum computers to running ultras, I love experimenting with life. Here I share the journey."
 image: /assets/images/thumbs/profile.jpg
-headline: Quantum scientist by day, ultra&nbsp;runner by choice.
-bio: I build processors from single atoms in Sydney, and write about what I learn along the way.
+headline: Hey, I'm Junliang!
+bio: From building quantum computers to running ultras, I love experimenting with life. Here I share the journey.
 highlights:
   - icon: atom
     title: An 11-qubit atom processor
