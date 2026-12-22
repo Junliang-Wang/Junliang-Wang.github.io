@@ -27,7 +27,7 @@ Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 to 4 are 
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
 4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
 5. **Photos and extras:** gallery, then small standalone HTML games.
-6. **Release:** owner reviews locally, confirm the GitHub Pages build, merge to `main` only on the owner's yes, then turn on "Enforce HTTPS".
+6. **Release:** owner reviews locally, confirm the GitHub Pages build, merge to `main` only on the owner's yes. "Enforce HTTPS" is already on (2026-12-22).
 
 Later: "Start here" chosen from the most-read posts after about three months of data; Instagram sharing; PDF version of the CV.
 
