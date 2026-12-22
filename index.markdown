@@ -1,9 +1,9 @@
 ---
 layout: home
-description: "From building quantum computers to running ultras, I love experimenting with life. Here I share the journey."
+description: "From building quantum computers to running ultras, I love experimenting with life. Welcome to my brain!"
 image: /assets/images/thumbs/profile.jpg
 headline: Hey, I'm Junliang!
-bio: From building quantum computers to running ultras, I love experimenting with life. Here I share the journey.
+bio: From building quantum computers to running ultras, I love experimenting with life. Welcome to my brain!
 highlights:
   - icon: atom
     title: An 11-qubit atom processor

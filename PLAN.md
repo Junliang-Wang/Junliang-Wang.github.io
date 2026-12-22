@@ -29,13 +29,12 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
 4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
 5. **Photos and extras:** gallery, then small standalone HTML games.
-6. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on.
+6. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on. Second release the same day: new introduction, reply by email, finished-story counts, page share cards.
 
 Later: "Start here" chosen from the most-finished posts after about three months of data; Instagram sharing; PDF version of the CV.
 
 ## Waiting on the owner
 
-- Approve publishing the changes of 2026-12-22: author line with "Reply by email" under every story, finished-story counts, page descriptions and share pictures, story links on Milestones, corrected CV and nanofab text, old files removed.
 - Say which fabrication yield is right: "above 90%" (CV), "almost 100%" (PhD story) or "100% for almost all" (`/nanofab/`).
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
 - Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
