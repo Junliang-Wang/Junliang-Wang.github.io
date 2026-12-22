@@ -1,83 +1,357 @@
 #!/usr/bin/env python3
-"""Prepare images for the site. Needs Pillow (python3 -m pip install pillow).
+"""Prepare photos for the site. Originals are only read, never changed or copied here.
 
-  bin/images                       clean every image in assets/images (safe to repeat)
+  bin/images setup FOLDER          once per computer: where the originals are kept
+  bin/images add STORY [NAME]      clean copies of every photo in the originals folder STORY
+                                   (NAME: folder name on the site, if it should differ)
+  bin/images add STORY --redo      the same, replacing copies that are already on the site
   bin/images thumb SOURCE SLUG     make the feed and share picture of a post
+  bin/images                       refresh phone versions and _data/images.yml
+  bin/images check                 look for hidden information in every image of the site
 
-Cleaning turns photos into WebP, at most 1600 px, and drops all metadata,
-including GPS. Links in posts and pages are updated. Thumbs are JPEG because
-every social network can show them.
+Clean copies are WebP, at most 1600 px, with no metadata (no GPS, date or camera).
+Phones get an 800 px version from assets/images/phone/, chosen by _layouts/default.html.
+bin/hooks runs the check before every commit and push.
+
+Needs Pillow, and pillow-heif for iPhone photos:
+  python3 -m pip install pillow pillow-heif
 """
+import io
 import re
+import subprocess
 import sys
 from pathlib import Path
-
-from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "assets" / "images"
 THUMBS = IMAGES / "thumbs"
+PHONE = IMAGES / "phone"
+DATA = ROOT / "_data" / "images.yml"
 MAX = 1600
+PHONE_WIDTH = 800
+MAX_BYTES = 1_000_000
+HEIC = {".heic", ".heif"}
+PHOTOS = {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"} | HEIC
+WEB = {".webp": "WEBP", ".jpg": "JPEG", ".jpeg": "JPEG", ".png": "PNG", ".gif": "GIF", ".ico": "ICO"}
+# Formats that browsers cannot show or that carry location: never on the site.
+NEVER = HEIC | {".tif", ".tiff", ".dng", ".cr2", ".cr3", ".nef", ".arw", ".raf", ".orf", ".rw2", ".psd", ".avif", ".mov", ".mp4", ".m4v"}
+# Everything Pillow may report about a file without personal information in it.
+HARMLESS = {
+    "jfif", "jfif_version", "jfif_unit", "jfif_density", "dpi", "progressive", "progression", "adobe", "adobe_transform",
+    "icc_profile", "loop", "background", "timestamp", "duration", "transparency", "gamma", "srgb", "aspect",
+    "chromaticity", "interlace", "sizes", "version", "extension",
+}
 
 
-def is_clean(path):
-    if path.suffix != ".webp":
-        return False
-    with Image.open(path) as im:
-        return max(im.size) <= MAX and not im.getexif() and "exif" not in im.info and "xmp" not in im.info
+def git(*args, text=True, **kw):
+    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=text, **kw)
 
 
-def clean(path):
-    with Image.open(path) as im:
-        icc = im.info.get("icc_profile")
-        im = ImageOps.exif_transpose(im)
-        im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") and "transparency" in im.info or im.mode == "RGBA" else "RGB")
-        im.thumbnail((MAX, MAX), Image.LANCZOS)
-    out = path.with_suffix(".webp")
-    if out != path and out.exists():
-        sys.exit(f"{out} already exists; rename {path.name} first")
-    extra = {"icc_profile": icc} if icc else {}
-    im.save(out, "WEBP", quality=82, method=6, exif=b"", xmp=b"", **extra)
-    if out != path:
-        path.unlink()
-    return out
+def pillow():
+    try:
+        from PIL import Image
+    except ImportError:
+        sys.exit("Pillow is missing. Run: python3 -m pip install pillow pillow-heif")
+    return Image
 
 
-def thumb(source, slug):
-    THUMBS.mkdir(parents=True, exist_ok=True)
+# ---------------------------------------------------------------- making images
+
+def turn_on_lock():
+    """Point git at bin/hooks, so that the check runs before every commit and push."""
+    current = git("config", "core.hooksPath").stdout.strip()
+    if not current:
+        git("config", "core.hooksPath", "bin/hooks", check=True)
+    elif current != "bin/hooks":
+        print(f"Warning: git uses the hooks in {current}, so the photo check in bin/hooks does not run.")
+
+
+def load(source):
+    """Open a photo upright, in standard web colours, without anything but its pixels."""
+    Image = pillow()
+    from PIL import ImageCms, ImageOps
+    if source.suffix.lower() in HEIC:
+        try:
+            from pillow_heif import register_heif_opener
+        except ImportError:
+            sys.exit("iPhone photos need one more package. Run: python3 -m pip install pillow-heif")
+        register_heif_opener()
     with Image.open(source) as im:
         icc = im.info.get("icc_profile")
         im = ImageOps.exif_transpose(im)
-        if im.mode != "RGB":
-            rgba = im.convert("RGBA")
-            im = Image.new("RGB", rgba.size, "white")
-            im.paste(rgba, mask=rgba.getchannel("A"))
-        im.thumbnail((1200, 1200), Image.LANCZOS)
-        out = THUMBS / f"{slug}.jpg"
-        im.save(out, "JPEG", quality=80, optimize=True, progressive=True, **({"icc_profile": icc} if icc else {}))
+        alpha = "A" in im.getbands() or "transparency" in im.info
+        if icc and im.mode in ("RGB", "RGBA", "CMYK"):
+            try:
+                im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile("sRGB"),
+                                               outputMode="RGBA" if im.mode == "RGBA" else "RGB")
+            except (ImageCms.PyCMSError, OSError):
+                pass  # unreadable colour profile: keep the colours as stored
+        im = im.convert("RGBA" if alpha else "RGB")
+        # A new image, so that nothing but the pixels can follow.
+        plain = Image.new(im.mode, im.size)
+        plain.paste(im)
+    return plain
+
+
+def write(im, out, **options):
+    """Save, then trust only what the check says about the result."""
+    buffer = io.BytesIO()
+    im.save(buffer, WEB[out.suffix], **options)
+    problem = inspect(str(out.relative_to(ROOT)), buffer.getvalue())
+    if problem:
+        sys.exit(f"{out.name}: {problem}. Nothing was written.")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(buffer.getvalue())
+
+
+def outside(path):
+    if ROOT in path.resolve().parents or path.resolve() == ROOT:
+        sys.exit(f"{path} is inside the website folder. Keep originals outside it.")
+    return path
+
+
+def originals():
+    folder = git("config", "site.originals").stdout.strip()
+    if not folder:
+        sys.exit("Say once where the originals are: bin/images setup FOLDER")
+    return Path(folder)
+
+
+def setup(folder):
+    folder = outside(Path(folder).expanduser().resolve())
+    if not folder.is_dir():
+        sys.exit(f"{folder} is not a folder")
+    # Kept in .git/config, which is never published.
+    git("config", "site.originals", str(folder), check=True)
+    turn_on_lock()
+    print(f"Originals: {folder}")
+
+
+def safe(name):
+    return re.sub(r"[^A-Za-z0-9._-]+", "-", name).strip("-.")
+
+
+def add(story, name=None, redo=False):
+    turn_on_lock()
+    source = Path(story).expanduser()
+    if not (source.is_absolute() and source.is_dir()):
+        source = originals() / story
+    if not source.is_dir():
+        sys.exit(f"No folder {source}")
+    outside(source)
+    slug = safe(name or source.resolve().name)
+    if not slug:
+        sys.exit("Give the story a name with letters or numbers: bin/images add STORY NAME")
+    target = IMAGES / "posts" / slug
+
+    plan, ignored, clash = {}, [], []
+    for path in sorted(source.iterdir()):
+        if path.name.startswith("."):
+            continue
+        stem = safe(path.stem)
+        if path.is_dir() or path.suffix.lower() not in PHOTOS or not stem:
+            ignored.append(path.name)
+        elif stem.lower() in plan:
+            clash.append(f"{plan[stem.lower()][0].name} and {path.name}")
+        else:
+            plan[stem.lower()] = (path, target / f"{stem}.webp")
+    if clash:
+        sys.exit("These would get the same name on the site; rename one: " + "; ".join(clash))
+
+    made, kept, failed = [], 0, []
+    for path, out in plan.values():
+        if out.exists() and not redo:
+            kept += 1
+            continue
+        try:
+            im = load(path)
+        except (OSError, ValueError, SyntaxError) as error:
+            failed.append(f"{path.name} ({error})")
+            continue
+        im.thumbnail((MAX, MAX), pillow().Resampling.LANCZOS)
+        write(im, out, quality=82, method=6)
+        made.append(out)
+    refresh(redo=made)
+
+    for out in made:
+        print(f'  <img src="/{out.relative_to(ROOT).as_posix()}" loading="lazy" alt="">  {out.stat().st_size // 1000} KB')
+    print(f"{len(made)} photos added to assets/images/posts/{slug}")
+    if kept:
+        print(f"{kept} already on the site and left alone (add --redo to replace them)")
+    if ignored:
+        print("Not photos this tool can use, left out: " + ", ".join(ignored))
+    if failed:
+        sys.exit("Could not be read, NOT added: " + ", ".join(failed))
+
+
+def thumb(source, slug):
+    turn_on_lock()
+    Image = pillow()
+    im = load(Path(source).expanduser())
+    if im.mode == "RGBA":
+        white = Image.new("RGB", im.size, "white")
+        white.paste(im, mask=im.getchannel("A"))
+        im = white
+    im.thumbnail((1200, 1200), Image.Resampling.LANCZOS)
+    out = THUMBS / f"{slug}.jpg"
+    # JPEG because every social network can show it.
+    write(im, out, quality=80, optimize=True, progressive=True)
+    refresh(redo=[out])
     print(out.relative_to(ROOT))
 
 
-def main():
-    if len(sys.argv) == 4 and sys.argv[1] == "thumb":
-        return thumb(Path(sys.argv[2]), sys.argv[3])
-    if len(sys.argv) != 1:
-        sys.exit(__doc__)
-    renamed, before, after = {}, 0, 0
+def refresh(redo=()):
+    """Phone versions of every wide image, and their full widths for the page template."""
+    Image = pillow()
+    widths, wanted, made = {}, set(), 0
     for path in sorted(IMAGES.rglob("*")):
-        if path.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp") or THUMBS in path.parents or path.parent.name == "icons" or is_clean(path):
+        if path.suffix not in (".webp", ".jpg") or PHONE in path.parents:
             continue
-        before += path.stat().st_size
-        out = clean(path)
-        after += out.stat().st_size
-        renamed["/" + str(path.relative_to(ROOT))] = "/" + str(out.relative_to(ROOT))
-    for page in [*ROOT.glob("_posts/*"), *ROOT.glob("*.markdown"), *ROOT.glob("_layouts/*"), *ROOT.glob("_includes/*"), *ROOT.glob("_data/*.yml")]:
-        text = old = page.read_text()
-        for a, b in renamed.items():
-            text = re.sub(re.escape(a) + r"(?![\w.])", b, text)
-        if text != old:
-            page.write_text(text)
-    print(f"{len(renamed)} images cleaned: {before / 1e6:.1f} MB to {after / 1e6:.1f} MB")
+        with Image.open(path) as im:
+            if im.width <= PHONE_WIDTH:
+                continue
+            small = (PHONE / path.relative_to(IMAGES)).with_suffix(".webp")
+            widths["/" + path.relative_to(ROOT).as_posix()] = im.width
+            wanted.add(small)
+            if small.exists() and path not in redo:
+                continue
+            copy = im.convert("RGBA" if "A" in im.getbands() else "RGB")
+            if im.info.get("icc_profile"):
+                copy.info["icc_profile"] = im.info["icc_profile"]
+            copy = copy.resize((PHONE_WIDTH, round(im.height * PHONE_WIDTH / im.width)), Image.Resampling.LANCZOS)
+            write(copy, small, quality=80, method=6, icc_profile=im.info.get("icc_profile") or b"")
+            made += 1
+    if PHONE.exists():
+        for old in PHONE.rglob("*.webp"):
+            if old not in wanted:
+                old.unlink()
+    DATA.write_text("# Made by bin/images: full width of every image that has a phone version.\n"
+                    + "".join(f'"{path}": {width}\n' for path, width in widths.items()))
+    return made
 
 
-main()
+# ---------------------------------------------------------------- the safety check
+
+def looks_like_photo(data):
+    return (data[:3] == b"\xff\xd8\xff" or data[:8] == b"\x89PNG\r\n\x1a\n" or data[:4] in (b"II*\0", b"MM\0*")
+            or data[:4] == b"RIFF" and data[8:12] == b"WEBP" or data[4:8] == b"ftyp")
+
+
+def webp_problem(data):
+    if int.from_bytes(data[4:8], "little") + 8 != len(data):
+        return "has extra data after the picture"
+    at = 12
+    while at + 8 <= len(data):
+        kind = data[at:at + 4]
+        if kind not in (b"VP8 ", b"VP8L", b"VP8X", b"ALPH", b"ICCP", b"ANIM", b"ANMF"):
+            return f"has hidden information ({kind.decode('latin1').strip()})"
+        length = int.from_bytes(data[at + 4:at + 8], "little")
+        at += 8 + length + length % 2
+
+
+def inspect(name, data):
+    """Why this file must not be published, or None."""
+    suffix = Path(name).suffix.lower()
+    if suffix in NEVER:
+        return "is an original or a video, which can hold the location"
+    if suffix not in WEB:
+        return "is a photo under another file type" if looks_like_photo(data) else None
+    Image = pillow()
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            im.load()
+            if im.format != WEB[suffix]:
+                return f"is really a {im.format} file"
+            if im.format != "ICO" and max(im.size) > MAX:
+                return f"is {max(im.size)} px, more than {MAX}"
+            if len(data) > MAX_BYTES:
+                return f"is {len(data) / 1e6:.1f} MB, more than {MAX_BYTES / 1e6:.0f}"
+            hidden = sorted(str(key) for key in im.info if key not in HARMLESS)
+            if len(im.getexif()) and "exif" not in hidden:
+                hidden.append("exif")
+            if hidden:
+                return f"has hidden information ({', '.join(hidden)})"
+            if im.format == "JPEG":
+                extra = [k for k, v in im.applist if not (k == "APP0" and v[:4] == b"JFIF" or k == "APP2" and v[:11] == b"ICC_PROFILE" or k == "APP14")]
+                if extra:
+                    return f"has hidden information ({', '.join(extra)})"
+                if not data.endswith(b"\xff\xd9"):
+                    return "has extra data after the picture"
+            if im.format == "PNG" and not data.endswith(b"IEND\xaeB`\x82"):
+                return "has extra data after the picture"
+            if im.format == "WEBP":
+                return webp_problem(data)
+    except Exception as error:  # a file that cannot be checked must not pass
+        return f"cannot be checked ({error})"
+
+
+def blobs(pairs):
+    for sha, name in pairs:
+        result = git("cat-file", "blob", sha, text=False)
+        if result.returncode:
+            sys.exit(f"Photo check could not read {name}, so nothing goes through.")
+        yield name, result.stdout
+
+
+def staged():
+    """What the next commit adds or changes, as (id, file)."""
+    raw = git("diff", "--cached", "--raw", "--no-abbrev", "--no-renames", "--diff-filter=ACMT", "-z", check=True).stdout.split("\0")
+    return [(meta.split()[3], name) for meta, name in zip(raw[::2], raw[1::2]) if meta.split()[1] != "160000"]
+
+
+def outgoing(lines):
+    """Everything a push would make public, including commits later undone, as (id, file)."""
+    tips = [line.split()[1] for line in lines if line.split()]
+    tips = [sha for sha in tips if set(sha) != {"0"}]
+    if not tips:
+        return []
+    listed = git("rev-list", "--objects", *tips, "--not", "--remotes", check=True).stdout.splitlines()
+    pairs = [line.split(" ", 1) for line in listed if " " in line]
+    kinds = git("cat-file", "--batch-check=%(objecttype)", input="".join(sha + "\n" for sha, _ in pairs), check=True).stdout.split()
+    return [pair for pair, kind in zip(pairs, kinds) if kind == "blob"]
+
+
+def check(files, advice):
+    count, problems = 0, []
+    for name, data in files:
+        count += Path(name).suffix.lower() in WEB
+        problem = inspect(name, data)
+        if problem:
+            problems.append(f"  {name} {problem}")
+    if problems:
+        sys.exit("\n".join(["Stopped by the photo check:", *problems, advice]))
+    return count
+
+
+def main():
+    args = sys.argv[1:]
+    redo = "--redo" in args
+    if redo:
+        args.remove("--redo")
+    command, rest = (args[0], args[1:]) if args else ("refresh", [])
+    if redo and command != "add":
+        sys.exit(__doc__)
+    fix = "Nothing was published. Make clean copies with: bin/images add STORY"
+    if command == "refresh" and not args:
+        print(f"{refresh()} phone versions made")
+    elif command == "setup" and len(rest) == 1:
+        setup(rest[0])
+    elif command == "add" and len(rest) in (1, 2):
+        add(*rest, redo=redo)
+    elif command == "thumb" and len(rest) == 2:
+        thumb(*rest)
+    elif command == "check" and not rest:
+        names = git("ls-files", "-z", "--cached", "--others", "--exclude-standard", check=True).stdout.split("\0")
+        files = ((n, (ROOT / n).read_bytes()) for n in names if n and (ROOT / n).is_file())
+        print(f"{check(files, fix)} images checked, all clean")
+    elif command == "check" and rest == ["--staged"]:
+        check(blobs(staged()), fix)
+    elif command == "check" and rest == ["--push"]:
+        check(blobs(outgoing(sys.stdin.read().splitlines())),
+              "Nothing was sent. The file is in a commit that is still private: ask for that commit to be redone.")
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()

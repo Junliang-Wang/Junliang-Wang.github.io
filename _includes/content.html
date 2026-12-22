@@ -1,0 +1,8 @@
+{%- comment -%} Page content, with the phone version offered for every image listed in _data/images.yml. {%- endcomment -%}
+{%- assign parts = content | split: '<img src="' -%}
+{{ parts[0] }}
+{%- for part in parts offset:1 -%}
+{%- assign src = part | split: '"' | first -%}
+{%- assign full = site.data.images[src] -%}
+<img {% if full %}srcset="{{ src | replace_first: '/assets/images/', '/assets/images/phone/' | replace: '.jpg', '.webp' }} 800w, {{ src }} {{ full }}w" sizes="(max-width: 700px) 50vw, 780px" {% endif %}src="{{ part }}
+{%- endfor -%}

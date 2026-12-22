@@ -41,7 +41,10 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 
 - `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (ideas, adventures, science or others; everything else, including books, is others), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
 - Pinned stories: `pinned: 1` is the large one on the landing page, 2 and 3 sit beside it. Keep it at three.
-- New photos: put them in `assets/images/`, run `bin/images` (WebP, max 1600 px, removes all metadata), then `bin/images thumb SOURCE POST-SLUG` for the feed picture.
+- New photos: originals stay outside the repo and are only read. `bin/images setup FOLDER` once per computer says where they are (kept in `.git/config`, never in a file here). `bin/images add STORY` makes the clean copies (WebP, max 1600 px, no metadata, 800 px phone version) and prints the `<img>` lines to paste. `bin/images thumb SOURCE POST-SLUG` makes the feed picture.
+- Write a plain `<img src="...">`: `_includes/content.html` adds the phone version by itself, from `_data/images.yml` (generated; do not edit).
+- Photo check: `bin/hooks` runs `bin/images check` before every commit and push, and stops originals, videos and hidden information. `bin/serve` and `bin/images add` turn it on; in a fresh clone run `git config core.hooksPath bin/hooks` first. Never bypass it.
+- The check cannot see what is in the picture: look at each new photo for faces, addresses, badges or screens and ask the owner before publishing.
 - `index.markdown`: headline and highlights. All stories are on this page; there is no separate stories page. Profile links are in `_config.yml`.
 - Menu tabs: a page with `nav: true` appears in the menu (`nav_title` for a shorter name).
 - `a0_research.markdown` and `a2_cv.markdown`: research and CV, fed by `_data/publications.yml` and `_data/cv.yml`. `bin/papers` lists new papers from ORCID.

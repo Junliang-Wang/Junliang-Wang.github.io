@@ -20,6 +20,7 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 | Google searches | Google Search Console | Free, nothing added to pages |
 | Comments | None for now, and no paid service. Readers reply by email instead (address in `_data/author.yml`) | The free option found, giscus, requires a GitHub account |
 | Instagram | Later | Tracking comes first |
+| Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in two sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
 | Papers | Link to Google Scholar; take data from ORCID and OpenAlex | Scholar has no official API |
 
 ## Steps
@@ -28,13 +29,16 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 2. **Tracking (live):** see "Visitor counts" below. `sitemap.xml` is generated. Still to do: verify the site in Search Console.
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
 4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
-5. **Photos and extras:** gallery, then small standalone HTML games.
-6. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on. Second release the same day: new introduction, reply by email, finished-story counts, page share cards.
+5. **Photo tool (built 2026-12-22, not yet published):** see `bin/images`.
+6. **Photos and extras:** gallery, then small standalone HTML games.
+7. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on. Second release the same day: new introduction, reply by email, finished-story counts, page share cards.
 
 Later: "Start here" chosen from the most-finished posts after about three months of data; Instagram sharing; PDF version of the CV.
 
 ## Waiting on the owner
 
+- Say yes to publishing the photo tool and phone versions.
+- On the Mac, once: `python3 -m pip install pillow pillow-heif`, then `bin/images setup FOLDER`.
 - Say which fabrication yield is right: "above 90%" (CV), "almost 100%" (PhD story) or "100% for almost all" (`/nanofab/`).
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
 - Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
