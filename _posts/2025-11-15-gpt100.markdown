@@ -11,6 +11,7 @@ image: "/assets/images/thumbs/2025-11-15-gpt100.jpg"
 topic: adventures
 subtitle: "The hardest thing I've ever done"
 cover: "/assets/images/posts/2025-11-15-gpt100/gpt100-cover.webp"
+search_title: "Running 100 miles: GPT100 in the Grampians | Junliang Wang"
 ---
 
 A week ago, I finished the toughest (and my first) **100-miler** in Australia: [GPT100](https://events.barefootsport.co.nz/event/1402/results/551908).

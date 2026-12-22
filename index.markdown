@@ -17,4 +17,5 @@ highlights:
     title: 100 miles in the Grampians
     note: 162 km, 7,700 m up
     url: /gpt100/
+search_title: "Junliang Wang: quantum scientist, ultrarunner and writer"
 ---

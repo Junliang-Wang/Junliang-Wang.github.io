@@ -39,7 +39,7 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 
 ## Layout
 
-- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (ideas, adventures, science or others; everything else, including books, is others), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
+- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (ideas, adventures, science or others; everything else, including books, is others), `image` (feed and share picture), and optionally `heading` (shorter title on the page), `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`, `search_title` (the whole title for search results and the browser tab, at most about 60 characters, only when the normal title does not say what the page is about; ask the owner before changing one).
 - Pinned stories: `pinned: 1` is the large one on the landing page, 2 and 3 sit beside it. Keep it at three.
 - New photos: originals stay outside the repo and are only read. `bin/images setup FOLDER` once per computer says where they are (kept in `.git/config`, never in a file here). `bin/images add STORY` makes the clean copies (WebP, max 1600 px, no metadata, 800 px phone version) and prints the `<img>` lines to paste. `bin/images thumb SOURCE POST-SLUG` makes the feed picture.
 - Write a plain `<img src="...">`: `_includes/content.html` adds the phone version by itself, from `_data/images.yml` (generated; do not edit).

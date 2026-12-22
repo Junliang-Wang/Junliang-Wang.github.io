@@ -11,6 +11,7 @@ image: "/assets/images/thumbs/2026-04-28-backyard-ultra.jpg"
 topic: adventures
 pinned: 1
 cover: "/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.webp"
+search_title: "No finish line: my Backyard Ultra story | Junliang Wang"
 ---
 
 **Recently, I hit rock bottom.**

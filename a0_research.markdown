@@ -5,6 +5,7 @@ image: /assets/images/thumbs/hbt9.jpg
 title: Research
 permalink: /research/
 nav: true
+search_title: "Quantum computing research and papers | Junliang Wang"
 ---
 I am an experimental scientist in quantum computing.
 During my PhD in Grenoble, I made single electrons surf on sound waves.

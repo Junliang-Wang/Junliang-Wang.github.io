@@ -8,6 +8,7 @@ So, here it is one of my favorites!
 "
 image: "/assets/images/thumbs/2022-11-26-chess-riddle.jpg"
 topic: others
+search_title: "Can you fill this chessboard? A domino riddle | Junliang Wang"
 ---
 
 I am a big fan of riddles, especially those which are extremely simple to explain while having an elegant solution.
