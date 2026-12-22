@@ -65,6 +65,8 @@ show_excerpts: true
 exclude:
   - README.md
   - CLAUDE.md
+  - AGENTS.md
+  - PLAN.md
   - CLAUDE.local.md
   - Gemfile
   - Gemfile.lock

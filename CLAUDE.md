@@ -1,5 +1,7 @@
 # junliangwang.com
 
+Start with `PLAN.md`: decisions, steps and what is waiting on the owner. Update it when a step finishes or a decision changes.
+
 Personal site: essays, CV, reading lists. Jekyll on free GitHub Pages; pushing to `main` publishes to https://www.junliangwang.com.
 
 This repo is public. Keep only technical instructions here. Goals, voice, drafts and anything personal live in a private context file loaded through `CLAUDE.local.md` (gitignored). If that file is missing, ask the owner instead of guessing.
@@ -18,9 +20,26 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 - Images: originals stay outside the repo; only compressed web versions are committed under `assets/images/`.
 - No real personal data beyond what is already published on the site.
 
+## Design rules
+
+- Neutrals do most of the work, slightly tinted toward the accent. Photos bring the colour.
+- One accent, on about 2-5% of the screen: links, the selected state, focus. No large coloured areas.
+- Soft but readable: no pure black on white; text contrast at least 4.5:1.
+- Every post has an image. Keep the introduction on the landing page short.
+- At most two font families. Sizes 12/14/16/20/24/32, nothing important below 14px. Spacing 4/8/12/16/24/32/48/64.
+- Behaviour stays conventional: no pop-ups, no decorative animation. Touch targets at least 44px on phones.
+- Check every page at desktop and phone width before showing it.
+
+## Working with the owner
+
+- The owner does not code. Use plain words, short answers with reasons, and show previews.
+- Show a mockup before a visual change, and offer few options with one recommendation.
+- Do not add paid services or cookie-based tracking.
+
 ## Layout
 
 - `_posts/`: essays (Markdown, front matter `title`, `date`, `excerpt`, `image`).
 - `a2_cv.markdown`: CV. `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
 - `_layouts/`, `_includes/`, `_sass/`, `assets/css/`: theme (minima base plus custom styles).
+- `_mockups/`: design mockups, gitignored.
 - `bin/`: local tooling, excluded from the published site.
