@@ -1,45 +1,38 @@
 ---
 layout: default
 ---
+<section class="me">
+  <img src="{{ '/assets/images/profile.webp' | relative_url }}" alt="Junliang Wang">
+  <div>
+    <h1>{{ page.headline }}</h1>
+    <p class="bio">{{ page.bio }}</p>
+  </div>
+  <p class="links">
+    {%- if site.scholar_url %}<a href="{{ site.scholar_url | escape }}">{% include icon.html name="scholar" %}Scholar</a>{% endif %}
+    {%- if site.github_url %}<a href="{{ site.github_url }}">{% include icon.html name="github" %}GitHub</a>{% endif %}
+    {%- if site.instagram_url %}<a href="{{ site.instagram_url }}">{% include icon.html name="instagram" %}Instagram</a>{% endif %}
+  </p>
+</section>
+<ul class="highlights">
+  {%- for h in page.highlights %}
+  <li><a href="{{ h.url }}">{% include icon.html name=h.icon %}<div><b>{{ h.title }}</b><span>{{ h.note }}</span></div></a></li>
+  {%- endfor %}
+</ul>
 
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
-
-  {{ content }}
-
-  {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-    <ul class="post-list">
-      {%- for post in site.posts -%}     
-      <div class="post-preview-container">
-        <!-- {%- if post.image -%}
-        <div class="post-preview-image">
-          <img src="{{ post.image | default: '/assets/images/default-post.webp' }}" alt="{{ post.title | escape }}" loading="lazy">
-        </div>
-        {%- endif -%} -->
-        <div class="post-preview-text">
-          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-            <span class="post-meta">{{ post.date | date: date_format }}</span>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">
-                {{ post.title | escape }}
-              </a>
-            </h3>
-            {%- if site.show_excerpts -%}
-              <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
-            {%- endif -%}
-        </div>
-        {%- if post.image -%}
-        <div class="post-preview-image">
-          <a href="{{ post.url | relative_url }}">
-            <img src="{{ post.image | default: '/assets/images/default-post.webp' }}" alt="{{ post.title | escape }}" loading="lazy">
-          </a>
-        </div>
-        {%- endif -%}
-      </div>
-      {%- endfor -%}
-    </ul>
-  {%- endif -%}
+<div class="bar"><h2>Stories</h2>{% include filters.html %}</div>
+{%- assign pins = site.posts | where_exp: "p", "p.pinned" | sort: "pinned" %}
+<div class="pins" id="pins">
+  {%- for post in pins %}{% include card.html post=post eager=true %}{% endfor -%}
 </div>
+<div class="bar small">
+  <h2>More stories</h2>
+  <div class="tools">
+    <a href="{{ '/stories/' | relative_url }}">See all</a>
+    <button type="button" id="prev" aria-label="Previous stories" hidden>{% include icon.html name="left" %}</button>
+    <button type="button" id="next" aria-label="Next stories" hidden>{% include icon.html name="right" %}</button>
+  </div>
+</div>
+<div class="row" id="row" role="region" aria-label="More stories" tabindex="0">
+  {%- for post in site.posts %}{% unless post.pinned %}{% include card.html post=post %}{% endunless %}{% endfor -%}
+</div>
+<script src="{{ '/assets/js/stories.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

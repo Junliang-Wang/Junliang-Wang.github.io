@@ -2,25 +2,15 @@
 layout: post
 title: "Don't be a perfectionist"
 date: 2022-12-18 07:00:00 +0000
-# permalink: /phd/
-# categories: reflections
-show_title: false
 excerpt: "
 Although it may sound great to be a perfectionist, let me tell you that it is absolutely not.
 To be clear, what I understand by being a perfectionist is someone who polishes every aspect of a given project to its ultimate tiny details.
 "
-image: "/assets/images/posts/2022-12-18-perfectionist/imperfection.jpg"
+image: "/assets/images/thumbs/2022-12-18-perfectionist.jpg"
+topic: ideas
+cover: "/assets/images/posts/2022-12-18-perfectionist/imperfection.webp"
+cover_caption: "Source: forbes.com"
 ---
-
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2022-12-18-perfectionist/imperfection.jpg">
-  </div>
-  <div class="image-text">
-    <div class="main-title">Don't be a perfectionist</div>
-  </div>
-  <div class="image-caption">Source: forbes.com</div>
-</div>
 
 Although it may sound great to be a perfectionist, let me tell you that it is absolutely not.
 

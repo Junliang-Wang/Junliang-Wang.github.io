@@ -2,7 +2,7 @@
 layout: page
 title: Milestones
 permalink: /milestones/
-show_in_header: true
+nav: true
 ---
 
 In life, I follow one simple motto: **Do things that make me proud**.
@@ -15,11 +15,7 @@ Plus, I feel most fulfilled when my journey **inspires others** to become a bett
 We must **celebrate them all**!
 
 I’ve listed below some of **my personal achievements** that I feel genuinely proud of.
-<br>
 
-___
-
-<br>
 ## Running
 
 **Trail running journey**
@@ -36,11 +32,7 @@ ___
   - [10k](https://www.strava.com/activities/9109216869/overview): 39:53 (3:59/km) (2023)
   - [Half marathon](https://www.multisportaustralia.com.au/races/runaway-sydney-half-marathon-2023/events/1/results/individuals/20866/): 1:26:49 (4:06/km) (2023)
   - [Marathon](https://www.multisportaustralia.com.au/races/sydney-marathon-2024/events/1/results/individuals/13191): 3:32:08 (5:02/km) (2024)
-<br>
 
-___
-
-<br>
 ## Challenging adventures
 
 **Cycling Sydney to Melbourne (2025)**
@@ -57,11 +49,7 @@ ___
   - Solo hike for 10 days with a tent
   - 180k +11,000m (from North to South via GR20)
   - Checkout the [blog post](/corsica/)!
-<br>
 
-___
-
-<br>
 ## Others
 - Winner of [_Terrible Ideas Hackathon_](https://terriblehack.com/projects/opening-or-flouring) with our [pitch-controlled door](https://www.linkedin.com/posts/junliang-wang_we-won-a-hackathon-a-terrible-ideas-hackathon-activity-7233965182694080512-rxix?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABaKE70BND9iussxDQ4ht6du_aUxW9kwa7E)! (Sydney, 2024)
 - Second place in a startup competion during my bachelor's with a bluetooth-controlled LED! (Barcelona, 2014)

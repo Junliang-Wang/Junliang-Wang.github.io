@@ -38,8 +38,12 @@ This repo is public. Keep only technical instructions here. Goals, voice, drafts
 
 ## Layout
 
-- `_posts/`: essays (Markdown, front matter `title`, `date`, `excerpt`, `image`).
+- `_posts/`: essays. Front matter: `title`, `date`, `excerpt`, `topic` (adventures, ideas, science or books), `image` (feed and share picture), and optionally `subtitle`, `cover`, `cover_alt`, `cover_caption`, `pinned`.
+- Pinned stories: `pinned: 1` is the large one on the landing page, 2 and 3 sit beside it. Keep it at three.
+- New photos: put them in `assets/images/`, run `bin/images` (WebP, max 1600 px, removes all metadata), then `bin/images thumb SOURCE POST-SLUG` for the feed picture.
+- `index.markdown`: headline and highlights. `stories.html`: all stories. Profile links are in `_config.yml`.
+- Menu tabs: a page with `nav: true` appears in the menu (`nav_title` for a shorter name).
 - `a2_cv.markdown`: CV. `a3_books.markdown` + `_data/*_readings.csv`: reading lists.
-- `_layouts/`, `_includes/`, `_sass/`, `assets/css/`: theme (minima base plus custom styles).
+- `_layouts/`, `_includes/`, `assets/css/site.css`, `assets/js/`: own theme. The minima theme is still named in `_config.yml` only because GitHub Pages would otherwise add its default one.
 - `_mockups/`: design mockups, gitignored.
 - `bin/`: local tooling, excluded from the published site.

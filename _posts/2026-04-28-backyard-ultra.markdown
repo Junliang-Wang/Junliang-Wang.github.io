@@ -2,23 +2,16 @@
 layout: post
 title: "No finish line"
 date: 2026-04-28
-# categories: reflections
-show_title: false
 excerpt: "
 Recently, I hit rock bottom.
 Not physically, but mentally.
 It happened during a running event called Backyard Ultra, a format that is perfect for breaking the mind.
 "
-image: "/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.jpg"
+image: "/assets/images/thumbs/2026-04-28-backyard-ultra.jpg"
+topic: adventures
+pinned: 1
+cover: "/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.jpg">
-  </div>
-  <div class="image-text">
-    <div class="main-title">No finish line</div>
-  </div>
-</div>
 
 **Recently, I hit rock bottom.**
 Not physically, but mentally.
@@ -81,11 +74,11 @@ I felt hopeless.
 During this long internal battle, my friends were doing an incredible job supporting us: cooking, giving massages, preparing drinks, and, most importantly, believing in us.
 
 <div class="post-image-vertical">
-  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_1.JPG" loading="lazy">
+  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_1.webp" loading="lazy" alt="Runners and support crew resting in a tent between loops">
 </div>
 
 <div class="post-image-vertical">
-  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_2.JPG" loading="lazy">
+  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_2.webp" loading="lazy" alt="Two cheering supporters with a sign: We took holidays until Wednesday! Let us go!">
 </div>
 
 I tried to hide my suffering, but Sus, who is like a sister to me, saw through it.
@@ -117,7 +110,7 @@ His goal was to run 114 km (17 laps), his longest distance ever.
 And that made me smile.
 
 <div class="post-image-vertical">
-  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_3.JPG" loading="lazy">
+  <img src="/assets/images/posts/2026-04-28-backyard-ultra/SBU_3.webp" loading="lazy" alt="Two runners posing together during a loop">
 </div>
 
 After 17 hours, I finally stopped. 

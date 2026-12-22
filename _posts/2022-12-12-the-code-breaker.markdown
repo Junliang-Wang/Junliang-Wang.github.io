@@ -2,21 +2,17 @@
 layout: post
 title: "The Code Breaker: mimicking the nature to edit our genes"
 date: 2022-12-12 07:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "
 Today I want to recommend you one of my favorite book which combines detective mystery, science and biography: The Code Breaker, by Walter Isaacson.
 Let me first ask you: have you ever heard about the first genetically modified twins?
 "
-image: "/assets/images/posts/2022-12-12-the-code-breaker/book-cover.jpg"
+image: "/assets/images/thumbs/2022-12-12-the-code-breaker.jpg"
+topic: books
+subtitle: "Mimicking the nature to edit our genes"
 ---
-<div class="title-without-image">
-  <div class="main-title">The Code Breaker</div>
-  <div class="subtitle">Mimicking the nature to edit our genes</div>
-</div>
 
 <div class="post-image-vertical" style="max-width: 350px">
-  <img src="/assets/images/posts/2022-12-12-the-code-breaker/book-cover.jpg">
+  <img src="/assets/images/posts/2022-12-12-the-code-breaker/book-cover.webp" alt="Source: Amazon">
   <div class="image-caption">Source: Amazon</div>
 </div>
 

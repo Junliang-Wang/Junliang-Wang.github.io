@@ -2,21 +2,17 @@
 layout: post
 title: "Why we abandon goals?"
 date: 2025-01-27 01:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "
 Let's be honest, we all imagined ourselves excelling in our personal projects: surfing great waves, charming friends with our guitar, or simply losing those extra five kilos. 
 Yet, more often than not, we end up abandoning them. 
 Why is that? Isn't the outcome worth the effort?
 "
-image: "/assets/images/posts/2025-01-27-abandon-goals/learning_graph.jpg"
+image: "/assets/images/thumbs/2025-01-27-abandon-goals.jpg"
+topic: ideas
 ---
-<div class="title-without-image">
-  <div class="main-title">Why we abandon goals?</div>
-</div>
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-01-27-abandon-goals/learning_graph.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-01-27-abandon-goals/learning_graph.webp" loading="lazy" alt="A vague representation of a typical learning journey.">
   <div class="image-caption">A vague representation of a typical learning journey.</div>
 </div>
 

@@ -2,22 +2,8 @@
 layout: page
 title: Books
 permalink: /books/
-show_in_header: true
+nav: true
 ---
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js"></script>
-<script>
-  $(document).ready(function() {
-    $("#book-table").tablesorter({
-      textExtraction: function(node) {
-        // If the cell has a data-value (like Rating), use it; else use text
-        var v = $(node).attr("data-value");
-        return v !== undefined ? v : $(node).text();
-      },
-      headers: { 2: { sorter: 'digit' } } // Rating column (0-based)
-    });
-  });
-</script>
 
 Here it's my readings over the last years.
 The rating reflects my personal favorites.
@@ -38,17 +24,24 @@ Note that:
 
 <span class="star empty">☆☆☆</span> I got bored, I didn't enjoyed.
 
-# 2025
+## 2025
+
 {% include table.html csv_file="2025_readings" %}
 
-# 2024
+## 2024
+
 {% include table.html csv_file="2024_readings" %}
 
-# 2023
+## 2023
+
 {% include table.html csv_file="2023_readings" %}
 
-# 2022
+## 2022
+
 {% include table.html csv_file="2022_readings" %}
 
-# 2021
+## 2021
+
 {% include table.html csv_file="2021_readings" %}
+
+<script src="/assets/js/tables.js"></script>

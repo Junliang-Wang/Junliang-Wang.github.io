@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Prepare images for the site. Needs Pillow (python3 -m pip install pillow).
+
+  bin/images                       clean every image in assets/images (safe to repeat)
+  bin/images thumb SOURCE SLUG     make the feed and share picture of a post
+
+Cleaning turns photos into WebP, at most 1600 px, and drops all metadata,
+including GPS. Links in posts and pages are updated. Thumbs are JPEG because
+every social network can show them.
+"""
+import re
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageOps
+
+ROOT = Path(__file__).resolve().parent.parent
+IMAGES = ROOT / "assets" / "images"
+THUMBS = IMAGES / "thumbs"
+MAX = 1600
+
+
+def is_clean(path):
+    if path.suffix != ".webp":
+        return False
+    with Image.open(path) as im:
+        return max(im.size) <= MAX and not im.getexif() and "exif" not in im.info and "xmp" not in im.info
+
+
+def clean(path):
+    with Image.open(path) as im:
+        icc = im.info.get("icc_profile")
+        im = ImageOps.exif_transpose(im)
+        im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") and "transparency" in im.info or im.mode == "RGBA" else "RGB")
+        im.thumbnail((MAX, MAX), Image.LANCZOS)
+    out = path.with_suffix(".webp")
+    if out != path and out.exists():
+        sys.exit(f"{out} already exists; rename {path.name} first")
+    extra = {"icc_profile": icc} if icc else {}
+    im.save(out, "WEBP", quality=82, method=6, exif=b"", xmp=b"", **extra)
+    if out != path:
+        path.unlink()
+    return out
+
+
+def thumb(source, slug):
+    THUMBS.mkdir(parents=True, exist_ok=True)
+    with Image.open(source) as im:
+        icc = im.info.get("icc_profile")
+        im = ImageOps.exif_transpose(im)
+        if im.mode != "RGB":
+            rgba = im.convert("RGBA")
+            im = Image.new("RGB", rgba.size, "white")
+            im.paste(rgba, mask=rgba.getchannel("A"))
+        im.thumbnail((1200, 1200), Image.LANCZOS)
+        out = THUMBS / f"{slug}.jpg"
+        im.save(out, "JPEG", quality=80, optimize=True, progressive=True, **({"icc_profile": icc} if icc else {}))
+    print(out.relative_to(ROOT))
+
+
+def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "thumb":
+        return thumb(Path(sys.argv[2]), sys.argv[3])
+    if len(sys.argv) != 1:
+        sys.exit(__doc__)
+    renamed, before, after = {}, 0, 0
+    for path in sorted(IMAGES.rglob("*")):
+        if path.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp") or THUMBS in path.parents or path.parent.name == "icons" or is_clean(path):
+            continue
+        before += path.stat().st_size
+        out = clean(path)
+        after += out.stat().st_size
+        renamed["/" + str(path.relative_to(ROOT))] = "/" + str(out.relative_to(ROOT))
+    for page in [*ROOT.glob("_posts/*"), *ROOT.glob("*.markdown"), *ROOT.glob("_layouts/*"), *ROOT.glob("_includes/*"), *ROOT.glob("_data/*.yml")]:
+        text = old = page.read_text()
+        for a, b in renamed.items():
+            text = re.sub(re.escape(a) + r"(?![\w.])", b, text)
+        if text != old:
+            page.write_text(text)
+    print(f"{len(renamed)} images cleaned: {before / 1e6:.1f} MB to {after / 1e6:.1f} MB")
+
+
+main()

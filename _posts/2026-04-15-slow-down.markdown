@@ -2,8 +2,6 @@
 layout: post
 title: "The permission to slow down"
 date: 2026-04-16 01:00:00 +1100
-# categories: reflections
-show_title: false
 excerpt: "
 Sometimes I wish I could pause time.
 Not forever; not to escape.
@@ -11,16 +9,10 @@ Just long enough to breathe.
 As we grow older, life doesn't get harder in a dramatic way.
 It just quietly fills up.
 "
-image: "/assets/images/posts/2026-04-15-slow-down/cover-slow-down.JPG"
+image: "/assets/images/thumbs/2026-04-15-slow-down.jpg"
+topic: ideas
+cover: "/assets/images/posts/2026-04-15-slow-down/cover-slow-down.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2026-04-15-slow-down/cover-slow-down.JPG">
-  </div>
-  <div class="image-text">
-    <div class="main-title">The permission to slow down</div>
-  </div>
-</div>
 
 **Sometimes I wish I could pause time.**
 Not forever; not to escape.

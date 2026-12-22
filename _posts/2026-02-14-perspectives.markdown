@@ -2,23 +2,15 @@
 layout: post
 title: "The power of perspective"
 date: 2026-02-14 07:00:00 +1100
-# categories: reflections
-show_title: false
 excerpt: "
 What is easier to change: the world or our mind?
 Our brain is one of evolution's greatest inventions. 
 It can simulate futures, detect patterns, and anticipate danger.
 "
-image: "/assets/images/posts/2026-02-14-perspectives/perspectives-cover.jpeg"
+image: "/assets/images/thumbs/2026-02-14-perspectives.jpg"
+topic: ideas
+cover: "/assets/images/posts/2026-02-14-perspectives/perspectives-cover.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2026-02-14-perspectives/perspectives-cover.jpeg">
-  </div>
-  <div class="image-text">
-    <div class="main-title">The power of perspective</div>
-  </div>
-</div>
 
 **What is easier to change: the world or our mind?**
 

@@ -2,25 +2,16 @@
 layout: post
 title: "Running 100 miles"
 date: 2025-11-15 07:00:00 +1100
-# categories: reflections
-show_title: false
 permalink: /gpt100/
 excerpt: "
-A week ago, I finished the toughest (and my first) 100-miler in Australia: GPT100.
+I finished the toughest (and my first) 100-miler in Australia: GPT100.
 The course covers 162 km across the Grampians, with an accumulated elevation gain of 7,700 m.
 "
-image: "/assets/images/posts/2025-11-15-gpt100/gpt100-view.jpg"
+image: "/assets/images/thumbs/2025-11-15-gpt100.jpg"
+topic: adventures
+subtitle: "The hardest thing I've ever done"
+cover: "/assets/images/posts/2025-11-15-gpt100/gpt100-cover.webp"
 ---
-
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-cover.jpg" loading="lazy">
-  </div>
-  <div class="image-text">
-    <div class="main-title">Running 100 miles</div>
-    <div class="subtitle">The hardest thing I've ever done</div>
-  </div>
-</div>
 
 A week ago, I finished the toughest (and my first) **100-miler** in Australia: [GPT100](https://events.barefootsport.co.nz/event/1402/results/551908).
 The course covers **162 km across the Grampians, with an accumulated elevation gain of 7,700 m**.
@@ -36,7 +27,7 @@ Instead of writing a novel, I'm gonna share key thoughts and reflections that ca
 I hope they inspire you to chase a better version of yourself, to push your limits while enjoying the process.
 
 <div class="post-image-vertical-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-finish.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-finish.webp" loading="lazy" alt="Enjoying the finish line.">
   <div class="image-caption">
   Enjoying the finish line.
   </div>
@@ -56,7 +47,7 @@ I felt at ease with not knowing the outcome;
 **I was already proud of myself just for showing up**.
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-profile.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-profile.webp" loading="lazy" alt="My fav perk: a temporary tatto of the course profile.">
   <div class="image-caption">
   My fav perk: a temporary tatto of the course profile.
   </div>
@@ -81,7 +72,7 @@ So I just walked beside him, step after step, for as long as he needed.
 **Sometimes, simply being there is enough**.
 
 <div class="post-image-vertical-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-uphill.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-uphill.webp" loading="lazy" alt="Steep climb along Sergi.">
   <div class="image-caption">
   Steep climb along Sergi.
   </div>
@@ -109,7 +100,7 @@ And, well... the rest is history.
 P.S.: After the race, I remembered exactly why I was doing this: to revisit the pain cave, and meet myself in my rawest form, stripped of all comfort, and have that honest conversation once again.
 
 <div class="post-image-vertical">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-fog.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-fog.webp" loading="lazy" alt="Foggy trails before the sunset.">
   <div class="image-caption">
   Foggy trails before the sunset.
   </div>
@@ -128,7 +119,7 @@ Just being able to walk, run, and spend endless hours outdoors filled me with jo
 I truly felt lucky!
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-run.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-run.webp" loading="lazy" alt="How can I not be happy while running with this view?">
   <div class="image-caption">
   How can I not be happy while running with this view?
   </div>
@@ -149,7 +140,7 @@ I can't put into words how grateful I am.
 They're simply the best!
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-team.JPG" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-team.webp" loading="lazy" alt="What an amazing team!">
   <div class="image-caption">
   What an amazing team!
   </div>
@@ -170,7 +161,7 @@ Only when my stomach started to feel unsettled would I switch to gels.
 And honestly? It worked beautifully.
 
 <div class="post-image-vertical-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-aid.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-aid.webp" loading="lazy" alt="Refueling during the night.">
   <div class="image-caption">
   Refueling during the night.
   </div>
@@ -188,7 +179,7 @@ So for once, I am holding myself to not to rush into the next target.
 **I need to learn how to sit with a bit of uncertainty** and live without a clear direction for a while.
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-view.jpg" loading="lazy">
+  <img src="/assets/images/posts/2025-11-15-gpt100/gpt100-view.webp" loading="lazy" alt="Sunrise at the Grampians.">
   <div class="image-caption">
   Sunrise at the Grampians.
   </div>

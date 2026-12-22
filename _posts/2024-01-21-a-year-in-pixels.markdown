@@ -2,19 +2,15 @@
 layout: post
 title: "A year in pixels"
 date: 2024-01-21 07:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "
 First of all, for those who don’t know me well, I am a productivity nerd. 
 I love data, simple habits and analyze myself. 
 Since we entered the new year recently, today’s post is about the question: “How was my last year?”.
 "
-image: "/assets/images/posts/2024-01-21-a-year-in-pixels/diary_1_calendar.png"
+image: "/assets/images/thumbs/2024-01-21-a-year-in-pixels.jpg"
+topic: ideas
+subtitle: "My effortless diary to unblur my past"
 ---
-<div class="title-without-image">
-  <div class="main-title">A year in pixels</div>
-  <div class="subtitle">My effortless diary to unblur my past</div>
-</div>
 
 First of all, for those who don’t know me well, I am a **productivity nerd**. 
 I love data, simple habits and analyze myself. 
@@ -29,7 +25,7 @@ I wanted to get rid of this blurry vision and have **a clear view of my days**.
 But, how? Allow me to jump directly to my solution: **A year in pixels!**
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2024-01-21-a-year-in-pixels/diary_1_calendar.png" loading="lazy" alt="Example of a calendar in pixels">
+  <img src="/assets/images/posts/2024-01-21-a-year-in-pixels/diary_1_calendar.webp" loading="lazy" alt="Example of a calendar in pixels">
   <div class="image-caption">Example of a calendar in pixels.</div>
 </div>
 
@@ -50,7 +46,7 @@ The calendar is simply a visual representation of it.
 Let me show you an extract of it.
 
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2024-01-21-a-year-in-pixels/diary_2_notes.png" loading="lazy" alt="Example of notes">
+  <img src="/assets/images/posts/2024-01-21-a-year-in-pixels/diary_2_notes.webp" loading="lazy" alt="Example of notes">
   <div class="image-caption">Example of notes.</div>
 </div>
 
@@ -86,7 +82,7 @@ Here it’s what you have to do **to set it up:**
   * Here it’s mine:
 
     <div style="text-align: center;">
-      <img src="{{ '/assets/images/posts/2024-01-21-a-year-in-pixels/diary_3_rating.png' | relative_url }}" alt="Example of ratings" style="width: 50%;">
+      <img src="{{ '/assets/images/posts/2024-01-21-a-year-in-pixels/diary_3_rating.webp' | relative_url }}" alt="Example of ratings" style="width: 50%;">
     </div>
 
 5. **At the end of each day...** (spend less than 2 minutes!)

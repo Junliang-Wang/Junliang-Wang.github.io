@@ -2,23 +2,15 @@
 layout: post
 title: "A letter to my Mind"
 date: 2026-01-07 07:00:00 +1100
-# categories: reflections
-show_title: false
 excerpt: "
 Dear Mind, last year I wrote a letter to our body. 
 This time, it's just for you.
 On paper, 2025 has been a year full of accomplishments: we cycled more than 1,300 km from Sydney to Melbourne,
 "
-image: "/assets/images/posts/2026-01-07-letter-mind/letter-mind-cover.jpeg"
+image: "/assets/images/thumbs/2026-01-07-letter-mind.jpg"
+topic: ideas
+cover: "/assets/images/posts/2026-01-07-letter-mind/letter-mind-cover.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2026-01-07-letter-mind/letter-mind-cover.jpeg">
-  </div>
-  <div class="image-text">
-    <div class="main-title">A letter to my Mind</div>
-  </div>
-</div>
 
 Dear Mind,
 

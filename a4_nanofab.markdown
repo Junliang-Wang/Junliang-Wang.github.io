@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Gallery
+title: Nanofab gallery
+nav_title: Nanofab
 permalink: /nanofab/
-show_in_header: true
+nav: true
 ---
 
 During my PhD, I spent countless hours in the clean room for fabricating my nanoelectronic devices.
@@ -11,12 +12,10 @@ I always found the microscopic "photographs" fascinating, and beautiful.
 Here, you can find a collection of my beloved devices with a short description of their purpose.
 For those non-technical readers, just appreciate the size of the features (see the scale bars; 1 μm = 1000x smaller than 1 mm).
 
-<div class="main-section">
-  <div class="main-title">Let's collide electrons!</div>
-</div>
+## Let's collide electrons!
 
 <div class="post-image">
-  <img src="/assets/images/nanofab/hbt9.webp">
+  <img src="/assets/images/nanofab/hbt9.webp" alt="A.k.a. HBT9. This name corresponds to the well-know optical interferometer Hanbury-Brown-Twiss setup (generation 9). Although, a most suitab">
   <div class="image-caption">
   A.k.a. HBT9. This name corresponds to the well-know optical interferometer Hanbury-Brown-Twiss setup (generation 9). 
 Although, a most suitable one should have been HOM, for Hou-Ou-Mandel interferometer.
@@ -31,12 +30,10 @@ For more details, check out our [Nature Nanotechnology](https://doi.org/10.1038/
 Update: by adding more flying electrons, we observed signatures of an exotic liquid-like state! Check out our [Nature](https://www.nature.com/articles/s41586-025-09139-z) publication!
 <!-- **J.W.** *et al.*,  -->
 
-<div class="main-section">
-  <div class="main-title">Smooth injection</div>
-</div>
+## Smooth injection
 
 <div class="post-image">
-  <img src="/assets/images/nanofab/hbt8.webp">
+  <img src="/assets/images/nanofab/hbt8.webp" alt="A.k.a. HBT8.">
   <div class="image-caption">
   A.k.a. HBT8.
   </div>
@@ -55,11 +52,9 @@ Then, to trigger the sending, we would send a very short voltage pulse to “kic
 So, here, the injection is so smooth that we could not actually have this “protected” position. 
 This is why, in the next generation, HBT9, we abandoned the smooth injection idea.
 
-<div class="main-section">
-  <div class="main-title">Juggling with quantum dots</div>
-</div>
+## Juggling with quantum dots
 <div class="post-image">
-  <img src="/assets/images/nanofab/migas.webp">
+  <img src="/assets/images/nanofab/migas.webp" alt="A.k.a. migas. 'migas' is a traditional dish from the region I grew up in Spain called Extremadura. Why I call it like this? No particular re">
   <div class="image-caption">
   A.k.a. migas. "migas" is a 
   <a href="https://www.google.com/search?q=migas+extreme%C3%B1as&tbm=isch&ved=2ahUKEwiooLCU0_L7AhUGphoKHTA3A-IQ2-cCegQIABAA&oq=migas+extremenas&gs_lcp=CgNpbWcQARgBMgQIIxAnMgUIABCABDIHCAAQgAQQGFCILFjYN2CJP2gAcAB4AIABaogBlAKSAQMyLjGYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=cF6WY6ioLobMarDujJAO" target="_blank">traditional dish</a> 
@@ -73,11 +68,9 @@ Although the nanofab wasn’t perfect at this point (it was **my first fully fin
 Although I could have optimized the distances in the next generation, I decided that a double dot is not necessary for our experiments. 
 Rather, it is better to have a full control of a single quantum dot.
 
-<div class="main-section">
-  <div class="main-title">Cocktail of sound waves</div>
-</div>
+## Cocktail of sound waves
 <div class="post-image">
-  <img src="/assets/images/nanofab/chirpIDT.webp">
+  <img src="/assets/images/nanofab/chirpIDT.webp" alt="A.k.a. chirp IDT.">
   <div class="image-caption">
   A.k.a. chirp IDT.
   </div>
@@ -103,11 +96,9 @@ Check out the details in our <a href="https://doi.org/10.1103/PhysRevX.12.031035
 
 Furthermore, you can easily design your own IDTs using my Python package <a href="https://github.com/Junliang-Wang/idtpy" target="_blank">idtpy</a>!
 
-<div class="main-section">
-  <div class="main-title">Stopwatch for flying electrons</div>
-</div>
+## Stopwatch for flying electrons
 <div class="post-image">
-  <img src="/assets/images/nanofab/tof.webp">
+  <img src="/assets/images/nanofab/tof.webp" alt="A.k.a. ToF, which stands for Time of Flight.">
   <div class="image-caption">
   A.k.a. ToF, which stands for Time of Flight.
   </div>

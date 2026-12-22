@@ -2,23 +2,15 @@
 layout: post
 title: "A letter to my Body"
 date: 2024-12-23 01:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "You know, the other day I was cycling to work, and a thought popped up in my mind: 'I am so healthy!'.
 It was a simple reflection, but made me realize how lucky I am for having you.
 Every day, I take for granted you carrying me around, either it's by walking, running or even swimming in the ocean.
 Whenever I wanted something, you grabbed it for me.
 "
-image: "/assets/images/posts/2024-12-23-letter-body/cover.webp"
+image: "/assets/images/thumbs/2024-12-23-letter-body.jpg"
+topic: ideas
+cover: "/assets/images/posts/2024-12-23-letter-body/cover.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2024-12-23-letter-body/cover.webp">
-  </div>
-  <div class="image-text"> <!-- Custom color here -->
-    <div class="main-title">A letter to my Body</div>
-  </div>
-</div>
 
 Dear Body,
 

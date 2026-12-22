@@ -2,24 +2,17 @@
 layout: post
 title: "What Love is not"
 date: 2026-03-08 07:00:00 +1100
-# categories: reflections
-show_title: false
 excerpt: "
 Love is not rational. 
 Feelings are chaotic.
 Our monkey mind jumps from one thought to another, sometimes with no apparent connection.
 Dopamine, serotonin, and a host of chemicals can instantly flood our body.
 "
-image: "/assets/images/posts/2026-03-08-what-love-is-not/love-cover.JPG"
+image: "/assets/images/thumbs/2026-03-08-what-love-is-not.jpg"
+topic: ideas
+cover: "/assets/images/posts/2026-03-08-what-love-is-not/love-cover.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2026-03-08-what-love-is-not/love-cover.JPG">
-  </div>
-  <div class="image-text">
-    <div class="main-title">What Love is not</div>
-  </div>
-</div>
+
 <div class="quote-container">
   <div class="quote">
     Love is not rational.

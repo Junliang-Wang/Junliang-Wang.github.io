@@ -2,23 +2,15 @@
 layout: post
 title: "Quotes that fit in my pocket"
 date: 2024-03-17 07:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "People collect coins and antiques; I collect quotes.
 A few well-chosen words can contain a book-worth of knowledge. 
 How powerful is that? 
 To me, quotes are simply pocket-sized life lessons! 
 And the best ones do not even need context!"
-image: "/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.png"
+image: "/assets/images/thumbs/2024-03-17-pocket-sized-quotes.jpg"
+topic: books
+cover: "/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.png" alt="Quotes that fit in my pocket">
-  </div>
-  <div class="image-text"> <!-- Custom color here -->
-    <div class="main-title"> Quotes that fit in my pocket</div>
-  </div>
-</div>
 
 People collect coins and antiques; **I collect quotes**.
 A few well-chosen words can contain a book-worth of knowledge. 

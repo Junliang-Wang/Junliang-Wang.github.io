@@ -2,8 +2,6 @@
 layout: post
 title: "Trust the process"
 date: 2024-02-25 07:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "
 What do we need to achieve our goals?
 Is it motivation?
@@ -13,17 +11,11 @@ Motivation is just a temporary state.
 What's really necessary is discipline, and putting in thousands of hours.
 Whether you plan to lose weight, run 100 miles, or be financially independent, you must work hard consistently.
 "
-image: "/assets/images/posts/2024-02-25-trust-the-process/trust_1.png"
+image: "/assets/images/thumbs/2024-02-25-trust-the-process.jpg"
+topic: ideas
+subtitle: "The side effects of chasing goals"
+cover: "/assets/images/posts/2024-02-25-trust-the-process/trust_1.webp"
 ---
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2024-02-25-trust-the-process/trust_1.png" alt="Trust the process">
-  </div>
-  <div class="image-text">
-    <div class="main-title">Trust the process</div>
-    <div class="subtitle">The side effects of chasing goals</div>
-  </div>
-</div>
 
 What do we need to achieve our goals?
 Is it motivation?

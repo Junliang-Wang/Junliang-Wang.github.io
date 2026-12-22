@@ -3,33 +3,18 @@ layout: post
 title: "My PhD: behind the scenes"
 date: 2023-01-19 07:00:00 +0000
 permalink: /phd/
-# categories: reflections
-show_title: false
 excerpt: "
 I am extremely proud of my personal growth during the last years, and my PhD experience has a lot to do about it.
 But, as a disclaimer, I don't recommend it to everyone!
 "
-image: "/assets/images/posts/2023-01-19-phd/phd_book.webp"
+image: "/assets/images/thumbs/2023-01-19-phd.jpg"
+topic: science
+pinned: 2
+subtitle: "Ups and downs of becoming a doctor"
+cover: "/assets/images/posts/2023-01-19-phd/phd_lab_snow.webp"
+cover_alt: "M building of Institut Néel"
+cover_caption: "M building of Institut Néel."
 ---
-<style>
-.main-section {
-    text-align: center; /* Center the text */
-    font-size: 2em; /* Large font size */
-    font-weight: bold; /* Make the text bold */
-    margin: 2rem 0; /* Add spacing above and below */
-  }
-</style>
-
-<div class="cover-image">
-  <div class="image-container">
-    <img src="/assets/images/posts/2023-01-19-phd/phd_lab_snow.webp" loading="lazy" alt="M building of Institut Néel">
-  </div>
-  <div class="image-text">
-    <div class="main-title">My PhD: behind the scenes</div>
-    <div class="subtitle">Ups and downs of becoming a doctor</div>
-  </div>
-  <div class="image-caption">M building of Institut Néel.</div>
-</div>
 
 I am extremely proud of my personal growth during the last years, and **my PhD experience** has a lot to do about it.
 But, as a disclaimer, I don't recommend it to everyone!
@@ -49,7 +34,7 @@ It's funny how, over time, our brain smoothes out sufferings and keeps the posit
 This is why, this post is a quick glance of the ups and, most importantly, the **downs of my doctorate journey**.
 Hopefully, it provides **useful insights** for current or future PhD candidates.
 
-<div class="main-section">What I am doing here?</div>
+## What I am doing here?
 
 The first time I stepped inside Institut Néel (Grenoble, France) was back in 2017 for my master internship. 
 Having zero experience in cryogenics (temperatures below 4K), my first thought in the lab was: **_"oh… what a chaotic place…"_**. 
@@ -89,7 +74,7 @@ Trust me, our brains just love whenever we check a box!
   <div class="image-caption">A daily log featuring fast executable tasks.</div>
 </div>
 
-<div class="main-section">Problems, problems and problems</div>
+## Problems, problems and problems
 
 The one thing that any PhD student can relate is that **unexpected problems happen _all_ the time**. 
 On top of the already challenging research objective and tight schedule, we must allocate extra time to solve apparently endless technical issues. 
@@ -119,7 +104,7 @@ White parts correspond to nanometric gold contacts.</div>
 </div>
 
 
-<div class="main-section">Let's pump the yield up</div>
+## Let's pump the yield up
 
 A primary challenge of my PhD is the **nanofabrication** process of the devices. 
 They have often tens of metallic structures at a **nanometric scale** (a 1000 time smaller than a human hair!). 
@@ -147,7 +132,7 @@ If you want to see **other weird-looking designs**, check out my [nanofab](/nano
   <div class="image-caption">My final device, namely HBT9, where I got my main results.</div>
 </div>
 
-<div class="main-section">Boring tasks</div>
+## Boring tasks
 
 Even though my research was about physics, the reality was that most of the time I was not doing physics. 
 Nanofabrication, setup characterization, soldering and coding filled my ToDo list. 
@@ -168,7 +153,7 @@ The truth was that **by slowing down on these seemingly boring issues, I was acc
   </div>
 </div>
 
-<div class="main-section">Becoming obsessed</div>
+## Becoming obsessed
 
 I probably don't need to convince you that motivation is an important drive for anything we do. 
 I was constantly asking myself the most basic question: **"Why I am doing this?"**. 
@@ -193,7 +178,7 @@ The bottom line here is an extremely intuitive fact: **if you want to achieve gr
 </div>
 
 
-<div class="main-section">Trusting others</div>
+## Trusting others
 
 During my studies, **I hated group projects**. 
 I was uncomfortable with the idea that my grades depended on someone else. 
@@ -227,7 +212,7 @@ I am glad to have learnt to silent my ego and **trust the others**.
 </div>
 
 
-<div class="main-section">Eureka!</div>
+## Eureka!
 
 In research, there is rarely an "Eureka!" moment. 
 If you are like me, you would be **skeptical** whenever you see something interesting in the data. 
@@ -259,7 +244,7 @@ At the time of this writing, I am really proud to announce that this work has be
   <div class="image-caption">A memorable Eureka moment when I saw, for the first time, the unique signature of two electrons colliding.</div>
 </div>
 
-<div class="main-section">End of chapter</div>
+## End of chapter
 
 I had **a mix feeling** about writing the thesis. 
 On one hand, I was curious about my communication skills and desired to share technical details. 
@@ -292,7 +277,7 @@ You can see my happy face with a funny graduation hat.
   <div class="image-caption">Me, with a typical "German graduation hat" after officially obtaining my PhD.</div>
 </div>
 
-<div class="main-section">Surrounded by giants</div>
+## Surrounded by giants
 
 Let me say it again: I am very proud of **my personal growth**. 
 This is thanks to the **amazing people** that walked by my side during these years. 
@@ -300,5 +285,5 @@ I had the best supervisor I could ever ask for; responsible and funny flatmates 
 Definitely, people were the best part of this **tough, but great journey**.
 
 <div class="post-image">
-  <img src="/assets/images/posts/2023-01-19-phd/phd_people.webp" loading="lazy">
+  <img src="/assets/images/posts/2023-01-19-phd/phd_people.webp" loading="lazy" alt="Collage of photos with friends, family and colleagues">
 </div>

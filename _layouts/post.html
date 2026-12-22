@@ -1,29 +1,22 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-
-  <header class="post-header">
-    {%- if page.show_title != false -%}
-      <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    {%- endif -%}
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}</p>
+{%- assign minutes = content | strip_html | number_of_words | divided_by: 220 | plus: 1 -%}
+<article class="prose">
+  <header class="post-head">
+    <h1>{{ page.title | escape }}</h1>
+    {%- if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %Y" }}</time>, {{ minutes }} min</p>
   </header>
-
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
-  </div>
-
-  {%- if site.disqus.shortname -%}
-    {%- include disqus_comments.html -%}
-  {%- endif -%}
-
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+  {%- if page.cover %}
+  <figure class="cover">
+    <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}">
+    {%- if page.cover_caption %}<figcaption>{{ page.cover_caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endif %}
+{{ content }}
+  <nav class="more" aria-label="More stories">
+    {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Older story</span>{{ page.previous.title | escape }}</a>{% endif %}
+    {%- if page.next %}<a href="{{ page.next.url | relative_url }}"><span>Newer story</span>{{ page.next.title | escape }}</a>{% endif %}
+  </nav>
 </article>

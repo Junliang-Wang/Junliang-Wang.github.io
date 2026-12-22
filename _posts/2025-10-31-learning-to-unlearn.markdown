@@ -2,16 +2,16 @@
 layout: post
 title: "Learning to unlearn"
 date: 2025-10-31 07:00:00 +1100
-# categories: reflections
-show_title: false
 excerpt: "
 Have you ever had an eye-opening moment when you realized you'd been doing something wrong all along?
 I certainly have. And when it happens, it takes real effort to get rid of old habits. But every single time, the reward has been worth it.
 "
-image: "/assets/images/posts/2025-10-31-learning-to-unlearn/learning_graph_jumps.png"
+image: "/assets/images/thumbs/2025-10-31-learning-to-unlearn.jpg"
+topic: ideas
 ---
+
 <div class="post-image-horizontal-small">
-  <img src="/assets/images/posts/2025-10-31-learning-to-unlearn/learning_graph_jumps.png" loading="lazy">
+  <img src="/assets/images/posts/2025-10-31-learning-to-unlearn/learning_graph_jumps.webp" loading="lazy" alt="Hand-drawn learning curve with steady improvements and sudden jumps from eye-opening learnings">
 </div>
 
 Have you ever had an *eye-opening* moment when you realized you'd been doing something wrong all along?

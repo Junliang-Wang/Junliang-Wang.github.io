@@ -2,19 +2,15 @@
 layout: post
 title: "Anti-goals in life"
 date: 2025-03-30 00:00:00 +0000
-# categories: reflections
-show_title: false
 excerpt: "
 Recently at work, we had a session about high-performing teams. 
 A question came up: What drives you?
 This is a powerful question, and we often forget to ask ourselves this.
 Now, this is your chance: stop reading and note down a few answers.
 "
-image: "/assets/images/posts/2025-03-30-anti-goals/cover.png"
+image: "/assets/images/thumbs/2025-03-30-anti-goals.jpg"
+topic: ideas
 ---
-<div class="title-without-image">
-  <div class="main-title">Anti-goals in life</div>
-</div>
 
 Recently at work, we had a session about high-performing teams.
 A question came up: _**What drives you?**_
