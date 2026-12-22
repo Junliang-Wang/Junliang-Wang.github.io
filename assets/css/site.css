@@ -167,6 +167,12 @@ details .books { margin: 0 0 24px; }
 .books [aria-sort=ascending] button::after { content: " ▲"; }
 .books [aria-sort=descending] button::after { content: " ▼"; }
 
+/* The large pinned story ends level with the two beside it: its picture takes the height that is left. */
+@media (min-width: 701px) {
+  .pins .post:first-child:not(:only-child) { display: flex; flex-direction: column; }
+  .pins .post:first-child:not(:only-child) img { flex: 1 1 0; min-height: 0; aspect-ratio: auto; }
+  .pins .post:not(:only-child) .meta { margin-bottom: 0; }
+}
 @media (max-width: 700px) {
   :root { --edge: 16px; }
   .top-bar { padding-top: 8px; padding-bottom: 8px; }

@@ -3,7 +3,7 @@
 <a class="post" href="{{ p.url | relative_url }}" data-topic="{{ p.topic }}" data-date="{{ p.date | date: '%s' }}"{% if p.pinned %} data-pin="{{ p.pinned }}"{% endif %}>
   <img src="{{ p.image | relative_url }}" alt=""{% unless include.eager %} loading="lazy"{% endunless %}>
   <div>
-    <h3>{{ p.title | escape }}</h3>
+    <h3>{{ p.heading | default: p.title | escape }}</h3>
     <p class="excerpt">{{ p.excerpt | strip_html | normalize_whitespace | truncate: 170 }}</p>
     <p class="meta">{{ p.date | date: "%B %Y" }}, {{ minutes }} min</p>
   </div>
