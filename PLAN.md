@@ -2,7 +2,7 @@
 
 Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 to 4 are built on that branch and not published.
 
-**Next step:** the owner confirms the decisions and says yes to publishing (step 6).
+**Next step:** the owner keeps iterating on the design. Publishing (step 6) waits for their yes.
 
 ## Decisions
 
@@ -23,7 +23,7 @@ Checkpoint: 2026-12-22. Work happens on the `redesign` branch. Steps 1 to 4 are 
 ## Steps
 
 1. **Foundation (built):** own layouts, `assets/css/site.css`, small scripts in `assets/js/`, `bin/images` for photos.
-2. **Tracking:** GoatCounter (`junliangwang.goatcounter.com`) has been live on `main` since 2026-12-22 and is tested. It is in `_includes/head.html`, production builds only; keep it when the templates are replaced. `sitemap.xml` is generated. Still to do after release: verify the site in Search Console.
+2. **Tracking (live):** see "Visitor counts" below. `sitemap.xml` is generated on `redesign`. Still to do after release: verify the site in Search Console.
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
 4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
 5. **Photos and extras:** gallery, then small standalone HTML games.
@@ -33,9 +33,20 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 
 ## Waiting on the owner
 
-- Say yes to publishing. When merging, keep the `redesign` version of `_includes/head.html`: both branches added the tracker, so Git reports a conflict there.
+- Say yes to publishing, once the design is settled. When merging, keep the `redesign` version of `_includes/head.html`: both branches added the tracker, so Git reports a conflict there.
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
 - Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
+
+## Visitor counts
+
+- **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` on `main` and `redesign`, in production builds only, so local previews are never counted.
+- **New pages:** counted automatically, because every page uses the same head file.
+- **One name per page:** the tag sends Jekyll's `page.url`, so `/cv/` and `/cv/index.html` count as one page. The 404 page sends the address that was tried, which reveals broken links.
+- **Repeat visits:** the same visitor reloading a page is counted once within GoatCounter's session window.
+- **Own visits:** open `https://www.junliangwang.com/#toggle-goatcounter` once in each browser to stop counting it; open it again to undo.
+- **Limits:** visitors who block trackers or JavaScript are not counted. New visits can take a minute or so to appear.
+- **Tested 2026-12-22 on the live site:** all 25 pages and one missing page, each shown once in the dashboard. Those 26 visits are tests.
+- **After release, test again:** visit `/stories/` and `/research/` (new pages), then check that they appear.
 
 ## Keep it portable
 

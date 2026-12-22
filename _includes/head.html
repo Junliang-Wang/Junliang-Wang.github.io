@@ -9,6 +9,7 @@
   {% feed_meta %}
   {%- if jekyll.environment == 'production' %}
   <!-- Visitor counts without cookies: goatcounter.com -->
-  <script data-goatcounter="https://junliangwang.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <!-- Each page is counted under one fixed address; missing pages keep the address that was tried. -->
+  <script data-goatcounter="https://junliangwang.goatcounter.com/count"{% unless page.url == '/404.html' %} data-goatcounter-settings="{&quot;path&quot;: {{ page.url | jsonify | escape }}}"{% endunless %} async src="https://gc.zgo.at/count.js"></script>
   {%- endif %}
 </head>
