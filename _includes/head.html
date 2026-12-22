@@ -4,6 +4,17 @@
   {%- comment %} search_title is only for search results and the browser tab; the page keeps its own title. {% endcomment %}
   {% if page.search_title %}<title>{{ page.search_title | escape }}</title>
   {% seo title=false %}{% else %}{% seo %}{% endif %}
+  {%- if page.layout == 'home' %}
+  <!-- Tells search engines that this site and these profiles are the same person. -->
+  <script type="application/ld+json">
+  {%- assign profiles = "" | split: "" %}
+  {%- if site.scholar_url %}{% assign profiles = profiles | push: site.scholar_url %}{% endif %}
+  {%- if site.orcid_url %}{% assign profiles = profiles | push: site.orcid_url %}{% endif %}
+  {%- if site.github_url %}{% assign profiles = profiles | push: site.github_url %}{% endif %}
+  {%- if site.instagram_url %}{% assign profiles = profiles | push: site.instagram_url %}{% endif %}
+  {"@context": "https://schema.org", "@type": "ProfilePage", "url": {{ page.url | absolute_url | jsonify }}, "mainEntity": {"@type": "Person", "name": {{ site.author.name | jsonify }}, "url": {{ site.author.url | jsonify }}, "description": {{ page.description | jsonify }}, "image": {{ page.image | absolute_url | jsonify }}, "sameAs": {{ profiles | jsonify }}}}
+  </script>
+  {%- endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
