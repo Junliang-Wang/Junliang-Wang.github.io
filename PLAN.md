@@ -21,7 +21,7 @@ Checkpoint: 2026-12-22. Work happens on the `redesign` branch. The new design is
 ## Steps
 
 1. **Foundation:** chosen design as own layouts and styles; correct `url` in `_config.yml` to `https://www.junliangwang.com`; image script (resize, WebP, strip all metadata) run over every existing image.
-2. **Tracking:** add GoatCounter once the owner gives the site code; verify the site in Search Console and add a sitemap.
+2. **Tracking:** GoatCounter (`junliangwang.goatcounter.com`) is in `_includes/head.html`, production builds only; keep it when the templates are replaced. The same change for the live site is on the local branch `add-tracking`, waiting for the owner's yes to publish. Still to do: verify the site in Search Console and add a sitemap.
 3. **Posts:** one template; remove hand-written cover and title HTML from the posts; add a category to each (adventures, ideas, science, books); check covers, alt text and dates.
 4. **CV and papers:** `_data/cv.yml` and `_data/publications.yml` feed the pages. A monthly check proposes new papers; the owner approves them. Two 2025 *Nature Communications* papers in ORCID are missing from the CV: confirm before adding.
 5. **Photos and extras:** gallery, then small standalone HTML games.
@@ -32,7 +32,7 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 ## Waiting on the owner
 
 - Pick a mockup.
-- Create a free GoatCounter account and share the site code (the name before `.goatcounter.com`). Never share the password.
+- Say yes to publishing `add-tracking` to `main`.
 - Confirm the post categories and the one-line introduction.
 
 ## Keep it portable
