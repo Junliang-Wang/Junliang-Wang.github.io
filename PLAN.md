@@ -33,8 +33,9 @@ Later: "Start here" chosen from the most-read posts after about three months of 
 
 ## Waiting on the owner
 
-- Choose swipe or grid after trying mockup 4.
-- Confirm the post categories and the one-line introduction.
+- Say yes to publishing. When merging, keep the `redesign` version of `_includes/head.html`: both branches added the tracker, so Git reports a conflict there.
+- Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
+- Give the Instagram address (`instagram_url` in `_config.yml`; the link stays hidden until then).
 
 ## Keep it portable
 
