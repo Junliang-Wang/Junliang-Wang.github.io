@@ -2,7 +2,7 @@
 
 Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work on a branch for new changes.
 
-**Next step:** Search Console, then the photo gallery.
+**Next step:** the photo gallery.
 
 ## Decisions
 
@@ -26,7 +26,7 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 ## Steps
 
 1. **Foundation (built):** own layouts, `assets/css/site.css`, small scripts in `assets/js/`, `bin/images` for photos.
-2. **Tracking (live):** see "Visitor counts" below. `sitemap.xml` is generated. The Search Console ownership file is `googled73e813c1cad7784.html`; keep it. Still to do: the owner presses Verify and submits `sitemap.xml`.
+2. **Tracking (live):** see "Visitor counts" below. `sitemap.xml` is generated. The Search Console ownership file is `googled73e813c1cad7784.html`; keep it. Verified and `sitemap.xml` submitted 2026-12-22. The landing page also tells search engines which profiles are the owner's (`_includes/head.html`, from the links in `_config.yml`).
 3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
 4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
 5. **Photo tool (published 2026-12-22):** see `bin/images`. Tested on the owner's Mac with real photos and on the live site. To undo it, `git revert -m 1 10beb79` on `main`.

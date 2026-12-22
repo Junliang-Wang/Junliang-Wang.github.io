@@ -25,6 +25,11 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: https://www.junliangwang.com # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 
+# Names the writer of every story for search engines. Not shown on the pages.
+author:
+  name: Junliang Wang
+  url: https://www.junliangwang.com/
+
 # Build settings
 theme: minima
 plugins:
