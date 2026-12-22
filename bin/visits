@@ -64,7 +64,8 @@ def main():
         hits += reply["hits"]
         more = reply["more"] and reply["hits"]
     # Stories also send "finished/address" when a reader reaches the end (assets/js/finished.js).
-    finished = {h["path"].removeprefix("finished"): h["count"] for h in hits if h.get("event")}
+    # GoatCounter drops the last slash from page addresses but keeps it in event names.
+    finished = {h["path"].removeprefix("finished").rstrip("/"): h["count"] for h in hits if h.get("event")}
     pages = [h for h in hits if not h.get("event")]
     print(f"Last {arg} days: {total} visits, {len(pages)} pages\n")
     print("visits  finished")

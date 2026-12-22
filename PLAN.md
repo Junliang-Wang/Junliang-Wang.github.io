@@ -50,6 +50,7 @@ Later: "Start here" chosen from the most-finished posts after about three months
 - **Own visits:** open `https://www.junliangwang.com/#toggle-goatcounter` once in each browser to stop counting it; open it again to undo.
 - **Limits:** visitors who block trackers or JavaScript are not counted. New visits can take a minute or so to appear.
 - **Tested 2026-12-22 on the live site:** all 25 pages and one missing page, each shown once in the dashboard. Those 26 visits are tests.
+- **Finished stories tested 2026-12-22 on the live site:** reaching the end of `/gpt100/` twice was counted once; that finish is a test.
 - **After release:** `/research/` (new page) was visited on the live site and counted on 2026-12-22; that visit is a test too.
 
 ## Keep it portable
