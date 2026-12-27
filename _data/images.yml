@@ -1,98 +1,98 @@
-# Made by bin/images: width and height of every image, and the widths of its smaller copies.
-"/assets/images/nanofab/chirpIDT.webp": {w: 1600, h: 848, small: 480, phone: 800, medium: 1200}
-"/assets/images/nanofab/hbt8.webp": {w: 1600, h: 822, small: 480, phone: 800}
-"/assets/images/nanofab/hbt9.webp": {w: 1600, h: 711, small: 480, phone: 800, medium: 1200}
-"/assets/images/nanofab/migas.webp": {w: 1600, h: 851, small: 480, phone: 800}
-"/assets/images/nanofab/tof.webp": {w: 1600, h: 869, small: 480, phone: 800}
-"/assets/images/posts/2022-11-22-project-hail-mary/project-hail-mary-cover.webp": {w: 1061, h: 1600, small: 480, phone: 800}
-"/assets/images/posts/2022-11-26-chess-riddle/chess_riddle.webp": {w: 800, h: 800, small: 480}
-"/assets/images/posts/2022-12-12-the-code-breaker/book-cover.webp": {w: 1053, h: 1600, small: 480, phone: 800}
-"/assets/images/posts/2022-12-18-perfectionist/imperfection.webp": {w: 1200, h: 676, small: 480, phone: 800}
-"/assets/images/posts/2022-12-23-corsica/Corsica_1.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_10.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_11.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_12.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_13.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_14.webp": {w: 1600, h: 667, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_15.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_16.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_17.webp": {w: 1600, h: 750, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_18.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_19.webp": {w: 1600, h: 750, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_2.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_20.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_21.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_22.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_23.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_24.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_25.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_3.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_4.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_5.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_7.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_8.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2022-12-23-corsica/Corsica_9.webp": {w: 1600, h: 444, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_book.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_chirp.webp": {w: 1600, h: 800, small: 480, phone: 800}
-"/assets/images/posts/2023-01-19-phd/phd_defense.webp": {w: 1100, h: 1550, small: 480, phone: 800}
-"/assets/images/posts/2023-01-19-phd/phd_hbt9.webp": {w: 1600, h: 711, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_lab_entrance.webp": {w: 1600, h: 1158, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_lab_snow.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_melusine.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_onenote_1.webp": {w: 1600, h: 958, small: 480, phone: 800}
-"/assets/images/posts/2023-01-19-phd/phd_onenote_2.webp": {w: 1600, h: 1318, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_people.webp": {w: 1600, h: 1072, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_sample_after.webp": {w: 1600, h: 662, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2023-01-19-phd/phd_sample_before.webp": {w: 1600, h: 664, small: 480, phone: 800}
-"/assets/images/posts/2023-01-19-phd/phd_tomatoes.webp": {w: 1200, h: 1600, small: 480, phone: 800}
-"/assets/images/posts/2023-07-18-books/books_cover.webp": {w: 800, h: 400, small: 480}
-"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_1_calendar.webp": {w: 1590, h: 997, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_2_notes.webp": {w: 1233, h: 252, small: 480, phone: 800}
-"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_3_rating.webp": {w: 911, h: 421, small: 480, phone: 800}
-"/assets/images/posts/2024-02-25-trust-the-process/trust_1.webp": {w: 800, h: 450, small: 480}
-"/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.webp": {w: 1246, h: 706, small: 480, phone: 800}
-"/assets/images/posts/2024-12-23-letter-body/cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-01-27-abandon-goals/learning_graph.webp": {w: 1200, h: 645, small: 480, phone: 800}
-"/assets/images/posts/2025-10-31-learning-to-unlearn/learning_graph_jumps.webp": {w: 1536, h: 1024, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-aid.webp": {w: 1200, h: 1600, small: 480, phone: 800}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-finish.webp": {w: 1000, h: 1400, small: 480, phone: 800}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-fog.webp": {w: 1600, h: 1600, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-profile.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-run.webp": {w: 1600, h: 1600, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-team.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-uphill.webp": {w: 1000, h: 1333, small: 480, phone: 800}
-"/assets/images/posts/2025-11-15-gpt100/gpt100-view.webp": {w: 1600, h: 1067, small: 480, phone: 800}
-"/assets/images/posts/2026-01-07-letter-mind/letter-mind-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-02-14-perspectives/perspectives-cover.webp": {w: 1199, h: 587, small: 480, phone: 800}
-"/assets/images/posts/2026-03-08-what-love-is-not/love-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-04-15-slow-down/cover-slow-down.webp": {w: 1600, h: 649, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-04-28-backyard-ultra/SBU_1.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-04-28-backyard-ultra/SBU_2.webp": {w: 1600, h: 1173, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-04-28-backyard-ultra/SBU_3.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200}
-"/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.webp": {w: 1600, h: 936, small: 480, phone: 800, medium: 1200}
-"/assets/images/profile-face.webp": {w: 288, h: 288}
-"/assets/images/profile-small.webp": {w: 192, h: 192}
-"/assets/images/profile.webp": {w: 1001, h: 1600, small: 480, phone: 800}
-"/assets/images/thumbs/2022-11-22-project-hail-mary.jpg": {w: 795, h: 1200, small: 480}
-"/assets/images/thumbs/2022-11-26-chess-riddle.jpg": {w: 800, h: 800, small: 480, medium: 800}
-"/assets/images/thumbs/2022-12-12-the-code-breaker.jpg": {w: 789, h: 1200, small: 480}
-"/assets/images/thumbs/2022-12-18-perfectionist.jpg": {w: 1200, h: 676, small: 480, phone: 800}
-"/assets/images/thumbs/2022-12-23-corsica.jpg": {w: 1200, h: 900, small: 480, phone: 800}
-"/assets/images/thumbs/2023-01-19-phd.jpg": {w: 1200, h: 800, small: 480, phone: 800}
-"/assets/images/thumbs/2023-07-18-6-books-that-opened-my-mind.jpg": {w: 800, h: 400, small: 480}
-"/assets/images/thumbs/2024-01-21-a-year-in-pixels.jpg": {w: 1200, h: 752, small: 480, phone: 800, medium: 1200}
-"/assets/images/thumbs/2024-02-25-trust-the-process.jpg": {w: 800, h: 450, small: 480}
-"/assets/images/thumbs/2024-03-17-pocket-sized-quotes.jpg": {w: 1200, h: 680, small: 480, phone: 800, medium: 1200}
-"/assets/images/thumbs/2024-12-23-letter-body.jpg": {w: 1200, h: 675, small: 480, phone: 800}
-"/assets/images/thumbs/2025-01-27-abandon-goals.jpg": {w: 1200, h: 645, small: 480, phone: 800, medium: 1200}
-"/assets/images/thumbs/2025-03-30-anti-goals.jpg": {w: 1022, h: 470, small: 480, phone: 800, medium: 1022}
-"/assets/images/thumbs/2025-10-31-learning-to-unlearn.jpg": {w: 1200, h: 800, small: 480, phone: 800}
-"/assets/images/thumbs/2025-11-15-gpt100.jpg": {w: 1200, h: 800, small: 480, phone: 800}
-"/assets/images/thumbs/2026-01-07-letter-mind.jpg": {w: 1200, h: 675, small: 480, phone: 800}
-"/assets/images/thumbs/2026-02-14-perspectives.jpg": {w: 1199, h: 587, small: 480, phone: 800}
-"/assets/images/thumbs/2026-03-08-what-love-is-not.jpg": {w: 1200, h: 675, small: 480, phone: 800}
-"/assets/images/thumbs/2026-04-15-slow-down.jpg": {w: 1200, h: 487, small: 480, phone: 800}
-"/assets/images/thumbs/2026-04-28-backyard-ultra.jpg": {w: 1200, h: 702, small: 480, phone: 800}
-"/assets/images/thumbs/hbt9.jpg": {w: 1200, h: 533, small: 480, phone: 800, medium: 1200}
-"/assets/images/thumbs/profile.jpg": {w: 1001, h: 1001, small: 480, phone: 800, medium: 1001}
+# Made by bin/images: width, height, blurred preview and widths of the smaller copies of every image.
+"/assets/images/nanofab/chirpIDT.webp": {w: 1600, h: 848, small: 480, phone: 800, medium: 1200, blur: "UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoQAAgAAoBCJaQAAuWt2ogA/eONMcExcHkpx77W7uFNrDOinuVZvh89A2Za6W4kAAA=", clear: true}
+"/assets/images/nanofab/hbt8.webp": {w: 1600, h: 822, small: 480, phone: 800, blur: "UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAgAAoBCJZwAAucDLkO5AAD+rn5wPQK/t5SwQiacqqSZkdpZgAAA", clear: true}
+"/assets/images/nanofab/hbt9.webp": {w: 1600, h: 711, small: 480, phone: 800, medium: 1200, blur: "UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAcAAoBCJaQAAu09Z9dQQAD+eAlZ92C8/BzLl7T60u9W1O7/wIAA", clear: true}
+"/assets/images/nanofab/migas.webp": {w: 1600, h: 851, small: 480, phone: 800, blur: "UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoQAAkAAoBCJZwAAuUuywgA/cuBhbt3N6nEW34KmyYx+6OzO2ltyu9CAAA=", clear: true}
+"/assets/images/nanofab/tof.webp": {w: 1600, h: 869, small: 480, phone: 800, blur: "UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAkAAoBCJZwAAuOK2/6AAP3jsQlDLU78NPvEkBSYjAJcQtK/Fc9h2aFYsMV3za7LdYAA", clear: true}
+"/assets/images/posts/2022-11-22-project-hail-mary/project-hail-mary-cover.webp": {w: 1061, h: 1600, small: 480, phone: 800, blur: "UklGRvoAAABXRUJQVlA4IO4AAABwBACdASoQABgAPrVInkmnJCKhMAgA4BaJZgCdAYrmyTcERMfRaV7Xmjv0AAD8ILiNzaU36cURlLi+YRTVrpyPrfNAXAVe0icbZR8UgY59BPCzRKqjGoyvrOPumk3LeY4kArlu9CktZfyZbExfwXXStF9KU1lsuGWpokICDQ1sajNZtT2N9NaBQR5B3bkZNzeqCn/+Hz1TmFdNlDX25/yp0cBuUeLz7JUZf/R6X7vfwLpa2EvZnlp/GwfwUkKvpzRaL5PxbTn/Pn7R6v+3yfsn/a5G6u+n7cK/uiSU4ly8NwVgCKCcaM+qijwH8AAA"}
+"/assets/images/posts/2022-11-26-chess-riddle/chess_riddle.webp": {w: 800, h: 800, small: 480, blur: "UklGRtgAAABXRUJQVlA4IMwAAABwBACdASoQABAAAoBCJYwCdAb8nyg8wTxn7AH8f/nu+S/sAbYyORYgeG3AAAD9AMoSr95bdofK3WNx68m9SyXBGMErJsVVezvKq9Q3Yz/XX+u7cMNjn1y4b4Z4fzfrvIjo/d0uNPXU6P0sLhnRkqb9p74Bi5erYgiKhlXoPxmw/5Qp6n6bovFgRNheDK7jlDZBmHaBT0P9P+68JfVaFCp+z/g49oKdeTOxc/uc6ueaCJANMjz9bZpC0a+PeU9T2/KDzODdaGxGF8bEAAA="}
+"/assets/images/posts/2022-12-12-the-code-breaker/book-cover.webp": {w: 1053, h: 1600, small: 480, phone: 800, blur: "UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoQABgAPrVInkmnJCKhMAgA4BaJZAC7MoEUiAWRLA/49vP0KLVAgAD+95ktq77lGPg3rU/s785uAyxk2bmhJsGjlTAcHjNw81tm+TqPBZSszGtxlwk0xNLKvhXyb7oii9h7wtTbfG9pwqJnq7EuLgdRGCT9f9ce98dcE110MEGG5XEu9tcYfeR3SCfkJEwAAAA="}
+"/assets/images/posts/2022-12-18-perfectionist/imperfection.webp": {w: 1200, h: 676, small: 480, phone: 800, blur: "UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAkAAoBCJZgCdAEekinarjqAAP5rLN737s4qsUTQz6QJ3W/DGoCKOiTR9ta5X/abDgEga/I+1stya9aBR2hO6J5jP+bxL6JANfIriMWARQ2QEgAAAA=="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_1.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAwAAoBCJbACdAEOGZyAAP7gCfDfyANCM5NBCLZLxZOY022zLGucZzd86xGO8qMTNlrvjRZhrEf6TS69vOa8iAiV15p3N+P99nVaWiUsAA=="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_10.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAAoBCJYgCdAD1rToy8nsAAAD+nDxwSJ1LYmnJO8CYw2PlemPtlWRycGs9P7S8/7lVXlXYFdfCvmOyPZRNlfbUuJ5XCuTbLSsrsAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_11.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoQAAsAAoBCJbACdAD7FQk27+AWgADeM8Ua73Lkhf+VV+bntwiesSzXOuTDiuK9X7HAF6h/n3mx6S1ZlKu7PeFM2DfuGe/12sgs6zvWMyEX9jFbz4WOm2gZxQ/xy/UChwKhC6AA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_12.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAAoBCJYwCdAEWXdFsr4DwAPzzLS3adKPUllgCvjEug5nLZQlIu1CAlYdYySIW47auYC3N0ScmhkMCxX9piMqdBsrB1o3nkYJKwAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_13.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAAoBCJQBOgCKVTOGiNSfAAP7yFpi+I8jigmdYDxTke29nxSr5k3u2KA2QPe0+bLTauakoUCSRNiymEreZnJ27bKya1Pb9rd2x+OErj5t81srHMAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_14.webp": {w: 1600, h: 667, small: 480, phone: 800, medium: 1200, blur: "UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAcAAoBCJZACdAEUpRXB4i8AAP7q8+8zC7C28lzZIV97mc3gAIJ4atZSa1FX3qEa0Cc2iutEhBxAAAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_15.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAAoBCJZgCdAD8ZPa0eKcMJAAA/uYxRMJiA5Fn6Pd1cVrvXR2Z8zhd8usahuSP0NSJFje8OnIUfbgHQMsB+oabU4gkkV9HsIFaOeMILxOQ30JvXiVYRSlbAAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_16.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAAoBCJQBOgCIDxJUAAAD94ocL5CihIJSBP5YyxT0vUmV37ZaF0OLr4BjPoimKi8ZyRpwgI++E5S22zsiy3QHxNq7s+Z7g8arIAAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_17.webp": {w: 1600, h: 750, small: 480, phone: 800, medium: 1200, blur: "UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAgAAoBCJYwCdH8AGKwVs5VgAP71JP25VK8c04keKlsfLcP+eQ2gI87wV6Wy5SkOMvm9xZLbkMgA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_18.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRogAAABXRUJQVlA4IHwAAACQAgCdASoQAAsAAoBCJbACdEf/gfgw5dvlkBcjgAD+1xVmE7QQtLmlBVKJ2XBjajwZyWQFydYGKwtUn9FVNdUInKZGH77ylj+ZQ3cBtTmnQHM3ZKeC5FWm8mN0zAtRfkenFEx8yQAT/j0zxUFB2wRae/ywIWjTdpwkwAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_19.webp": {w: 1600, h: 750, small: 480, phone: 800, medium: 1200, blur: "UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAgAAoBCJQBOgCHPQZVt9AAA/rQvp/hJ04SXUYAOAoqvxQURjF2+LQOcna0D5SYcM04heUEOv5DQeOF+EkAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_2.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAwAAoBCJQBOiP/wPQThWe6AAP6Rku/+UtemcZ/IDvhygwUJZ3HcC4lMO0Ge9mDpsK5rFsGSypeRDXMXTvwAAAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_20.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAsAAoBCJYwCdAEPEJ2rNgD+905pYjUbHr2qvfece9yYbN+XvCL1MweQ3OATLDsUFGipn9LR7AAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_21.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAsAAoBCJbACdAEH8PoAAP52kpNCRud2rA29UL01hGsTXw4Xv+4Nfbrf/wjlYhXqRewlN+6GedNt0hNzrSBaQAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_22.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAAoBCJZACdAEPhXqgoFs7wADiZxsiAzTEO2PKbvJTfXMfQMcR25LPzTdC6cIjOUDzP/e6py9nHCffX9+jsEP0SMt77Lk27cM1wDz9DOCWCTdgujiiAAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_23.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAAoBCJZQCdEf/gegrosu+0AD+4pyR/c94XYHEI1hS2JIWrosxSTsYYfshigDsLeEtaQe6wITdN0wSvnsjpL4TXiE6oo1zRR+zpvLSNnMGwIFfb6BFHIzgAA=="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_24.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAAoBCJZACdAEOzZL1HkAAAP7XMcRoeJt9/u+CxsKAuZ4mTmc5d20ylH4KEtF2Ly1i1weyfVq6dIHj9t5PNF6uzgHPrAA="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_25.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAAoBCJYwCdH8AC09esgAA9dFpQZkI72d3aAo1WxH1YuZmN+g1StEmF34Hj34ZWcxxtz2G2UeUrzx6APeOWygyYY6Xi5ihIAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_3.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRnYAAABXRUJQVlA4IGoAAABQAgCdASoQAAsAAoBCJZACdAYwxuVRst1Hm3gA/vdBcyDuM5ubmQCLMrZfGdQD/ns3bPJhEixYAQWQzRwmYhB5e24inz7I9WFoZ0i1KLqlxjpc+eixrs7bxRl1Qx+0QTzYTXF97aeBjmAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_4.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAAoBCJYgCdAERGogrAAD+8mUbeadXU8rv/0fI3xKVRwVSnpNPuD3vuBQkpxer/gdUvYG1/cON8FKfIwzZDWYAAA=="}
+"/assets/images/posts/2022-12-23-corsica/Corsica_5.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAAoBCJYwCdAEPS0Hjrct24AD+9n5q7PMXdABI8gG8vKKN71xsZTMe3kPf28+6F8xZ44uPZLYncmPAO3oSKCjCip1N6jwggjgA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_7.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAsAAoBCJZwCw7EMVmmPAAD+9AiuSt01t5xwUDPVlsqGxnl+eyKVtFzPIiw8uuF0bUY8RzrITMlFIic0XrV7+xZ1fzy7DvGutzBU1etnsAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_8.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAAoBCJQBOgCHAK/MOMxAA/vgLO4YhTfE+T5vpWqq4mNmrr0ZfaDPc8mQ1uGrAvLAcgQLL5ZixB8C/9mxvwr6X7IWpOgsSwAAA"}
+"/assets/images/posts/2022-12-23-corsica/Corsica_9.webp": {w: 1600, h: 444, small: 480, phone: 800, medium: 1200, blur: "UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAQAAoBCJQBOj+ADEyFMqAAA996i/A1E3VnRdK+ZNCff06wtoqvD+UDDWOx41dxwnW4k+AA="}
+"/assets/images/posts/2023-01-19-phd/phd_book.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRoAAAABXRUJQVlA4IHQAAAAwAgCdASoQAAsAAoBCJbACdEfqgWWNM+crGAD+recUBAgnu29AzGdj4gV8p/RFvXhpLQIdSdVmJQSxmqTCbdbUgOKVLHXu/8ed9sjAPbMeVvRxuvUQES3Cp/yzPA6uuuGjJv1NowE9n773RM5mazeEv24AAA=="}
+"/assets/images/posts/2023-01-19-phd/phd_chirp.webp": {w: 1600, h: 800, small: 480, phone: 800, blur: "UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAgAAoBCJZgCdAYqN2Xm4/3JSwAA/vd//yCXJ9py8bNPs7hDkpw5u9hVqBPK1hrYxZnaRg3oXUE3pdIRK2oqHR2MvF9lQLrPqyBLcBLJBQwKWAA="}
+"/assets/images/posts/2023-01-19-phd/phd_defense.webp": {w: 1100, h: 1550, small: 480, phone: 800, blur: "UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoQABcAPrVInkmnJCKhMAgA4BaJYwCdMoACdqDpKjfW8ct7mpYAAP7AM7noJA4+I1An0avn+angrN6ww6BkYmP7UhfmeCC1OyzmrWjIL75zmn7SUh87KW4nNa7BnxRQQ2lWQtRBK0LVT++xtmCfs8eCfYacK4hgAeuW0262kttjJ3fYAAA="}
+"/assets/images/posts/2023-01-19-phd/phd_hbt9.webp": {w: 1600, h: 711, small: 480, phone: 800, medium: 1200, blur: "UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAcAAoBCJaQAAu09Z9dQQAD+eAlZ92C8/BzLl7T60u9W1O7/wIAA", clear: true}
+"/assets/images/posts/2023-01-19-phd/phd_lab_entrance.webp": {w: 1600, h: 1158, small: 480, phone: 800, medium: 1200, blur: "UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAAoBCJYgCsAD8GddjTNc7AAD+7Ml3LwTleP5zvPhTbr428JfmEYVoqgNR9k0JGOzMz+t7JSrtGv2coVBqO0E5/LdCrTpyeYHupircmZB2EaY4h1rCdflwAA=="}
+"/assets/images/posts/2023-01-19-phd/phd_lab_snow.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAAoBCJZwAAubUX1wkUcAA/vlzI/wT1WvWHDKKtd7ob5t9V/smzByELfpTWdd+Zf2WC7tVOxlsU9n7e1RoxlQl4ACGkwIMny8AAAA="}
+"/assets/images/posts/2023-01-19-phd/phd_melusine.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAwAAoBCJYwCdAYv/t4jx8ldsAAA/uRq66HktC7QKWTWMCLkB9+MRcm4O28mOc3eJ7fKfnszeF+Xcru87MxzEy8o9sUoObIfc2g5MLgY5QTDyGqfRDbUumUcK4AA"}
+"/assets/images/posts/2023-01-19-phd/phd_onenote_1.webp": {w: 1600, h: 958, small: 480, phone: 800, blur: "UklGRkQAAABXRUJQVlA4IDgAAABwAQCdASoQAAoAAoBCJaTuAACIAAD+98AFEY7f7eax9tSfRJ/OuSOrQH1o8Hcymh9Lq6aiWV8AAA=="}
+"/assets/images/posts/2023-01-19-phd/phd_onenote_2.webp": {w: 1600, h: 1318, small: 480, phone: 800, medium: 1200, blur: "UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAA0AAoBCJaQAAp0uNcAgAP76rfhcZCBfErl3o5kq9xIEftDcSJum/fvewAAA"}
+"/assets/images/posts/2023-01-19-phd/phd_people.webp": {w: 1600, h: 1072, small: 480, phone: 800, medium: 1200, blur: "UklGRoIAAABXRUJQVlA4IHYAAAAwAgCdASoQAAsAAoBCJZACdAYtpwf7Bhu0AAD+3UnNUMSbXh3ZhP70C0j87LFh1t9f7BUGinQqskBaEBl/U9Lugrp1/AF/1g8yCoWU5kPdjm7SVNCnawFnYq71FgD0kXRg6AKAyO0X3IfInkCZj70Jp5pigAAA", clear: true}
+"/assets/images/posts/2023-01-19-phd/phd_sample_after.webp": {w: 1600, h: 662, small: 480, phone: 800, medium: 1200, blur: "UklGRiwAAABXRUJQVlA4ICAAAACQAQCdASoQAAcAAoBCJaQAApY5AcAA/pZ4hxu4jAAAAA=="}
+"/assets/images/posts/2023-01-19-phd/phd_sample_before.webp": {w: 1600, h: 664, small: 480, phone: 800, blur: "UklGRi4AAABXRUJQVlA4ICIAAACQAQCdASoQAAcAAoBCJaQAAp8hUDwA/fS8WQtZ6Bl4PgAA"}
+"/assets/images/posts/2023-01-19-phd/phd_tomatoes.webp": {w: 1200, h: 1600, small: 480, phone: 800, blur: "UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoQABUAPrVInkmnJCKhMAgA4BaJZQAAUAnBTFPq+1DGOaoAAP24uEKG7VNhyTNBZ0cLsjVR2+23dXgRwnXmbD2SnQDkZ6axzJ5fOUS2WPUv92+pKpnqnL9o2385pSfEOamacpDlXCAVLqiRZGItu6Rz+DP1VSXhnF1RUjrVsTQAAA=="}
+"/assets/images/posts/2023-07-18-books/books_cover.webp": {w: 800, h: 400, small: 480, blur: "UklGRlYAAABXRUJQVlA4IEoAAABQAgCdASoQAAgAAoBCJbACdLoAAzeMO+rihuAA/l9Bm8i7phtx2TzafS+7CSdzmjNvs1PVGoBSPbH8bstRT8T5bJhdeJpdzAAAAA=="}
+"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_1_calendar.webp": {w: 1590, h: 997, small: 480, phone: 800, medium: 1200, blur: "UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAoAAoBCJYgC7AEOvDoOt4AA/vmj/ymdh3KM4ZLIhrNkFesqPqq4PzneG4YC4HSo0uIUx1+OfvI7xt71wM4BoZkRcdhEMdssRiZBTxgcAAAA"}
+"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_2_notes.webp": {w: 1233, h: 252, small: 480, phone: 800, blur: "UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoQAAMAAoBCJQAAVD5B5gAA/vIU47LdKs+8OfFNz+EQS78eo9Gg8Td+gAAAAA=="}
+"/assets/images/posts/2024-01-21-a-year-in-pixels/diary_3_rating.webp": {w: 911, h: 421, small: 480, phone: 800, blur: "UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAcAAoBCJQBdgCPtx6poh7AA/uu4JQRRv0z2FxdXVqWt3tP6+kst1eOQAQx9jQAm6ruiKZEj+mhck2gAAA=="}
+"/assets/images/posts/2024-02-25-trust-the-process/trust_1.webp": {w: 800, h: 450, small: 480, blur: "UklGRnYAAABXRUJQVlA4IGoAAADwAQCdASoQAAkAAoBCJaACdAEDHq4Yv7AA/eO4JYQftpCcTe4oG1CaOycpCze0OXXhq4GRz1gF6Ea34gPQlLj0vV6Npo5ng9kpHmEE3nMlG/ST4z3AShcQMrY7tbdnEWMGQssw6ePJ+AAA"}
+"/assets/images/posts/2024-03-17-pocked-sized-quotes/quotes_1.webp": {w: 1246, h: 706, small: 480, phone: 800, blur: "UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAAoBCJZwAAudk8yl3wAD+9lKz4gDvqR+Fis2VdGZJaA0+JA0+dKNoXPs5qz/BxLuQy0oQAA=="}
+"/assets/images/posts/2024-12-23-letter-body/cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200, blur: "UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAkAAoBCJQBOgB0vVvAAAP7sx98RDgVW2D99ABdmoHEH43U0Z9fMsU1TI7WaTluH7R0hj1pgYgbRjhLczNY5BEdJeRHu9q3A2tCIMAAAAA=="}
+"/assets/images/posts/2025-01-27-abandon-goals/learning_graph.webp": {w: 1200, h: 645, small: 480, phone: 800, blur: "UklGRj4AAABXRUJQVlA4IDIAAAAwAQCdASoQAAkAAoBCJaQAA3AA/vit5D+awDIfU1vmxLXgIu1Mg/FHTV6A8XOurEAAAA=="}
+"/assets/images/posts/2025-10-31-learning-to-unlearn/learning_graph_jumps.webp": {w: 1536, h: 1024, small: 480, phone: 800, medium: 1200, blur: "UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAAoBCJQBOgCG59I6cJQAA/mzXIry6iVIIdfG4U8WrJWqqTyco2HRhwHASHdo5zRrnNcvUTw6/WtsUZtUrlmgZtMZL+eSgAA=="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-aid.webp": {w: 1200, h: 1600, small: 480, phone: 800, blur: "UklGRsoAAABXRUJQVlA4IL4AAAAwBACdASoQABUAPrVInkmnJCKhMAgA4BaJQBWD+ABicFy6ybdLHsPao6YA/Z0y9eKy9GGpbBlvj5ayej3Dn+WJ02h5qvfpbrV9BIwUA4RvPQaoUz/M/0H2urWS5uVdqxC4qz0vwmlrICHlR97WwE2XAHMcgMN3XDUGR0r4JE9dHJzBX6y8ryEOzYHYSUM2NQIYUgbcfkEH4oGfJ1KSbpbKAg+eOMZeBNRrROTkSywenzIDBE1YUImdOaSNAAAA"}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200, blur: "UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAkAAoBCJYwCdAELVn1PDsAA/I7dWjFCzAOYdx1mw+PrcfyjlKK1SOJzPyonm5hD8GI5FwAAAA=="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-finish.webp": {w: 1000, h: 1400, small: 480, phone: 800, blur: "UklGRtQAAABXRUJQVlA4IMgAAACQBACdASoQABYAPrVInkmnJCKhMAgA4BaJbAB3ADykcBK2XstUigiM+o88UAAA/rIPsIgXlkkZHvYm8T1pp0nXx/6Wl8ceQrSZ75XdhK8Q5y6wk16lap3Ka4jasxHjuxo2+6GYKX7YMK/fupLGty3zZt7FuNW8NBNxXcYCq2M33JwPVY4JoceZAJb+cVX2Hbt+seX7fynv38xVDFNT23En2x5f3jo34OFg4711YtVSVbvvhRc6HRDCWSAT/pbXkqyXA+OTPjfAAA=="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-fog.webp": {w: 1600, h: 1600, small: 480, phone: 800, medium: 1200, blur: "UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQABAAAoBCJYgCdADJPJ3UQ4AA9r813wLD4U99Lz9zhVkOKraN8jdVJbk1WTb5sGaryO68+w2OhuLXItCfgiVjlxjtp3DWIAA="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-profile.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAAoBCJYgCdAYuluV3+MXIYAD+wjb5B7OkEdbShQ4yjhUawQhBgWfzqXgrRf4AGgQ1Y0oeiUlQZu4re8xaZcre5bte0hU3mzcT9jw+IxgI+EQs6EtQIUZwAA=="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-run.webp": {w: 1600, h: 1600, small: 480, phone: 800, medium: 1200, blur: "UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQABAAAoBCJZACdAERBu4dvMJAAP7x85QkxvcWKVFv+ZxKs9j7iAt+5Y0Uv1WiYWYuIynzAuhJLJn/zzFnAvbCnRBCItS5WIL4TKyKcPkPI7CflFZzaK4QQAA="}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-team.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRpQAAABXRUJQVlA4IIgAAABQAgCdASoQAAwAAoBCJagCdAYrJwjhQ/pckAAA/uo4ns55ITpfRRo2ACML1Y0Je/tlRv6wZSPynS5tj/WZDvxoN2zg+Q3Osxqpm6x0j+9q86zINsGgI79ZvFROsLtPLFPrbOywnNRXV4MIo6bB6CuGWRmJeOpRh0FoZ3Wc3jNdk47rVOwboAAA"}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-uphill.webp": {w: 1000, h: 1333, small: 480, phone: 800, blur: "UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoQABUAPrVInkmnJCKhMAgA4BaJZQCdACIJz4AtImF44cctMAD+1vYGJT5XBJQX8CY/3RKvQ9NlYztPDm14ub42WkTsZ1aaEmH2ldT846redH2VoUSwIcbiF4ERJBfom1yTEsMRsZB5U9aTf6Gfb3toBy9S81ekkUEczKS0H64FNawA"}
+"/assets/images/posts/2025-11-15-gpt100/gpt100-view.webp": {w: 1600, h: 1067, small: 480, phone: 800, blur: "UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAAoBCJZQCdAEekrJaeGcAAPy0/8M37/VlD+NLg7hzd41WTHGNY7Nz5jnYjF6DoFGz20B+Cwou3AAII4AA"}
+"/assets/images/posts/2026-01-07-letter-mind/letter-mind-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200, blur: "UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAkAAoBCJZwCdAEO9cUrXgAA/vy0nQKtKH00ZmbOWEJorwZCwm8o3F9I/HZn9UTorKXsCc/2YhwEcLiK+cp1cG4AAA=="}
+"/assets/images/posts/2026-02-14-perspectives/perspectives-cover.webp": {w: 1199, h: 587, small: 480, phone: 800, blur: "UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQAAgAAoBCJQBOiP/wPQ3qFoLcAAD+mqRuEPawXjsT5T7fVQtiCZKSEvqr+f5QPOF2b+BzhRyYnY3THIAAAA=="}
+"/assets/images/posts/2026-03-08-what-love-is-not/love-cover.webp": {w: 1600, h: 900, small: 480, phone: 800, medium: 1200, blur: "UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAAoBCJZwCdADc/uAzGAD+8I8PgyYf8d1Z98mSNvLekkpRfEf57nQf3QuuSLZns8wwqzFqpwQzM31KSsw9NZs6jbAAAAA="}
+"/assets/images/posts/2026-04-15-slow-down/cover-slow-down.webp": {w: 1600, h: 649, small: 480, phone: 800, medium: 1200, blur: "UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAYAAoBCJbACdAEO/zD9CAD+8znbM4tZ1jG1BDpRyKGs6VMr3o/TLCbznoTV35Q/0gQZ++TEPoGT/gAAAA=="}
+"/assets/images/posts/2026-04-28-backyard-ultra/SBU_1.webp": {w: 1600, h: 1200, small: 480, phone: 800, medium: 1200, blur: "UklGRogAAABXRUJQVlA4IHwAAABwAgCdASoQAAwAAoBCJZQAu/8WuHdZVtG2jEmAAP7PgoBSwHl28VA0ZgBkARVN51DjfL2tbxVlsUvwOTd4dKAtt2U7a27dzBBDkQFuM/sn/tW8COY2Sj0hHJZmxLfipk3hTeIDNkghyWaQ37drBW8XFcTmBY9IMViwIAAA"}
+"/assets/images/posts/2026-04-28-backyard-ultra/SBU_2.webp": {w: 1600, h: 1173, small: 480, phone: 800, medium: 1200, blur: "UklGRowAAABXRUJQVlA4IIAAAABwAgCdASoQAAwAAoBCJagCdH8Agmyyw8+yhK+QAP7zQ+vMJ02k1m2gFm76t0USWC0OS3Nh29AifSnXnS0xBfAusF4+1gvca51cGnmvaj57FuPlTYe0ZoClwdhfd0s1EqtNt4qeAyoxrtd/vze4FZchJRIWdccJz6J7Pz15h6wAAA=="}
+"/assets/images/posts/2026-04-28-backyard-ultra/SBU_3.webp": {w: 1600, h: 1067, small: 480, phone: 800, medium: 1200, blur: "UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAsAAoBCJbACdAYuRk9iaNAAAAD+zdwdixNld4YVJB/4iIyas2R/9ql3FbZ3WzsG0haJq90qMMr2d2jp8Cm/4H5oxvK/wpt0WS6zYq8vZarVt8or6lZQlRcWRziNG58d217CWR9iAAAA"}
+"/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.webp": {w: 1600, h: 936, small: 480, phone: 800, medium: 1200, blur: "UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAkAAoBCJQBdgCG/T/rDAgAA/tKU/oty1wDVQoZse/KZPmKjw70X7XFcNNg0LTqjqimATeLOmuxpuAm9SuQEyoHr8kiny5nbN//ShH2JN9ZTAAA="}
+"/assets/images/profile-face.webp": {w: 288, h: 288, blur: "UklGRowAAABXRUJQVlA4IIAAAADwAgCdASoQABAAAoBCJQBOj+AVIHt1hAFg5+kWU4Uh4AD+8g8ueIcRg2zDYrdIc3feDNTY3r2MQztcE2CK6bea4A/BX2yOV7DkmKi/H98FB9bXVUSQHuCT1k5Lzsc+pvVUN5rA62Q7/8LQkEFH2xhP9xK/+1S042Jp0RFha0xgAA=="}
+"/assets/images/profile-small.webp": {w: 192, h: 192, blur: "UklGRo4AAABXRUJQVlA4IIIAAABwAgCdASoQABAAAoBCJZACdH8AguCOjtEK24XQAP71Axq7bBdoI/cm80GiX/PjAzKNvX543rFxDJo8Kk21B8GlekyySOCsadjjIBLwx3VuVV8diJ9ODQ0FZIEirYucMWuM9Kx0p4bOopmP6N8/Yz4Xdd3VJWkkwQLJ0PRiSe6NAAAA"}
+"/assets/images/profile.webp": {w: 1001, h: 1600, small: 480, phone: 800, blur: "UklGRg4BAABXRUJQVlA4IAIBAADQBACdASoQABoAPrVKnkmnJCKhMAgA4BaJQACiA9rKKAu1/sDIYWQz8GNhJ7jgUAD+9iuX0tCo+jezr2gf0YJ/XGMYqNc/HZ+b0ArncPyIxvWLoIM0+gF9LAn+Su/Fcfx0wWIquCCfwY7F+fqz/nnwP/C8Md9Exsr/rcPDc9sIS13eGrGLxcZDo4Dswpz2IFQ/sn/wFveYo7vVo9gqzsCP6IeobF8rlNyf7TNvfoxZHE6WjXYBT/dbqygIv2/HvpZMXPK5cS/6vfd2EhbgJaoDoXSK8nsq+A54eIThY96ldrDt/2Wv/dkrp6d//AU4/rJ17ysdo2uv8gzkXZhfigAAAAA="}
+"/assets/images/thumbs/2022-11-22-project-hail-mary.jpg": {w: 795, h: 1200, small: 480, blur: "UklGRvoAAABXRUJQVlA4IO4AAAAQBACdASoQABgAPrVInkmnJCKhMAgA4BaJZgCdAYrmyTe8u+ZqMTzQgAD8ILiNzaU36cURj7oknmc7Sk//COcEtrYMurVh4jrovpquqV8L0vxHBHr/t+grS6iFpIRJfPaR7owZS3w2Wx8kguBP+Lhz7krx7HRecY9g0RfcMX74hJ9+xvppP/ttB3bkZNzeqCr0aVXyPv5d4oHSTuCh6W+6MmY64jneYfnz+/0/u6SubL/78+y7O613r89rGf71Ja5fh8W05/z5+0er/t8n9L7rHUD8L94fgiv7/gFVXEuXhuCsARQTjRn1UUeA/gAA"}
+"/assets/images/thumbs/2022-11-26-chess-riddle.jpg": {w: 800, h: 800, small: 480, medium: 800, blur: "UklGRtgAAABXRUJQVlA4IMwAAABwBACdASoQABAAAoBCJYwCdAb8nyg8wTxn7AH8f/nu+S/sAbYyORYgeG3AAAD9AMoSr95bdofK3WNx68m9SyXBGMErJsVVezvKq9Q3Yz/XX+u7cMNjn1y4b4Z4fzfrvIjo/d0uNPXU6P0sLhnRkqb9p74Bi5erYgiKhlXoPxmw/5Qp6n6bovFgRNheDK7jlDZBmHaBT0P9P+68JfVaFCp+z/g49oKdeTOxc/uc6ueaCJANMjz9bZpC0a+PeU9T2/KDzODdaGxGF8bEAAA="}
+"/assets/images/thumbs/2022-12-12-the-code-breaker.jpg": {w: 789, h: 1200, small: 480, blur: "UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoQABgAPrVInkmnJCKhMAgA4BaJZAC7MoEUiAWRLBE1tbhHdQkrYAD+95ktq77lGPg3rU/s6SK5KmTZuaEmwaOVMBtqjgP/jsNpMlxBNdF+k1RwOJNMTSyr4V8m+uMnBjmrZELGxi4HOtbnMeaqKiK7YZvyyXmwMhtI/zdYGpvjut/IJBf+g5j358ITgAAA"}
+"/assets/images/thumbs/2022-12-18-perfectionist.jpg": {w: 1200, h: 676, small: 480, phone: 800, blur: "UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAkAAoBCJZgCdAEWYPNW2QiAAP5rLN737s9Rmzmhn4WJ2KAZXfMWkHpDNpoq/J78Q4j8FTokfDfv9JWY9nFHaE7onmM/5vEvokA18iuIxYBFDZASAAAA"}
+"/assets/images/thumbs/2022-12-23-corsica.jpg": {w: 1200, h: 900, small: 480, phone: 800, blur: "UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAAoBCJQBOgCIDxJUAAAD94ocL5CihIJSBP5YyxT0vUmV37ZaF0OLr4BjPoimKi8ZyRpwgI++E5S22zsiy3QHxVwsnB8qRcqsmAAA="}
+"/assets/images/thumbs/2023-01-19-phd.jpg": {w: 1200, h: 800, small: 480, phone: 800, blur: "UklGRoQAAABXRUJQVlA4IHgAAAAwAgCdASoQAAsAAoBCJbACdEfqgWWNM+crGAD+recUBAgnu29AzGdj4gV8p/RFvXhpLQIdSdVmKHa72O4Pz+gPBLaGdo0z8EHX4Es3M7ZjyuF0hcXK9cOY6jgM7XdeZ55yCn4UvUKlDG8eT9KPmBLStmvU/zkAAAA="}
+"/assets/images/thumbs/2023-07-18-6-books-that-opened-my-mind.jpg": {w: 800, h: 400, small: 480, blur: "UklGRlYAAABXRUJQVlA4IEoAAABQAgCdASoQAAgAAoBCJbACdLoAAzeMO+rihuAA/l9Bm8i7phtx2TzafS+7CSdzmjNvs1PVGoBSPbH8bstRT8T5bJhdeJpdzAAAAA=="}
+"/assets/images/thumbs/2024-01-21-a-year-in-pixels.jpg": {w: 1200, h: 752, small: 480, phone: 800, medium: 1200, blur: "UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAoAAoBCJYgC7AEOwW2mWqAA/vmj/ymdnnUgUIfBWlLqMTjQ2Ka6cVpcl2lwOm/bQyQ/pviJgAmDiozugVytl99HozWTnndLy1sCnjA4AA=="}
+"/assets/images/thumbs/2024-02-25-trust-the-process.jpg": {w: 800, h: 450, small: 480, blur: "UklGRngAAABXRUJQVlA4IGwAAADwAQCdASoQAAkAAoBCJaACdADyu6goggAA/eO4JYQftpCcchYda/GQI0Ksh4eUk8EZ9rmPXCrY8Ns9YHDj+3G49L1ejaawUi7BiGyl9gILNKC5CfGe4CULiBlbHdrbs4ixgyFlmHTx5PwAAAA="}
+"/assets/images/thumbs/2024-03-17-pocket-sized-quotes.jpg": {w: 1200, h: 680, small: 480, phone: 800, medium: 1200, blur: "UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAAoBCJZwAAudk8yl3wAD+9lKz4gDvqR+Fis2VdGZJaA0+JA0+dKNoXPs5qz/BxLuQy0oQAA=="}
+"/assets/images/thumbs/2024-12-23-letter-body.jpg": {w: 1200, h: 675, small: 480, phone: 800, blur: "UklGRmAAAABXRUJQVlA4IFQAAACQAQCdASoQAAkAAoBCJQBOgB0vVSAA/uzH3xEOBVbYP30AF2agcQfjdTRn18yxTVMjtZpOW4ftHSGPWmBiBtGOEtzM1jkER0l4cVePn4+0HTagAAA="}
+"/assets/images/thumbs/2025-01-27-abandon-goals.jpg": {w: 1200, h: 645, small: 480, phone: 800, medium: 1200, blur: "UklGRj4AAABXRUJQVlA4IDIAAAAwAQCdASoQAAkAAoBCJaQAA3AA/viR03+UtwlZy8tmxLXgIu1Mg/FHTV6A8XOurEAAAA=="}
+"/assets/images/thumbs/2025-03-30-anti-goals.jpg": {w: 1022, h: 470, small: 480, phone: 800, medium: 1022, blur: "UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAcAAoBCJZwCdAEO/8S/gAD+9mhXE4Yf6jjKGJnrI+u0/RUFYaiLyYmdll3hB7Zv+0AA"}
+"/assets/images/thumbs/2025-10-31-learning-to-unlearn.jpg": {w: 1200, h: 800, small: 480, phone: 800, blur: "UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAAoBCJQBOgCG59I8XVYAA/mzXIry6iVIIdfG4U8WrJWqqT+t8hHx5zBERdMOHI3ePojbx6nOa6/t3fBw4CMmqvRWDpv20TfMSAAA="}
+"/assets/images/thumbs/2025-11-15-gpt100.jpg": {w: 1200, h: 800, small: 480, phone: 800, blur: "UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAAoBCJZQC7AEQFI9mjskAAPy0/8M37/Xsx2PQ4JrvcCAV3ISR5TyFX2vrllRF7vLRouc9X50HoiGDAAdTAAA="}
+"/assets/images/thumbs/2026-01-07-letter-mind.jpg": {w: 1200, h: 675, small: 480, phone: 800, blur: "UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAkAAoBCJZwCdAEO0rkjwAAA/vy0nQKtKH2+7QPzdGYqBa85ae7iVCvuK1xVV1U12SXYDDOiehcwGUQuPLM2B4JQAA=="}
+"/assets/images/thumbs/2026-02-14-perspectives.jpg": {w: 1199, h: 587, small: 480, phone: 800, blur: "UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAgAAoBCJQBOiP/wPQ3mYQA8AP6apG4Q9rBeOH2elL5rAZALCN0+Nl6Rx3vHz7s38DnCjkxOxumOQAA="}
+"/assets/images/thumbs/2026-03-08-what-love-is-not.jpg": {w: 1200, h: 675, small: 480, phone: 800, blur: "UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAkAAoBCJZwCdAEVz4nz0TJgAAD+8I8PjgR4wQXX5Aomn6Nr9XdGMqx1e7nqoZGCT3JuhunrJTAZYPU/aDQEtrSentMAAAA="}
+"/assets/images/thumbs/2026-04-15-slow-down.jpg": {w: 1200, h: 487, small: 480, phone: 800, blur: "UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAYAAoBCJbACdAEO/zD9CAD+8znbM4tZ1jG1BDpRyKGs6VMr3o/TLCbznoTV3iJ/pFE2+ukoTtN+1wAAAA=="}
+"/assets/images/thumbs/2026-04-28-backyard-ultra.jpg": {w: 1200, h: 702, small: 480, phone: 800, blur: "UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAkAAoBCJQBdgCG/Y1FPjeAA/tKU/oty1wDVQoZse/KZPmKjw70X7XEKk2kKB41R6yJkIXzgTOJRbqJq1rAkItVEVcN7JU5f4d7QcOiXAL8HAAA="}
+"/assets/images/thumbs/hbt9.jpg": {w: 1200, h: 533, small: 480, phone: 800, medium: 1200, blur: "UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAcAAoBCJaQAAu09Z9dQQAD+eAlZ92C8/BzLl7T60u9W1O7/wIAA"}
+"/assets/images/thumbs/profile.jpg": {w: 1001, h: 1001, small: 480, phone: 800, medium: 1001, blur: "UklGRogAAABXRUJQVlA4IHwAAABwAgCdASoQABAAAoBCJQBOgMX15U+DR6AQfWAAAP7wEI7QUoTIqOWzYeCfoiH5Y2/VdAnOnWiyXzXbn7oR1uXpuFtWTLg6vCM+F7X8IFGd9B29FZK/n3FWHqRqmW3KFPHnmWUlaSmpYg7+HHqnnQ38zUL1GN2Qo4lxYgAA"}

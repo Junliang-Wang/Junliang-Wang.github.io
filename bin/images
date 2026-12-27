@@ -17,6 +17,7 @@ bin/hooks runs the check before every commit and push.
 Needs Pillow, and pillow-heif for iPhone photos:
   python3 -m pip install pillow pillow-heif
 """
+import base64
 import io
 import re
 import subprocess
@@ -201,16 +202,34 @@ def thumb(source, slug):
     print(out.relative_to(ROOT))
 
 
+def preview(im):
+    """A picture 16 px wide, small enough to sit in the page. content.html blurs it and shows it until the photo is there."""
+    Image = pillow()
+    extra = {}
+    if "A" in im.getbands() and im.getchannel("A").getextrema()[0] < 255:
+        extra["clear"] = "true"  # see-through parts would keep showing the preview, so the page removes it afterwards
+        im = Image.alpha_composite(Image.new("RGBA", im.size, (250, 251, 250, 255)), im.convert("RGBA"))
+    tiny = im.convert("RGB").resize((16, max(1, round(im.height * 16 / im.width))), Image.Resampling.LANCZOS)
+    buffer = io.BytesIO()
+    tiny.save(buffer, "WEBP", quality=60, method=6)
+    return {"blur": f'"{base64.b64encode(buffer.getvalue()).decode()}"', **extra}
+
+
 def refresh(redo=()):
-    """Smaller copies of every image, and the sizes of all of them for the page template."""
+    """Smaller copies of every image, and what the page template needs to know about each."""
     Image = pillow()
     folders = [IMAGES / folder for folder, _, _ in COPIES]
     lines, wanted, made = [], set(), 0
+    # A preview that exists is kept, because another computer may write other bytes for the same picture.
+    known = dict(re.findall(r'^"/(.+?)": .*?(blur: .*)}$', DATA.read_text(), re.M)) if DATA.exists() else {}
     for path in sorted(IMAGES.rglob("*")):
         if path.suffix not in (".webp", ".jpg") or any(folder in path.parents for folder in folders):
             continue
         with Image.open(path) as im:
             sizes = {"w": im.width, "h": im.height}
+            name = path.relative_to(ROOT).as_posix()
+            blur = known.get(name) if path not in redo else None
+            blur = blur or ", ".join(f"{k}: {v}" for k, v in preview(im).items())
             for (folder, width, quality), base in zip(COPIES, folders):
                 if folder == "medium" and path.suffix == ".jpg":
                     width = min(width, im.width)  # also a WebP as wide as the JPEG, because it is lighter
@@ -229,12 +248,12 @@ def refresh(redo=()):
                     wanted.add(small)
                     sizes[folder] = width
                     made += fresh
-        lines.append(f'"/{path.relative_to(ROOT).as_posix()}": {{{", ".join(f"{k}: {v}" for k, v in sizes.items())}}}\n')
+        lines.append(f'"/{name}": {{{", ".join(f"{k}: {v}" for k, v in sizes.items())}, {blur}}}\n')
     for folder in folders:
         for old in folder.rglob("*.webp"):
             if old not in wanted:
                 old.unlink()
-    DATA.write_text("# Made by bin/images: width and height of every image, and the widths of its smaller copies.\n" + "".join(lines))
+    DATA.write_text("# Made by bin/images: width, height, blurred preview and widths of the smaller copies of every image.\n" + "".join(lines))
     return made
 
 
