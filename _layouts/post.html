@@ -7,7 +7,7 @@ layout: default
   {%- if page.cover %}
   <figure class="cover">
     <div class="cover-picture">
-      <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}">
+      <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" fetchpriority="high">
       <header class="cover-text">
         <h1 class="main-title">{{ page.heading | default: page.title | escape }}</h1>
         {%- if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}

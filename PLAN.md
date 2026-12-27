@@ -20,7 +20,8 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 | Google searches | Google Search Console | Free, nothing added to pages |
 | Comments | None for now, and no paid service. Readers reply by email instead (address in `_data/author.yml`) | The free option found, giscus, requires a GitHub account |
 | Instagram | Later | Tracking comes first |
-| Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in two sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
+| Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in up to four sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
+| Speed | Photos in four sizes, style and font served by the site itself, next stories loaded ahead with a limit (6 MB on computers, 1.5 MB on phones, nothing when the browser reports a slow or data-saving connection, which Safari never does) | A click shows the next story at once. A first visit is limited by the distance to the server, not by the site |
 | Papers | Link to Google Scholar; take data from ORCID and OpenAlex | Scholar has no official API |
 
 ## Steps
@@ -43,7 +44,7 @@ Later: "Start here" chosen from the most-finished posts after about three months
 
 ## Visitor counts
 
-- **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` in production builds only, so local previews are never counted.
+- **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` in production builds only, so local previews are never counted. A page prepared in the background is counted only when it is really opened.
 - **Read the counts:** `bin/visits` for the last 7 days, `bin/visits 30` for 30. It uses an API key that can read but not change anything, kept in the owner's macOS Keychain, never in this repo.
 - **Finished stories:** when the end of a story appears on screen, at least 10 seconds after opening, `assets/js/finished.js` sends `finished/<address>` as an event. `bin/visits` shows it in its own column and leaves it out of the visit total. Use it for "Start here": opens show interest in the title, finishes show interest in the story.
 - **New pages:** counted automatically, because every page uses the same head file.

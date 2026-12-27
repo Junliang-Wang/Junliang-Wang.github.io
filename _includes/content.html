@@ -1,8 +1,37 @@
-{%- comment -%} Page content, with the phone version offered for every image listed in _data/images.yml. {%- endcomment -%}
+{%- comment -%}
+  Page content. Every image listed in _data/images.yml gets its width and height, so that the page does not jump,
+  and its smaller copies, so that a browser takes the smallest one that is sharp on its screen.
+  "wide" is how wide the picture is shown on a computer, in pixels, before any cropping. It is never below 500,
+  so that a computer gets at least the 800 px copy and nothing looks soft.
+{%- endcomment -%}
 {%- assign parts = content | split: '<img src="' -%}
 {{ parts[0] }}
 {%- for part in parts offset:1 -%}
 {%- assign src = part | split: '"' | first -%}
-{%- assign full = site.data.images[src] -%}
-<img {% if full %}srcset="{{ src | replace_first: '/assets/images/', '/assets/images/phone/' | replace: '.jpg', '.webp' }} 800w, {{ src }} {{ full }}w" sizes="(max-width: 700px) 50vw, 780px" {% endif %}src="{{ part }}
+{%- assign tag = part | split: '>' | first -%}
+{%- assign i = site.data.images[src] -%}
+{%- assign before = forloop.index0 -%}
+{%- assign box = parts[before] | split: '<' | last -%}
+{%- assign phone = "(max-width: 700px) and (min-resolution: 2.5dppx) 60vw, (max-width: 700px) 90vw" -%}
+{%- assign wide = 740 -%}
+{%- if box contains 'post-image-vertical' -%}{%- assign wide = 500 -%}
+{%- elsif box contains 'post-image-horizontal-small' -%}{%- assign wide = 600 -%}
+{%- elsif i and box contains 'class="post"' -%}
+  {%- comment -%} Cards crop the picture to fill a box, so a wide picture is shown wider than its card. {%- endcomment -%}
+  {%- if box contains 'data-pin="1"' -%}{%- assign wide = 740 -%}
+  {%- elsif box contains 'data-pin' -%}
+    {%- assign wide = i.w | times: 210 | divided_by: i.h | at_least: 500 -%}
+    {%- assign small = i.w | times: 84 | divided_by: i.h | at_least: 112 -%}
+    {%- capture phone -%}(max-width: 700px) {{ small }}px{%- endcapture -%}
+  {%- else -%}{%- assign wide = i.w | times: 400 | divided_by: i.h | at_least: 500 -%}{%- endif -%}
+{%- endif -%}
+{%- capture set -%}
+{%- if i.small %}{{ src | replace_first: '/assets/images/', '/assets/images/small/' | replace: '.jpg', '.webp' }} {{ i.small }}w,{% endif -%}
+{%- if i.phone %}{{ src | replace_first: '/assets/images/', '/assets/images/phone/' | replace: '.jpg', '.webp' }} {{ i.phone }}w,{% endif -%}
+{%- if i.medium %}{{ src | replace_first: '/assets/images/', '/assets/images/medium/' | replace: '.jpg', '.webp' }} {{ i.medium }}w,{% endif -%}
+{%- if i and i.medium != i.w %}{{ src }} {{ i.w }}w,{% endif -%}
+{%- endcapture -%}
+{%- assign set = set | split: ',' | join: ', ' -%}
+<img {% if i %}{% unless tag contains ' width=' %}width="{{ i.w }}" height="{{ i.h }}" {% endunless %}{% endif %}
+{%- if i.small %}srcset="{{ set }}" sizes="{{ phone }}, {{ wide }}px" {% endif %}src="{{ part }}
 {%- endfor -%}

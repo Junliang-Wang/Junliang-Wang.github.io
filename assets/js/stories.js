@@ -17,6 +17,10 @@
     const match = posts.filter((p) => topic === 'all' || p.dataset.topic === topic).sort(byPin);
     const top = topic === 'all' ? match.filter((p) => p.dataset.pin) : match.slice(0, 1);
     pins.replaceChildren(...top);
+    // A story that moves to a larger place needs a sharper picture than the one it had.
+    if (topic !== 'all') match.filter((p) => p === top[0] || p.dataset.pin).forEach((p) => {
+      p.querySelector('img').sizes = '(max-width: 700px) 90vw, 740px';
+    });
     row.replaceChildren(...match.filter((p) => !top.includes(p)).sort(byDate));
     row.scrollTo({ left: 0, behavior: 'instant' });
     arrows();
