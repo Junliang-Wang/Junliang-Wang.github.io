@@ -1,3 +1,5 @@
+/* Schibsted Grotesk by Schibsted and Henrik Kongsvoll, SIL Open Font License 1.1 (openfontlicense.org). Kept here so that no other server is needed. */
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 600; font-display: swap; src: url(/assets/fonts/schibsted-grotesk-600.woff2) format("woff2"); }
 :root {
   --bg: oklch(98.5% .003 160);
   --soft: oklch(95% .005 160);
@@ -21,7 +23,7 @@ h1 { font-size: 32px; line-height: 1.2; text-wrap: balance; }
 h2 { font-size: 24px; }
 h3 { font-size: 20px; }
 p { margin: 0; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
 svg { display: block; flex: none; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--edge); }
 .meta { font-size: 14px; color: var(--muted); }
