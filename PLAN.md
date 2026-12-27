@@ -22,6 +22,7 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 | Instagram | Later | Tracking comes first |
 | Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in up to four sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
 | Speed | Photos in four sizes, style and font served by the site itself, next stories loaded ahead with a limit (6 MB on computers, 1.5 MB on phones, nothing when the browser reports a slow or data-saving connection, which Safari never does) | A click shows the next story at once. A first visit is limited by the distance to the server, not by the site |
+| Blurred previews | A 16 px version of each photo sits inside the page and fills its place until the photo arrives; no script, no fade | Owner's choice: feels faster, and the final picture stays the same |
 | Papers | Link to Google Scholar; take data from ORCID and OpenAlex | Scholar has no official API |
 
 ## Steps
