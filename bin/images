@@ -6,16 +6,18 @@
                                    (NAME: folder name on the site, if it should differ)
   bin/images add STORY --redo      the same, replacing copies that are already on the site
   bin/images thumb SOURCE SLUG     make the feed and share picture of a post
-  bin/images                       refresh phone versions and _data/images.yml
+  bin/images                       refresh the smaller copies and _data/images.yml
   bin/images check                 look for hidden information in every image of the site
 
 Clean copies are WebP, at most 1600 px, with no metadata (no GPS, date or camera).
-Phones get an 800 px version from assets/images/phone/, chosen by _layouts/default.html.
+Smaller copies go to assets/images/small/ (480 px), phone/ (800) and medium/ (1200);
+_includes/content.html lets each browser take the smallest one that is sharp on its screen.
 bin/hooks runs the check before every commit and push.
 
 Needs Pillow, and pillow-heif for iPhone photos:
   python3 -m pip install pillow pillow-heif
 """
+import base64
 import io
 import re
 import subprocess
@@ -25,10 +27,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "assets" / "images"
 THUMBS = IMAGES / "thumbs"
-PHONE = IMAGES / "phone"
 DATA = ROOT / "_data" / "images.yml"
 MAX = 1600
-PHONE_WIDTH = 800
+# Smaller copies: folder, width and WebP quality.
+COPIES = (("small", 480, 90), ("phone", 800, 80), ("medium", 1200, 90))
 MAX_BYTES = 1_000_000
 HEIC = {".heic", ".heif"}
 PHOTOS = {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"} | HEIC
@@ -200,33 +202,58 @@ def thumb(source, slug):
     print(out.relative_to(ROOT))
 
 
-def refresh(redo=()):
-    """Phone versions of every wide image, and their full widths for the page template."""
+def preview(im):
+    """A picture 16 px wide, small enough to sit in the page. content.html blurs it and shows it until the photo is there."""
     Image = pillow()
-    widths, wanted, made = {}, set(), 0
+    extra = {}
+    if "A" in im.getbands() and im.getchannel("A").getextrema()[0] < 255:
+        extra["clear"] = "true"  # see-through parts would keep showing the preview, so the page removes it afterwards
+        im = Image.alpha_composite(Image.new("RGBA", im.size, (250, 251, 250, 255)), im.convert("RGBA"))
+    tiny = im.convert("RGB").resize((16, max(1, round(im.height * 16 / im.width))), Image.Resampling.LANCZOS)
+    buffer = io.BytesIO()
+    tiny.save(buffer, "WEBP", quality=60, method=6)
+    return {"blur": f'"{base64.b64encode(buffer.getvalue()).decode()}"', **extra}
+
+
+def refresh(redo=()):
+    """Smaller copies of every image, and what the page template needs to know about each."""
+    Image = pillow()
+    folders = [IMAGES / folder for folder, _, _ in COPIES]
+    lines, wanted, made = [], set(), 0
+    # A preview that exists is kept, because another computer may write other bytes for the same picture.
+    known = dict(re.findall(r'^"/(.+?)": .*?(blur: .*)}$', DATA.read_text(), re.M)) if DATA.exists() else {}
     for path in sorted(IMAGES.rglob("*")):
-        if path.suffix not in (".webp", ".jpg") or PHONE in path.parents:
+        if path.suffix not in (".webp", ".jpg") or any(folder in path.parents for folder in folders):
             continue
         with Image.open(path) as im:
-            if im.width <= PHONE_WIDTH:
-                continue
-            small = (PHONE / path.relative_to(IMAGES)).with_suffix(".webp")
-            widths["/" + path.relative_to(ROOT).as_posix()] = im.width
-            wanted.add(small)
-            if small.exists() and path not in redo:
-                continue
-            copy = im.convert("RGBA" if "A" in im.getbands() else "RGB")
-            if im.info.get("icc_profile"):
-                copy.info["icc_profile"] = im.info["icc_profile"]
-            copy = copy.resize((PHONE_WIDTH, round(im.height * PHONE_WIDTH / im.width)), Image.Resampling.LANCZOS)
-            write(copy, small, quality=80, method=6, icc_profile=im.info.get("icc_profile") or b"")
-            made += 1
-    if PHONE.exists():
-        for old in PHONE.rglob("*.webp"):
+            sizes = {"w": im.width, "h": im.height}
+            name = path.relative_to(ROOT).as_posix()
+            blur = known.get(name) if path not in redo else None
+            blur = blur or ", ".join(f"{k}: {v}" for k, v in preview(im).items())
+            for (folder, width, quality), base in zip(COPIES, folders):
+                if folder == "medium" and path.suffix == ".jpg":
+                    width = min(width, im.width)  # also a WebP as wide as the JPEG, because it is lighter
+                elif im.width <= width:
+                    continue
+                small = (base / path.relative_to(IMAGES)).with_suffix(".webp")
+                if not small.exists() or path in redo:
+                    copy = im.convert("RGBA" if "A" in im.getbands() else "RGB")
+                    copy = copy.resize((width, round(im.height * width / im.width)), Image.Resampling.LANCZOS)
+                    write(copy, small, quality=quality, method=6, icc_profile=im.info.get("icc_profile") or b"")
+                    fresh = True
+                else:
+                    fresh = False
+                # A copy that is not lighter than the full picture is no use.
+                if folder == "phone" or small.stat().st_size < path.stat().st_size:
+                    wanted.add(small)
+                    sizes[folder] = width
+                    made += fresh
+        lines.append(f'"/{name}": {{{", ".join(f"{k}: {v}" for k, v in sizes.items())}, {blur}}}\n')
+    for folder in folders:
+        for old in folder.rglob("*.webp"):
             if old not in wanted:
                 old.unlink()
-    DATA.write_text("# Made by bin/images: full width of every image that has a phone version.\n"
-                    + "".join(f'"{path}": {width}\n' for path, width in widths.items()))
+    DATA.write_text("# Made by bin/images: width, height, blurred preview and widths of the smaller copies of every image.\n" + "".join(lines))
     return made
 
 
@@ -333,7 +360,7 @@ def main():
         sys.exit(__doc__)
     fix = "Nothing was published. Make clean copies with: bin/images add STORY"
     if command == "refresh" and not args:
-        print(f"{refresh()} phone versions made")
+        print(f"{refresh()} smaller copies made")
     elif command == "setup" and len(rest) == 1:
         setup(rest[0])
     elif command == "add" and len(rest) in (1, 2):

@@ -8,5 +8,7 @@
     watch.disconnect();
     window.goatcounter.count({ path, event: true });
   });
-  setTimeout(() => watch.observe(end), 10000);
+  // A page prepared in the background starts its 10 seconds when the reader opens it.
+  const start = () => setTimeout(() => watch.observe(end), 10000);
+  if (document.prerendering) document.addEventListener('prerenderingchange', start, { once: true }); else start();
 })();

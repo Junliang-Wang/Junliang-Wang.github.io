@@ -1,18 +1,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {%- comment %} search_title is only for search results and the browser tab; the page keeps its own title. {% endcomment %}
+  {% if page.search_title %}<title>{{ page.search_title | escape }}</title>
+  {% seo title=false %}{% else %}{% seo %}{% endif %}
+  {%- if page.layout == 'home' %}
+  <!-- Tells search engines that this site and these profiles are the same person. -->
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "ProfilePage", "url": {{ page.url | absolute_url | jsonify }}, "mainEntity": {"@type": "Person", "name": {{ site.author.name | jsonify }}, "url": {{ site.author.url | jsonify }}, "description": {{ page.description | jsonify }}, "image": {{ page.image | absolute_url | jsonify }}, "sameAs": [{{ site.scholar_url | jsonify }},{{ site.orcid_url | jsonify }},{{ site.github_url | jsonify }}]}}
+  </script>
+  {%- endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="preload" href="{{ '/assets/fonts/schibsted-grotesk-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <!-- The style is part of the page, so that the first screen never waits for a second file. -->
+  <style>
+{% include site.css %}
+  </style>
   {% feed_meta %}
+  <!-- Chrome and Edge prepare a page in the background when the visitor points at its link. Other browsers skip this. -->
+  <script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.xml"}}]}, "eagerness": "moderate"}]}</script>
+  <script src="{{ '/assets/js/ahead.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   {%- if jekyll.environment == 'production' %}
   <!-- Visitor counts without cookies: goatcounter.com -->
   <!-- Each page is counted under one fixed address; missing pages keep the address that was tried. -->
-  <script data-goatcounter="https://junliangwang.goatcounter.com/count"{% unless page.url == '/404.html' %} data-goatcounter-settings="{&quot;path&quot;: {{ page.url | jsonify | escape }}}"{% endunless %} async src="https://gc.zgo.at/count.js"></script>
+  <!-- A page prepared ahead (see speculationrules above) is counted only when the visitor really opens it. -->
+  <script>
+  (() => {
+    const count = () => {
+      const s = document.createElement('script');
+      s.async = true;
+      s.dataset.goatcounter = 'https://junliangwang.goatcounter.com/count';
+      {%- unless page.url == '/404.html' %}
+      s.dataset.goatcounterSettings = JSON.stringify({ path: {{ page.url | jsonify }} });
+      {%- endunless %}
+      s.src = 'https://gc.zgo.at/count.js';
+      document.head.append(s);
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', count, { once: true }); else count();
+  })();
+  </script>
   {%- endif %}
 </head>

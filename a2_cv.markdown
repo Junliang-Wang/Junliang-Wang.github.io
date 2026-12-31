@@ -5,6 +5,7 @@ image: /assets/images/thumbs/profile.jpg
 title: CV
 permalink: /cv/
 nav: true
+search_title: "CV: quantum scientist in Sydney | Junliang Wang"
 ---
 [Publications](#publications)
 [Work experience](#work-experience)
@@ -17,7 +18,7 @@ nav: true
 
 ## Publications
 
-[Google Scholar]({{ site.scholar_url }}) and [ORCID](https://orcid.org/0000-0002-7164-1644)
+[Google Scholar]({{ site.scholar_url }}) and [ORCID]({{ site.orcid_url }})
 
 {% include papers.html %}
 

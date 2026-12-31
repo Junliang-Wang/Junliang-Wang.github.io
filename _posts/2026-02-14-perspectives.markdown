@@ -37,7 +37,7 @@ The apprentice answers, "I'll fix it... or it stays broken."
 
 "Great," says the master. "Now what happens if you modify a perfectly working watch?"
 
-The apprentice instinctive answered: "I'll probably break it."
+The apprentice instinctively answered: "I'll probably break it."
 
 Then comes the line that completely shocked me:
 
@@ -46,7 +46,7 @@ Then comes the line that completely shocked me:
 That's how most of us live.
 If something works (a job, a relationship, a system) we freeze it.
 We protect it.
-We stop touching it out of fear, and **fear to change leads to stagnation.**
+We stop touching it out of fear, and **fear of change leads to stagnation.**
 Breakthroughs require the courage to disrupt stability.
 
 I see this constantly in my work.
@@ -90,7 +90,7 @@ The first statement is a verdict.
 The second one is an invitation.
 
 If you're attracted to people you admire (healthy, kind, passionate), instead of saying "they're out of my league", ask:
-"How can I become someone they find attracted to?"
+"How can I become someone they're attracted to?"
 I'm sure you'll find the answer.
 
 <div class="quote-container">
@@ -124,7 +124,7 @@ If everything were predictable, we would never be surprised.
 Now, instead of trying to eliminate uncertainty, I'm curious about what's coming next.
 
 I still prepare.
-I still train
+I still train.
 I still improve what I control.
 But I don't demand guarantees from life.
 I stay ready, and excited, for whatever shows up!
@@ -182,7 +182,7 @@ If I care this much about a problem, **what was actually holding me back?**
 
 The moment I decided to take action, my brain moved from frustration to strategy.
 Energy redirected from resentment to action.
-Overtime, I started to see the changes I wanted, and I'm proud of it.
+Over time, I started to see the changes I wanted, and I'm proud of it.
 
 If taking initiative ever becomes a problem, then I'm probably in the wrong place. 
 I'd rather risk stepping forward than spend my days waiting for someone else to move.

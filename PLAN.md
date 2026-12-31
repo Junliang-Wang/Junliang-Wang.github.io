@@ -1,8 +1,8 @@
 # Redesign plan
 
-Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work on a branch for new changes.
+Checkpoint: 2026-12-30. The redesign is published on `main`. Work on a branch for new changes.
 
-**Next step:** Search Console, then the photo gallery.
+**Next step:** none until the owner chooses one. The photo gallery and other new features are on hold (owner, 2026-12-23).
 
 ## Decisions
 
@@ -19,30 +19,28 @@ Checkpoint: 2026-12-22. The redesign (steps 1 to 4) is published on `main`. Work
 | Visitor tracking | GoatCounter, free plan | No cookies, so no consent pop-up expected |
 | Google searches | Google Search Console | Free, nothing added to pages |
 | Comments | None for now, and no paid service. Readers reply by email instead (address in `_data/author.yml`) | The free option found, giscus, requires a GitHub account |
-| Instagram | Later | Tracking comes first |
-| Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in two sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
+| Instagram | No link for now | Owner's choice (2026-12-22) |
+| Photos | Originals stay in the owner's private folder; `bin/images add` makes clean copies in up to four sizes, and a check stops anything else before a commit or push | Privacy, and about a third of the weight on phones |
+| Speed | Photos in four sizes, style and font served by the site itself, next stories loaded ahead with a limit (6 MB on computers, 1.5 MB on phones, nothing when the browser reports a slow or data-saving connection, which Safari never does) | A click shows the next story at once. A first visit is limited by the distance to the server, not by the site |
+| Blurred previews | A 16 px version of each photo sits inside the page and fills its place until the photo arrives; no script, no fade | Owner's choice: feels faster, and the final picture stays the same |
 | Papers | Link to Google Scholar; take data from ORCID and OpenAlex | Scholar has no official API |
 
-## Steps
+## State
 
-1. **Foundation (built):** own layouts, `assets/css/site.css`, small scripts in `assets/js/`, `bin/images` for photos.
-2. **Tracking (live):** see "Visitor counts" below. `sitemap.xml` is generated. Still to do: verify the site in Search Console.
-3. **Posts (built):** one template, title and cover come from the front matter, every post has a topic. Post addresses are unchanged.
-4. **CV and papers (built):** `_data/publications.yml` feeds `/research/` and `/cv/`; `_data/cv.yml` holds work and education. `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
-5. **Photo tool (published 2026-12-22):** see `bin/images`. Tested on the owner's Mac with real photos and on the live site. To undo it, `git revert -m 1 10beb79` on `main`.
-6. **Photos and extras:** gallery, then small standalone HTML games.
-7. **Release (done 2026-12-22):** the owner approved replacing `main` with the redesign. "Enforce HTTPS" is on. Second release the same day: new introduction, reply by email, finished-story counts, page share cards.
+- **Live:** own templates, visitor counts, CV and papers, photo tool, search titles, loading ahead, blurred previews. How each one works is in `CLAUDE.md`.
+- **Search Console:** verified, and `sitemap.xml` submitted 2026-12-22. The ownership file is `googled73e813c1cad7784.html`; keep it. The landing page also tells search engines which profiles are the owner's (`_includes/head.html`, from the links in `_config.yml`).
+- **Papers:** `bin/papers` lists papers that are in ORCID but not on the site; the owner approves each one. No repository is promoted on the landing page (owner's choice).
+- **On hold:** photo gallery, then small standalone HTML games.
 
 Later: "Start here" chosen from the most-finished posts after about three months of data; Instagram sharing; PDF version of the CV.
 
 ## Waiting on the owner
 
 - Confirm the pinned stories, post topics, introduction, and the plain-language sentences on `/research/`.
-- Nothing needed for Instagram now: the owner left it out (2026-12-22). The link stays hidden while `instagram_url` in `_config.yml` is empty.
 
 ## Visitor counts
 
-- **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` in production builds only, so local previews are never counted.
+- **Where:** https://junliangwang.goatcounter.com (free plan, no cookies). The tag is in `_includes/head.html` in production builds only, so local previews are never counted. A page prepared in the background is counted only when it is really opened.
 - **Read the counts:** `bin/visits` for the last 7 days, `bin/visits 30` for 30. It uses an API key that can read but not change anything, kept in the owner's macOS Keychain, never in this repo.
 - **Finished stories:** when the end of a story appears on screen, at least 10 seconds after opening, `assets/js/finished.js` sends `finished/<address>` as an event. `bin/visits` shows it in its own column and leaves it out of the visit total. Use it for "Start here": opens show interest in the title, finishes show interest in the story.
 - **New pages:** counted automatically, because every page uses the same head file.
@@ -50,9 +48,7 @@ Later: "Start here" chosen from the most-finished posts after about three months
 - **Repeat visits:** the same visitor reloading a page is counted once within GoatCounter's session window.
 - **Own visits:** open `https://www.junliangwang.com/#toggle-goatcounter` once in each browser to stop counting it; open it again to undo.
 - **Limits:** visitors who block trackers or JavaScript are not counted. New visits can take a minute or so to appear.
-- **Tested 2026-12-22 on the live site:** all 25 pages and one missing page, each shown once in the dashboard. Those 26 visits are tests.
-- **Finished stories tested 2026-12-22 on the live site:** reaching the end of `/gpt100/` twice was counted once; that finish is a test.
-- **After release:** `/research/` (new page) was visited on the live site and counted on 2026-12-22; that visit is a test too.
+- **Test visits:** all pages were opened once on the live site on 2026-12-22 to test the counts, `/gpt100/` was finished once, and `/research/` had one extra visit.
 
 ## Keep it portable
 

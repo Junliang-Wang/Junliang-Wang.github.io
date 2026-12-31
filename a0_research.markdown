@@ -5,6 +5,7 @@ image: /assets/images/thumbs/hbt9.jpg
 title: Research
 permalink: /research/
 nav: true
+search_title: "Quantum computing research and papers | Junliang Wang"
 ---
 I am an experimental scientist in quantum computing.
 During my PhD in Grenoble, I made single electrons surf on sound waves.
@@ -36,4 +37,4 @@ I made these devices in the clean room during my PhD. [See the nanofab gallery](
 
 {% include papers.html %}
 
-You can also find me on [Google Scholar]({{ site.scholar_url }}) and [ORCID](https://orcid.org/0000-0002-7164-1644).
+You can also find me on [Google Scholar]({{ site.scholar_url }}) and [ORCID]({{ site.orcid_url }}).

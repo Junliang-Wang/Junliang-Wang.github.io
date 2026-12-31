@@ -10,6 +10,7 @@ Since we entered the new year recently, today’s post is about the question: �
 image: "/assets/images/thumbs/2024-01-21-a-year-in-pixels.jpg"
 topic: ideas
 subtitle: "My effortless diary to unblur my past"
+search_title: "A year in pixels: my 2-minute daily diary | Junliang Wang"
 ---
 
 First of all, for those who don’t know me well, I am a **productivity nerd**. 

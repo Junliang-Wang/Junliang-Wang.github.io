@@ -11,6 +11,7 @@ image: "/assets/images/thumbs/2026-04-28-backyard-ultra.jpg"
 topic: adventures
 pinned: 1
 cover: "/assets/images/posts/2026-04-28-backyard-ultra/SBU_cover.webp"
+search_title: "No finish line: my Backyard Ultra story | Junliang Wang"
 ---
 
 **Recently, I hit rock bottom.**
@@ -50,7 +51,7 @@ A few hours later, when the demon appeared, it came with a question: *who are yo
 
 My parents? They don't support me running long distances.
 My friends? I know they love me as I am.
-Myself? I'm already proud of who I've became.
+Myself? I'm already proud of who I've become.
 
 **Then why am I pushing so hard?**
 

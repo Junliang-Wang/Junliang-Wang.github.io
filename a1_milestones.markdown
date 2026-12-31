@@ -5,6 +5,7 @@ image: /assets/images/thumbs/2025-11-15-gpt100.jpg
 title: Milestones
 permalink: /milestones/
 nav: true
+search_title: "Milestones: ultras, cycling and hiking | Junliang Wang"
 ---
 
 In life, I follow one simple motto: **Do things that make me proud**.
